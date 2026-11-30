@@ -68,3 +68,9 @@ Added an offline Match History & Club Intelligence view, season filtering, club-
 - Candidate shortlist is saved locally in browser storage; supports scout grades (1-5), status and notes.
 - Export a text scouting dossier for shortlisted players.
 - No external API or fabricated performance metrics. Supplied dataset attributes are displayed as-is.
+
+
+## Pro club dashboards upgrade
+- Interactive club modal dashboards with season filters, recent form, goal totals, squad-age bands, player table and previous recorded matches.
+- Dashboard stats are derived from the supplied player and match data only; missing event-level stats are not fabricated.
+- Includes animated modal/card interactions and responsive layout.
