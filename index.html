@@ -240,6 +240,27 @@ button:hover{filter:none;transform:translateY(-1px)}
  .splash-scene{max-width:560px}
 }
 @media(min-width:801px) and (max-width:1100px){.shell{margin-left:235px;padding:20px}.nav{width:220px}}
+
+/* User-supplied football GIF splash — ETH Scout */
+.splash{
+ position:fixed;inset:0;z-index:99999;display:grid;place-items:center;
+ opacity:1;visibility:visible;pointer-events:auto;
+ background:radial-gradient(ellipse at 50% 35%,#28372a 0%,#171b1a 48%,#101214 100%);
+ animation:none!important;transition:opacity .55s ease,visibility .55s ease;
+}
+.splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.splash-inner{position:relative;width:min(560px,94vw);padding:28px 24px;text-align:center;animation:none}
+.splash-scene{width:min(300px,68vw);height:min(300px,68vw);max-width:300px;max-height:300px;margin:0 auto 12px;display:grid;place-items:center;overflow:hidden;border-radius:28px;background:#fff0;box-shadow:0 22px 75px #0005}
+.splash-gif{display:block;width:100%;height:100%;object-fit:contain;border-radius:24px}
+.splash-mark{width:58px;height:58px;margin:0 auto 12px;border-radius:18px;background:#c6ee5a;color:#111713;border:1px solid #e1ff9a;display:grid;place-items:center;font-size:19px;font-weight:900;letter-spacing:-1px;box-shadow:0 8px 30px #c6ee5a30}
+.splash h1{margin:0;color:#f8faf5;font-size:clamp(28px,6vw,38px);font-weight:850;letter-spacing:-1.4px}
+.splash p{margin:8px 0;color:#aeb8ae;font-size:13px;letter-spacing:.25px}
+.splash-bar{width:164px;height:4px;margin:22px auto 0;border-radius:20px;background:#ffffff20;overflow:hidden}
+.splash-bar i{display:block;width:38%;height:100%;border-radius:20px;background:#c6ee5a;transform:none;animation:splashProgress 1.15s ease-in-out infinite}
+@keyframes splashProgress{0%{transform:translateX(-110%)}100%{transform:translateX(370%)}}
+@media(max-width:480px){.splash-inner{padding:20px 18px}.splash-scene{width:min(260px,68vw);height:min(260px,68vw)}}
+@media(prefers-reduced-motion:reduce){.splash,.splash-inner,.splash-bar i{animation:none!important}.splash-bar i{width:100%;opacity:.8}}
+
 </style><style>
 .scoutpro-shell{animation:scoutFade .42s ease both}.scoutpro-hero{display:flex;justify-content:space-between;align-items:center;padding:26px;border-radius:24px;margin-bottom:16px;background:linear-gradient(125deg,#071b2b,#102e46 55%,#12634b);color:white;overflow:hidden}.scoutpro-hero h2{font-size:clamp(25px,4vw,36px);margin:10px 0}.scoutpro-hero p{max-width:600px;color:#b9d3e4}.scoutpro-icon{font-size:65px;color:#68e1b1;filter:drop-shadow(0 0 24px #68e1b1aa);animation:scoutPulse 4s ease-in-out infinite}.scoutpro-controls{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.scoutpro-controls>*{flex:1;min-width:140px}.scoutpro-results{display:grid;gap:8px}.scoutpro-row{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--border,#ddd);border-radius:14px;background:var(--card,rgba(255,255,255,.03));animation:scoutFade .25s ease both}.scoutpro-row>div:first-child{flex:1;min-width:0}.scoutpro-row small{display:block;opacity:.7;margin-top:4px}.scoutpro-chip{font-size:12px;padding:6px 9px;border-radius:999px;background:rgba(34,197,94,.13);white-space:nowrap}.scoutpro-chart-wrap{display:grid;grid-template-columns:minmax(260px,1fr) minmax(200px,1fr);gap:12px;align-items:center}.scoutpro-chart-wrap svg{width:100%;max-width:440px;margin:auto;overflow:visible}.scoutpro-legend{display:grid;gap:12px}.scoutpro-legend>div{display:flex;flex-direction:column;gap:4px}.scoutpro-legend i{width:10px;height:10px;border-radius:50%;display:inline-block}.scoutpro-legend small{opacity:.7}.scoutpro-legend b{display:flex;gap:8px;align-items:center}.scoutpro-row button{white-space:nowrap}@keyframes scoutFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes scoutPulse{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(8deg)}}@media(max-width:700px){.scoutpro-chart-wrap{grid-template-columns:1fr}.scoutpro-row{flex-wrap:wrap}.scoutpro-row>div:first-child{flex-basis:100%}.scoutpro-hero{padding:18px}}
 </style>
@@ -282,35 +303,7 @@ button:hover{filter:none;transform:translateY(-1px)}
 </style>
 </head><body><div class="splash" id="appSplash" aria-label="ETH Scout loading">
   <div class="splash-inner">
-    <div class="splash-scene" aria-hidden="true">
-      <div class="splash-glow"></div>
-      <svg viewBox="0 0 620 330" role="presentation">
-        <defs>
-          <linearGradient id="splashPitch" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#253b34"/><stop offset="1" stop-color="#111c1a"/></linearGradient>
-          <linearGradient id="splashNet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9ff80" stop-opacity=".7"/><stop offset="1" stop-color="#d9ff80" stop-opacity=".12"/></linearGradient>
-          <filter id="ballGlow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-        </defs>
-        <path d="M18 292 L602 292 L602 320 L18 320Z" fill="#b8ed54" opacity=".08"/>
-        <path d="M28 282 L592 282 M28 302 L592 302" stroke="#b8ed54" opacity=".16" stroke-width="1"/>
-        <g class="splash-goal">
-          <path d="M435 105 L575 105 L575 270 L435 270 Z" fill="url(#splashNet)" stroke="#d8ff83" stroke-width="7"/>
-          <path d="M455 108V267 M480 108V267 M505 108V267 M530 108V267 M555 108V267 M438 135H572 M438 165H572 M438 195H572 M438 225H572 M438 255H572" stroke="#d8ff83" stroke-opacity=".38" stroke-width="2"/>
-          <path d="M435 105 L458 80 L598 80 L575 105" fill="none" stroke="#d8ff83" stroke-width="5"/>
-        </g>
-        <path d="M100 278 Q250 65 438 125" fill="none" stroke="#d8ff83" stroke-opacity=".5" stroke-width="2" stroke-dasharray="7 11"/>
-        <g class="splash-player" fill="#f4f6f2">
-          <circle cx="116" cy="135" r="22"/>
-          <path d="M98 160 Q114 150 132 163 L150 223 L129 235 L117 194 L105 241 L78 234 L93 184 L75 211 L58 198Z"/>
-          <path d="M82 231 L111 235 L95 286 L72 286Z M119 231 L143 226 L168 276 L148 285Z"/>
-          <path d="M71 285 L98 285 L94 296 L62 296Z M147 280 L171 275 L183 286 L151 293Z"/>
-        </g>
-        <g class="splash-ball" filter="url(#ballGlow)">
-          <circle cx="172" cy="258" r="15" fill="#f8faf4" stroke="#d9ff80" stroke-width="3"/>
-          <path d="M172 248l7 5-3 8h-8l-3-8z M172 243v5 M157 258l8-5 M187 258l-8-5 M164 270l4-9 M180 270l-4-9" fill="#202923" stroke="#202923" stroke-width="2"/>
-        </g>
-        <path d="M180 254 Q300 110 435 130" fill="none" stroke="#d9ff80" stroke-width="2" stroke-dasharray="4 8" opacity=".75"/>
-      </svg>
-    </div>
+    <div class="splash-scene" aria-hidden="true"><img class="splash-gif" src="./assets/Splash.gif" alt="" fetchpriority="high"></div>
     <div class="splash-mark">ETH</div>
     <h1>ETH Scout</h1>
     <p>Ethiopian football · scouting intelligence</p>
@@ -783,4 +776,21 @@ function exportNativeStatsPNG(){
 }
 
 document.querySelector('#theme').onclick=()=>{theme=theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;};document.querySelector('#lang').onchange=e=>{lang=e.target.value;drawNav();render()};drawNav();render();
+
+/* Keep the splash visible for at least four seconds and until the page finishes loading. */
+(function(){
+ const splash=document.getElementById('appSplash');
+ if(!splash)return;
+ const minimumVisible=new Promise(resolve=>setTimeout(resolve,4000));
+ const pageLoaded=document.readyState==='complete'
+   ? Promise.resolve()
+   : new Promise(resolve=>window.addEventListener('load',resolve,{once:true}));
+ Promise.all([minimumVisible,pageLoaded]).then(()=>{
+   splash.classList.add('is-hidden');
+   splash.setAttribute('aria-hidden','true');
+   splash.addEventListener('transitionend',()=>splash.remove(),{once:true});
+   setTimeout(()=>{if(splash.isConnected)splash.remove()},750);
+ });
+})();
+
 </script></body></html>
