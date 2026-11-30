@@ -99,6 +99,38 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sa
 .rf-note{font-size:12px;color:var(--mut);line-height:1.5}
 .rf-embed-fallback{padding:12px;color:#4c5b50;background:#f3f7f3;font-size:13px}
 @media(max-width:650px){.scout-menu-trigger span{display:none}.scout-menu{right:0;top:65px}.rf-player-grid{grid-template-columns:1fr}.rf-frame{height:78vh;min-height:600px}.header{align-items:flex-start}.brand h1{font-size:19px}}
+
+/* Responsive repair: formation snapshot cards and team-aware statistics calculator */
+.intel-grid #intelFormations{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(145px,1fr))!important;gap:12px!important;align-items:stretch}
+#intelFormations .intel-form-card{min-width:0;width:100%;box-sizing:border-box;overflow-wrap:anywhere;padding:16px}
+#intelFormations .intel-form-card h4{font-size:20px;line-height:1.2;margin:0 0 10px;white-space:nowrap}
+#intelFormations .intel-form-card p{font-size:16px;line-height:1.4;margin:0 0 10px;white-space:nowrap}
+#intelFormations .intel-form-card small{display:block;line-height:1.5;overflow-wrap:break-word}
+.rf-team-select{margin:0 0 18px}
+.rf-team-select .rf-label{max-width:100%}
+.rf-team-select .rf-select{min-height:48px}
+.rf-team-select .rf-footnote{margin:9px 0 0;line-height:1.5}
+.rf-input-title{display:block!important;margin:18px 0 14px}
+.rf-input-title h3{margin-bottom:10px}
+.rf-input-title .rf-actions{display:flex;gap:9px;flex-wrap:wrap;margin:0}
+.rf-input-title .rf-actions button{flex:0 1 auto;min-height:44px}
+.rf-form-grid .rf-label{min-width:0}
+.rf-form-grid .rf-input{min-width:0;box-sizing:border-box}
+.rf-suite{padding-bottom:calc(105px + env(safe-area-inset-bottom))}
+@media(max-width:700px){
+ #intelFormations{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .rf-input-title .rf-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rf-input-title .rf-actions button{width:100%;padding:12px 8px;font-size:13px}
+ .rf-input-title .rf-actions button:nth-child(2){grid-column:span 2}
+ .rf-form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rf-team-select{margin-bottom:14px}
+}
+@media(max-width:390px){
+ #intelFormations{grid-template-columns:1fr!important}
+ .rf-form-grid{grid-template-columns:1fr}
+ .rf-input-title .rf-actions{grid-template-columns:1fr}
+ .rf-input-title .rf-actions button:nth-child(2){grid-column:auto}
+}
 </style><style>
 .scoutpro-shell{animation:scoutFade .42s ease both}.scoutpro-hero{display:flex;justify-content:space-between;align-items:center;padding:26px;border-radius:24px;margin-bottom:16px;background:linear-gradient(125deg,#071b2b,#102e46 55%,#12634b);color:white;overflow:hidden}.scoutpro-hero h2{font-size:clamp(25px,4vw,36px);margin:10px 0}.scoutpro-hero p{max-width:600px;color:#b9d3e4}.scoutpro-icon{font-size:65px;color:#68e1b1;filter:drop-shadow(0 0 24px #68e1b1aa);animation:scoutPulse 4s ease-in-out infinite}.scoutpro-controls{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.scoutpro-controls>*{flex:1;min-width:140px}.scoutpro-results{display:grid;gap:8px}.scoutpro-row{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--border,#ddd);border-radius:14px;background:var(--card,rgba(255,255,255,.03));animation:scoutFade .25s ease both}.scoutpro-row>div:first-child{flex:1;min-width:0}.scoutpro-row small{display:block;opacity:.7;margin-top:4px}.scoutpro-chip{font-size:12px;padding:6px 9px;border-radius:999px;background:rgba(34,197,94,.13);white-space:nowrap}.scoutpro-chart-wrap{display:grid;grid-template-columns:minmax(260px,1fr) minmax(200px,1fr);gap:12px;align-items:center}.scoutpro-chart-wrap svg{width:100%;max-width:440px;margin:auto;overflow:visible}.scoutpro-legend{display:grid;gap:12px}.scoutpro-legend>div{display:flex;flex-direction:column;gap:4px}.scoutpro-legend i{width:10px;height:10px;border-radius:50%;display:inline-block}.scoutpro-legend small{opacity:.7}.scoutpro-legend b{display:flex;gap:8px;align-items:center}.scoutpro-row button{white-space:nowrap}@keyframes scoutFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes scoutPulse{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(8deg)}}@media(max-width:700px){.scoutpro-chart-wrap{grid-template-columns:1fr}.scoutpro-row{flex-wrap:wrap}.scoutpro-row>div:first-child{flex-basis:100%}.scoutpro-hero{padding:18px}}
 </style>
@@ -337,7 +369,7 @@ function clearLineup(){lineupFormations[lineupFormation].forEach((_,i)=>delete l
 function saveLineup(){localStorage.setItem('ethscout_lineup',JSON.stringify(lineupSlots));let el=document.getElementById('lineupStatus');if(el)el.innerHTML+=' <span class="lineup-chip">Saved locally</span>';}
 function intelPage(){let clubs=[...new Set(players.map(p=>p.club).filter(Boolean))].sort();return `<div class="intel-hero"><div><div class="muted" style="color:#a8f4d0">ETH SCOUT / TACTICAL INTELLIGENCE</div><h2>Find the shape. Read the squad.</h2><p>Position coverage, best-XI suggestions and formation snapshots using available player records. Fit indicators are transparent estimates, not match-performance data.</p><div class="lineup-tools"><label>Club <select id="intelClub" onchange="drawIntelligence()">${clubs.map(c=>`<option>${c}</option>`).join('')}</select></label><button onclick="setPage('lineup')">Open XI builder ↗</button></div></div><div class="intel-orb"></div></div><div class="intel-grid"><section class="panel span6"><h3>◈ Positional coverage heatmap</h3><p class="intel-smallmuted">Coverage combines player rating availability and positional-group count.</p><div id="intelCoverage"></div></section><section class="panel span6"><h3>✦ Suggested XI</h3><p class="intel-smallmuted">Top available rated players by broad position group.</p><div id="intelBestXI"></div></section><section class="panel span12"><h3>⚑ Formation snapshots</h3><div id="intelFormations" class="intel-grid" style="margin-top:8px"></div></section><section class="panel span12"><h3>⌁ Animated shape preview</h3><p class="intel-smallmuted">Illustrative positioning animation, not a tactical simulation or tracking-data heatmap.</p><div id="intelPitch" class="intel-pitch"><div class="intel-center"></div><div class="intel-zone top"></div><div class="intel-zone bottom"></div></div></section></div>`}
 function intelPosGroup(p){let x=(p.position||'').toLowerCase();if(/goalkeeper|keeper|\bgk\b/.test(x))return 'GK';if(/def|back|centre|center/.test(x))return 'DEF';if(/mid|wing/.test(x))return 'MID';if(/forward|strik|attack/.test(x))return 'FWD';return 'UNK'}
-function drawIntelligence(){let club=document.getElementById('intelClub')?.value, squad=players.filter(p=>p.club===club),groups=['GK','DEF','MID','FWD'],coverage=document.getElementById('intelCoverage'),best=document.getElementById('intelBestXI'),forms=document.getElementById('intelFormations'),pitch=document.getElementById('intelPitch');if(!coverage||!best||!forms||!pitch)return;let scored=squad.filter(p=>Number(p.rating)>0),groupData=groups.map(g=>{let arr=squad.filter(p=>intelPosGroup(p)===g),rated=arr.filter(p=>Number(p.rating)>0),avg=rated.length? rated.reduce((a,p)=>a+Number(p.rating),0)/rated.length:0;return {g,count:arr.length,avg}});coverage.innerHTML=`<div class="intel-heat-table">${groupData.map(d=>{let v=d.avg||0,clr=v>=70?'linear-gradient(130deg,#067647,#18a56c)':v>=50?'linear-gradient(130deg,#94620b,#d69b26)':v>0?'linear-gradient(130deg,#8b2c39,#d45161)':'linear-gradient(130deg,#45515d,#687684)';return `<div class="intel-heat-cell" style="background:${clr}"><small>${d.g}</small><b>${d.avg?d.avg.toFixed(1):'—'}</b><small>${d.count} player${d.count===1?'':'s'} in group</small></div>`}).join('')}</div><p class="intel-smallmuted">${scored.length} rated players found. Unrated players are not assigned a rating.</p>`;let selected=[];groups.forEach(g=>{let arr=squad.filter(p=>intelPosGroup(p)===g).sort((a,b)=>(Number(b.rating)||0)-(Number(a.rating)||0));let take=g==='DEF'?4:g==='MID'?3:g==='FWD'?3:1;selected.push(...arr.slice(0,take))});selected=selected.slice(0,11);best.innerHTML=selected.length?`<div class="intel-list">${selected.map(p=>`<div class="intel-player-row"><div style="flex:1"><b>${p.name}</b><div class="intel-smallmuted">${p.position||'Position unknown'} · ${p.age||'—'} yrs</div></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,Number(p.rating)||0))}%"></i></div><span class="intel-chip">${p.rating||'—'}</span></div>`).join('')}</div><p class="intel-smallmuted">Suggested list uses a 1–4–3–3 group allocation (GK, DEF, MID, FWD) based on the broad position tags and available ratings; not a validated best XI.</p>`:'<p>No players found for this club.';let fs=['4-3-3','4-2-3-1','3-5-2','4-4-2'];forms.innerHTML=fs.map((f,i)=>{let alloc=f==='4-3-3'?'1 · 4 · 3 · 3':f==='4-2-3-1'?'1 · 4 · 2 · 3 · 1':f==='3-5-2'?'1 · 3 · 5 · 2':'1 · 4 · 4 · 2';return `<div class="grid-item"><div class="intel-form-card"><h4>${f}</h4><p>${alloc}</p><small class="intel-smallmuted">Formation outline · compare squad group availability above</small></div></div>`}).join('');let coords=[[50,91],[20,73],[40,75],[60,75],[80,73],[30,53],[50,58],[70,53],[22,30],[50,28],[78,30]],names=selected;pitch.querySelectorAll('.intel-marker').forEach(e=>e.remove());coords.forEach((xy,i)=>{let p=names[i],m=document.createElement('div');m.className='intel-marker';m.style.left=xy[0]+'%';m.style.top=xy[1]+'%';m.style.animationDelay=(i*0.08)+'s';m.innerHTML=p?`${p.name}<small>${p.rating||'—'}</small>`:`Slot ${i+1}<small>empty</small>`;pitch.appendChild(m)});}
+function drawIntelligence(){let club=document.getElementById('intelClub')?.value, squad=players.filter(p=>p.club===club),groups=['GK','DEF','MID','FWD'],coverage=document.getElementById('intelCoverage'),best=document.getElementById('intelBestXI'),forms=document.getElementById('intelFormations'),pitch=document.getElementById('intelPitch');if(!coverage||!best||!forms||!pitch)return;let scored=squad.filter(p=>Number(p.rating)>0),groupData=groups.map(g=>{let arr=squad.filter(p=>intelPosGroup(p)===g),rated=arr.filter(p=>Number(p.rating)>0),avg=rated.length? rated.reduce((a,p)=>a+Number(p.rating),0)/rated.length:0;return {g,count:arr.length,avg}});coverage.innerHTML=`<div class="intel-heat-table">${groupData.map(d=>{let v=d.avg||0,clr=v>=70?'linear-gradient(130deg,#067647,#18a56c)':v>=50?'linear-gradient(130deg,#94620b,#d69b26)':v>0?'linear-gradient(130deg,#8b2c39,#d45161)':'linear-gradient(130deg,#45515d,#687684)';return `<div class="intel-heat-cell" style="background:${clr}"><small>${d.g}</small><b>${d.avg?d.avg.toFixed(1):'—'}</b><small>${d.count} player${d.count===1?'':'s'} in group</small></div>`}).join('')}</div><p class="intel-smallmuted">${scored.length} rated players found. Unrated players are not assigned a rating.</p>`;let selected=[];groups.forEach(g=>{let arr=squad.filter(p=>intelPosGroup(p)===g).sort((a,b)=>(Number(b.rating)||0)-(Number(a.rating)||0));let take=g==='DEF'?4:g==='MID'?3:g==='FWD'?3:1;selected.push(...arr.slice(0,take))});selected=selected.slice(0,11);best.innerHTML=selected.length?`<div class="intel-list">${selected.map(p=>`<div class="intel-player-row"><div style="flex:1"><b>${p.name}</b><div class="intel-smallmuted">${p.position||'Position unknown'} · ${p.age||'—'} yrs</div></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,Number(p.rating)||0))}%"></i></div><span class="intel-chip">${p.rating||'—'}</span></div>`).join('')}</div><p class="intel-smallmuted">Suggested list uses a 1–4–3–3 group allocation (GK, DEF, MID, FWD) based on the broad position tags and available ratings; not a validated best XI.</p>`:'<p>No players found for this club.';let fs=['4-3-3','4-2-3-1','3-5-2','4-4-2'];forms.innerHTML=fs.map((f,i)=>{let alloc=f==='4-3-3'?'1 · 4 · 3 · 3':f==='4-2-3-1'?'1 · 4 · 2 · 3 · 1':f==='3-5-2'?'1 · 3 · 5 · 2':'1 · 4 · 4 · 2';return `<div class="intel-form-card"><h4>${f}</h4><p>${alloc}</p><small class="intel-smallmuted">Formation outline · compare squad group availability above</small></div>`}).join('');let coords=[[50,91],[20,73],[40,75],[60,75],[80,73],[30,53],[50,58],[70,53],[22,30],[50,28],[78,30]],names=selected;pitch.querySelectorAll('.intel-marker').forEach(e=>e.remove());coords.forEach((xy,i)=>{let p=names[i],m=document.createElement('div');m.className='intel-marker';m.style.left=xy[0]+'%';m.style.top=xy[1]+'%';m.style.animationDelay=(i*0.08)+'s';m.innerHTML=p?`${p.name}<small>${p.rating||'—'}</small>`:`Slot ${i+1}<small>empty</small>`;pitch.appendChild(m)});}
 
 /* Scout Pro · multi-player radar, candidate ranking & shortlist */
 const scoutProKey='ethScoutScoutProShortlistV1';
@@ -481,18 +513,61 @@ function exportNativeComparisonPNG(){
 function nativeStatsState(){try{return JSON.parse(localStorage.getItem('ethscout_stats_form')||'{}')}catch(e){return {}}}
 function nativeStatsPage(){
  let saved=nativeStatsState();
- return `<div class="rf-suite"><section class="rf-suite-head"><div><span class="rf-eyebrow">ETH SCOUT / PERFORMANCE ANALYTICS</span><h2>Football statistics calculator</h2><p>Track team or player performance. Enter match totals to calculate rates, efficiency, xG output and a shareable performance profile.</p></div><span class="rf-live-dot">LIVE CALCULATIONS</span></section>
- <section class="rf-card"><div class="rf-card-title"><h3>Match data input</h3><div class="rf-actions"><button onclick="resetNativeStats()">Reset</button><button onclick="exportNativeStatsPNG()">Export stats as PNG</button><button onclick="exportNativeStats()">Export data</button></div></div>
- <div class="rf-form-grid"><label class="rf-label">REPORT NAME<input class="rf-input" id="calcName" value="${saved.name||'Player / Team report'}" oninput="saveNativeStatsState()"></label>${nativeStatsFields.map(([label,id,def])=>`<label class="rf-label">${label.toUpperCase()}<input class="rf-input" id="calc${id[0].toUpperCase()+id.slice(1)}" type="number" min="0" step="any" value="${saved[id]??def}" oninput="calculateNativeStats()"></label>`).join('')}</div></section>
+ const selectedTeam=saved.team||'';
+ return `<div class="rf-suite">
+ <section class="rf-suite-head"><div><span class="rf-eyebrow">ETH SCOUT / PERFORMANCE ANALYTICS</span><h2>Football statistics calculator</h2><p>Choose a club from the ETH Scout database. Match totals are prefilled from imported results where available; additional performance metrics can be entered manually.</p></div><span class="rf-live-dot">LIVE CALCULATIONS</span></section>
+ <section class="rf-card">
+  <div class="rf-card-title"><h3>Team & match data</h3></div>
+  <div class="rf-team-select">
+   <label class="rf-label">SELECT TEAM FROM ETH SCOUT DATABASE
+    <select class="rf-select" id="calcTeam" onchange="selectNativeStatsTeam(this.value)">
+     <option value="">Choose an available team</option>${teams.map(t=>`<option value="${String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}" ${selectedTeam===t?'selected':''}>${t}</option>`).join('')}
+    </select>
+   </label>
+   <p id="teamStatsSourceNote" class="rf-footnote">${selectedTeam?'Selected club: '+selectedTeam+'. Match totals are based on imported ETH Scout results where available.':'Select a club to load its imported match record.'}</p>
+  </div>
+  <div class="rf-card-title rf-input-title"><h3>Match data input</h3><div class="rf-actions">
+   <button onclick="resetNativeStats()">Reset</button>
+   <button onclick="exportNativeStatsPNG()">Export stats as PNG</button>
+   <button onclick="exportNativeStats()">Export data</button>
+  </div></div>
+  <div class="rf-form-grid">
+   <label class="rf-label">REPORT NAME<input class="rf-input" id="calcName" value="${String(saved.name||'Team report').replace(/"/g,'&quot;')}" oninput="saveNativeStatsState()"></label>
+   ${nativeStatsFields.map(([label,id,def])=>`<label class="rf-label">${label.toUpperCase()}<input class="rf-input" id="calc${id[0].toUpperCase()+id.slice(1)}" type="number" min="0" step="any" value="${saved[id]??def}" oninput="calculateNativeStats()"></label>`).join('')}
+  </div>
+ </section>
  <section class="rf-card"><div class="rf-card-title"><h3>Calculated performance</h3><span class="rf-muted">Based on entered match data</span></div><div id="nativeStatsResults" class="rf-stat-results"></div></section>
  <section class="rf-card"><div class="rf-card-title"><h3>Performance radar</h3><span class="rf-muted">Normalized indicators · 0–100</span></div><div id="nativeStatsRadar" class="rf-chart-panel"></div><div id="nativeStatsInsights" class="rf-strength-grid"></div></section>
- <p class="rf-footnote">xG is entered by the scout or imported from a licensed data source; this calculator does not estimate xG from shots. All calculated values are based on the data you enter.</p></div>`;
+ <p class="rf-footnote">Team results are derived from imported match scores and available match statistics. xG, passing totals and other unavailable metrics must be entered by the scout; they are not invented or inferred.</p>
+ </div>`;
 }
 function statNum(id){return Math.max(0,Number(document.getElementById('calc'+id)?.value)||0)}
 function saveNativeStatsState(){
- let s={name:document.getElementById('calcName')?.value||'Player / Team report'};
+ let s={name:document.getElementById('calcName')?.value||'Team report',team:document.getElementById('calcTeam')?.value||''};
  nativeStatsFields.forEach(([l,id])=>s[id]=statNum(id[0].toUpperCase()+id.slice(1)));
  localStorage.setItem('ethscout_stats_form',JSON.stringify(s));
+}
+function selectNativeStatsTeam(team){
+ const set=(key,value)=>{let el=document.getElementById('calc'+key);if(el)el.value=value};
+ if(!team){let note=document.getElementById('teamStatsSourceNote');if(note)note.textContent='Choose a team to load its imported match record.';saveNativeStatsState();calculateNativeStats();return;}
+ const rows=historicalMatches.filter(m=>(m.home===team||m.away===team)&&m.hg!=null&&m.ag!=null);
+ let matches=0,goals=0,wins=0,draws=0,losses=0,shots=0,sot=0;
+ rows.forEach(m=>{
+  const home=m.home===team, gf=Number(home?m.hg:m.ag)||0,ga=Number(home?m.ag:m.hg)||0;
+  matches++;goals+=gf;if(gf>ga)wins++;else if(gf===ga)draws++;else losses++;
+  const side=home?0:1,st=m.stats||{};
+  shots+=Number(st.total_shots?.[side])||0;
+  sot+=Number(st.shots_on_target?.[side])||0;
+ });
+ set('Matches',matches);set('Goals',goals);set('Wins',wins);set('Draws',draws);set('Losses',losses);set('Shots',shots);set('Sot',sot);
+ set('Minutes',0);set('Assists',0);set('Xg',0);set('Passes',0);set('PassesOK',0);
+ ['Tackles','Interceptions','Clearances','Progressive','Dribbles','BoxTouches'].forEach(k=>set(k,0));
+ const name=document.getElementById('calcName');if(name)name.value=team+' · Team report';
+ const note=document.getElementById('teamStatsSourceNote');
+ if(note)note.textContent=matches
+  ? `${matches} imported match records found for ${team}. Goals and W/D/L are filled from scores; shots are filled only where match statistics exist. Passing, xG and player-level metrics remain manual.`
+  : `No matching imported match records were found for ${team}. You can still enter match totals manually.`;
+ saveNativeStatsState();calculateNativeStats();
 }
 function nativeStatsMetrics(){
  let m=statNum('Matches'),minutes=statNum('Minutes'),shots=statNum('Shots'),sot=statNum('Sot'),passes=statNum('Passes'),wins=statNum('Wins'),draws=statNum('Draws');
@@ -539,7 +614,7 @@ function resetNativeStats(){
  calculateNativeStats();
 }
 function exportNativeStats(){
- let rows=[['Report',document.getElementById('calcName')?.value||'Player / Team report'],...nativeStatsFields.map(([l,id])=>[l,statNum(id[0].toUpperCase()+id.slice(1))]),...nativeStatsMetrics().map(([l,v,s])=>[l,v===null?'N/A':v.toFixed(2)+s])];
+ let rows=[['Team',document.getElementById('calcTeam')?.value||'Not selected'],['Report',document.getElementById('calcName')?.value||'Team report'],...nativeStatsFields.map(([l,id])=>[l,statNum(id[0].toUpperCase()+id.slice(1))]),...nativeStatsMetrics().map(([l,v,s])=>[l,v===null?'N/A':v.toFixed(2)+s])];
  downloadTextFile(['ETH SCOUT · FOOTBALL STATS REPORT',...rows.map(r=>r.join(': '))].join('\n'),'ETH_Scout_Football_Stats.txt');
 }
 function exportScoutGraphic(title,series,labels,footer){

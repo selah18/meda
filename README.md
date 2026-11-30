@@ -105,3 +105,12 @@ The Tactical Board, Player Comparison and Stats Calculator are now built directl
 - Comparison grades and calculator inputs are stored in the current browser's local storage. They are not synchronized across devices or scouts.
 - Percentile grades are user-entered assessments, not verified league percentiles. xG is entered by the scout or supplied by a licensed data source; the calculator does not infer xG.
 - PNG exports are generated locally in the browser; no third-party embeds are used.
+
+
+## UI repair and team-aware statistics update
+
+- Fixed Formation snapshots so the four formation cards use a responsive two-column/mobile grid instead of collapsing into narrow columns.
+- Added a team selector to the Football Statistics Calculator, populated from the clubs already present in `players.json`.
+- Selecting a team fills matches played, goals, wins, draws, losses, and available shot totals from matching imported records in `matches.json`.
+- Metrics not present in the imported records (including xG, passing totals and player-level metrics) remain editable and are not fabricated.
+- Improved mobile action-button layout and added safe spacing above the fixed bottom navigation.
