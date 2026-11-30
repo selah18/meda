@@ -87,3 +87,11 @@ Added an offline Match History & Club Intelligence view, season filtering, club-
 - Candidate score is a clearly labeled heuristic using only dataset rating, age and value—not hidden or fabricated performance attributes.
 - Saved targets and scouting notes persist locally; reports can be exported as text dossiers.
 - Candidate dossiers provide source fields and caveats; club match history is not presented as individual appearances.
+
+## Native tactical & recruitment tools (November 2026)
+The Tactical Board, Player Comparison and Stats Calculator are now built directly into ETH Scout. They do not embed or depend on Renderfoot pages.
+- Tactical Board reuses the local Ethiopian club player database, supports formation selection, drag-and-drop player placement, saved XIs, coaching notes and text export.
+- Player Comparison selects two actual records from `players.json`, displays supplied profile fields side by side, supports scout-entered 0–100 assessments stored locally, and exports a comparison report.
+- Stats Calculator accepts verified match totals and calculates per-match rates, shot/pass accuracy, win rate and points per match, with text export.
+- Tactical lineups, comparison grades and coaching notes are stored in the browser's local storage. They are not synced between devices.
+- The player dataset does not contain complete event-level performance statistics. Scout-entered grades and manually entered totals are clearly distinguished from source data.
