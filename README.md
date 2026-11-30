@@ -87,3 +87,9 @@ Added an offline Match History & Club Intelligence view, season filtering, club-
 - Candidate score is a clearly labeled heuristic using only dataset rating, age and value—not hidden or fabricated performance attributes.
 - Saved targets and scouting notes persist locally; reports can be exported as text dossiers.
 - Candidate dossiers provide source fields and caveats; club match history is not presented as individual appearances.
+
+## Executive & Coaching Studio Integration
+
+A standalone Executive Studio is integrated at `executive-studio/index.html` and accessible from the ETH Scout navigation as **Executive Studio**. It includes club executive overview, contract register, financial planning, recruitment pipeline, performance snapshot trends, tactical boards, simulation and boardroom report tools.
+
+This module is locally stored in the browser and works without an API connection. It is embedded in the app view and can also be opened in a separate window.
