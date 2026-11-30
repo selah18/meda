@@ -95,3 +95,13 @@ The Tactical Board, Player Comparison and Stats Calculator are now built directl
 - Stats Calculator accepts verified match totals and calculates per-match rates, shot/pass accuracy, win rate and points per match, with text export.
 - Tactical lineups, comparison grades and coaching notes are stored in the browser's local storage. They are not synced between devices.
 - The player dataset does not contain complete event-level performance statistics. Scout-entered grades and manually entered totals are clearly distinguished from source data.
+
+
+## Native tactical and performance tools (latest upgrade)
+- The header **Scouting tools** menu now lists the full app toolset, grouped by recruitment, performance/tactics, and league/workspace.
+- **Tactical board** remains native to ETH Scout and uses the imported club/player squad data.
+- **Player comparison** provides two-player selection from the imported player database, editable 0–100 scout percentile grades, side-by-side profiles, strengths/development focus, a radar chart, and a PNG export.
+- **Football statistics calculator** accepts player/team match totals and calculates goals/assists/xG per match, shot accuracy, pass accuracy, win percentage, points per match, minutes per match, and goals-minus-xG. It includes a normalized performance radar and PNG export.
+- Comparison grades and calculator inputs are stored in the current browser's local storage. They are not synchronized across devices or scouts.
+- Percentile grades are user-entered assessments, not verified league percentiles. xG is entered by the scout or supplied by a licensed data source; the calculator does not infer xG.
+- PNG exports are generated locally in the browser; no third-party embeds are used.
