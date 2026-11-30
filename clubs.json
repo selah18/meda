@@ -1,0 +1,261 @@
+[
+  {
+    "id": "sidama-bunna",
+    "name": "Sidama Bunna",
+    "aliases": [
+      "Sidama Bunna"
+    ],
+    "city": "Hawassa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Sidama_Bunna.png",
+    "reported_squad_size": 37,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "saint-george",
+    "name": "Saint George",
+    "aliases": [
+      "Saint George",
+      "Kidus Giorgis"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Kidus_Giorgis.png",
+    "reported_squad_size": 41,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "ethiopian-coffee",
+    "name": "Ethiopian Coffee",
+    "aliases": [
+      "Ethiopian Coffee",
+      "Ethiopia Bunna"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Ethiopia_Bunna_SC.png",
+    "reported_squad_size": 41,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "ethiopian-insurance",
+    "name": "Ethiopian Insurance",
+    "aliases": [
+      "Ethiopian Insurance",
+      "Ethiopia Medhin"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Ethiopia_Medin_(insurance)_SC.png",
+    "reported_squad_size": 40,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "ethiopia-nigd-bank",
+    "name": "Ethiopia Nigd Bank",
+    "aliases": [
+      "Ethiopia Nigd Bank"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Ethiopia_Nigd_Bank_SA_(CBE).png",
+    "reported_squad_size": 45,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "mechal",
+    "name": "Mechal",
+    "aliases": [
+      "Mechal"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Mechal.png",
+    "reported_squad_size": 35,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "ethio-electric",
+    "name": "Ethio Electric",
+    "aliases": [
+      "Ethio Electric"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Ethio_Electric.png",
+    "reported_squad_size": 36,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "sheger-ketema",
+    "name": "Sheger Ketema",
+    "aliases": [
+      "Sheger Ketema"
+    ],
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Sheger_Ketema.png",
+    "reported_squad_size": 36,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "hawassa-ketema",
+    "name": "Hawassa Ketema",
+    "aliases": [
+      "Hawassa Ketema",
+      "Hawasa Ketema"
+    ],
+    "city": "Hawassa",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Hawassa_Ketema.png",
+    "reported_squad_size": 43,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "bahir-dar-ketema",
+    "name": "Bahir Dar Ketema",
+    "aliases": [
+      "Bahir Dar Ketema",
+      "Bahirdar"
+    ],
+    "city": "Bahir Dar",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Bahir_Dar_Ketema.png",
+    "reported_squad_size": 41,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "fasil-kenema",
+    "name": "Fasil Kenema",
+    "aliases": [
+      "Fasil Kenema",
+      "Fasil Ketema"
+    ],
+    "city": "Gondar",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Fasil_Kenema.png",
+    "reported_squad_size": 32,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "adama-ketema",
+    "name": "Adama Ketema",
+    "aliases": [
+      "Adama Ketema"
+    ],
+    "city": "Adama",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Adama_Ketema.png",
+    "reported_squad_size": 38,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "wolaitta-dicha",
+    "name": "Wolaitta Dicha",
+    "aliases": [
+      "Wolaitta Dicha",
+      "Welayta Dicha"
+    ],
+    "city": "Wolaita Sodo",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Wolaitta_Dicha.png",
+    "reported_squad_size": 41,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "hadiya-hosaena",
+    "name": "Hadiya Hosaena",
+    "aliases": [
+      "Hadiya Hosaena"
+    ],
+    "city": "Hosaena",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Hadiya_Hossana.png",
+    "reported_squad_size": 33,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "negele-arsi",
+    "name": "Negele Arsi",
+    "aliases": [
+      "Negele Arsi"
+    ],
+    "city": "Negele Arsi",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Negelle_Arsi.png",
+    "reported_squad_size": 37,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "welwalo-adigrat",
+    "name": "Welwalo Adigrat University",
+    "aliases": [
+      "Welwalo Adigrat University"
+    ],
+    "city": "Adigrat",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Wolwalo_Adigrat_University.png",
+    "reported_squad_size": 34,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "halaba-ketema",
+    "name": "Halaba Ketema",
+    "aliases": [
+      "Halaba Ketema"
+    ],
+    "city": "Halaba",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Halaba_Ketema.png",
+    "reported_squad_size": 28,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  },
+  {
+    "id": "gamo-chencha",
+    "name": "Gamo Chencha FC",
+    "aliases": [
+      "Gamo Chencha FC"
+    ],
+    "city": "Arba Minch",
+    "country": "Ethiopia",
+    "league": "Ethiopian Premier League",
+    "season": "2026/27",
+    "logo": "logos/Gamo_Chencha.png",
+    "reported_squad_size": 27,
+    "squad_size_source": "ProMatch24 2026/27 club directory; indicative and subject to updates"
+  }
+]

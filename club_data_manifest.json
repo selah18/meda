@@ -1,0 +1,26 @@
+{
+  "season": "2026/27",
+  "league": "Ethiopian Premier League",
+  "club_count": 18,
+  "clubs_file": "clubs.json",
+  "players_file": "players.json",
+  "existing_player_records_preserved": 472,
+  "halaba_current_roster_records_added": 30,
+  "total_player_records": 502,
+  "logo_assets_present": 18,
+  "data_policy": "Do not infer missing player identity, shirt number, age, nationality, position, statistics or photos. reported_squad_size is an external directory count, not a verified player list.",
+  "sources": [
+    {
+      "name": "League of Africa 2026/27 club list",
+      "url": "https://www.leagueofafrica.com/ethiopia-premier-league/"
+    },
+    {
+      "name": "ProMatch24 2026/27 club directory and squad counts",
+      "url": "https://promatch24.com/league/ethiopian-premier-league/clubs/"
+    },
+    {
+      "name": "Soccer Ethiopia Halaba Ketema roster",
+      "url": "https://soccer.et/club/halaba-ketema/?season=2026-27"
+    }
+  ]
+}

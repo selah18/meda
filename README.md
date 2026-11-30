@@ -114,3 +114,12 @@ The Tactical Board, Player Comparison and Stats Calculator are now built directl
 - Selecting a team fills matches played, goals, wins, draws, losses, and available shot totals from matching imported records in `matches.json`.
 - Metrics not present in the imported records (including xG, passing totals and player-level metrics) remain editable and are not fabricated.
 - Improved mobile action-button layout and added safe spacing above the fixed bottom navigation.
+
+
+## 18-club and player data expansion
+
+Added `clubs.json` with all 18 clubs in the 2026/27 Ethiopian Premier League, canonical IDs, aliases, home cities, logo paths and reported squad-size indicators. All 18 club crest files are present in `logos/`.
+
+`players.json` preserves the 472 pre-existing player records and adds the 30 names listed on the 2026/27 Halaba Ketema roster page, with only the listed positions and shirt numbers. Existing player records are assigned `club_id` only where the source club name maps unambiguously to a current club; historical or ambiguous club records remain unassigned rather than being incorrectly attributed.
+
+`club_data_manifest.json` records the sources and coverage limitations. Squad-size counts are directory-reported counts, not verified individual player records. Do not treat them as proof that every player in each squad is already present. Missing player attributes and performance statistics remain blank rather than fabricated.
