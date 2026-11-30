@@ -74,3 +74,16 @@ Added an offline Match History & Club Intelligence view, season filtering, club-
 - Interactive club modal dashboards with season filters, recent form, goal totals, squad-age bands, player table and previous recorded matches.
 - Dashboard stats are derived from the supplied player and match data only; missing event-level stats are not fabricated.
 - Includes animated modal/card interactions and responsive layout.
+
+## Scout Pro upgrade
+- Added Scout Pro candidate finder with text, position, age and sort filters.
+- Added three-player radar comparison using available rating, age proxy, height and market-value fields. This is explicitly a data-field comparison, not a fabricated football-attribute radar.
+- Added locally saved scouting shortlist and CSV export.
+- Candidate shortlist and comparison selections are stored in browser local storage.
+
+
+## Recruitment Intelligence upgrade
+- Added Recruitment Intelligence target finder with position, age, rating, market-value ceiling, nationality and keyword filters.
+- Candidate score is a clearly labeled heuristic using only dataset rating, age and value—not hidden or fabricated performance attributes.
+- Saved targets and scouting notes persist locally; reports can be exported as text dossiers.
+- Candidate dossiers provide source fields and caveats; club match history is not presented as individual appearances.
