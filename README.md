@@ -51,3 +51,20 @@ Imported standings snapshots for all 17 seasons from the provided Ethiopian Prem
 - The Analysis dashboard now shows the selected/latest standings snapshot's league metrics, top scoring clubs, best defensive records, and an interactive season-by-season club explorer with points, goal difference, goals for/against, and form.
 - Values are sourced only from the supplied standings workbook. Latest seasons may be incomplete snapshots.
 - No API or external runtime data dependency added.
+
+
+## Match history & club intelligence
+
+Added an offline Match History & Club Intelligence view, season filtering, club-filtered historical match records and club statistics computed from matches with complete scores. Source: supplied Ethiopian Premier League HTML dataset; missing score records are not fabricated.
+
+## ScoutLab upgrade
+- Added Player Comparison Lab with side-by-side supplied dataset summaries (entries, rating, age, clubs).
+- Added locally saved scout report builder and TXT export.
+- Added club profile explorer combining available standings snapshot, scored historical match records, and squad dataset counts.
+- Scout reports are stored locally in the browser; this feature does not add an API dependency.
+
+## Recruitment Network upgrade
+- Added Recruitment Network workspace with player name, position, club and age-range filters.
+- Candidate shortlist is saved locally in browser storage; supports scout grades (1-5), status and notes.
+- Export a text scouting dossier for shortlisted players.
+- No external API or fabricated performance metrics. Supplied dataset attributes are displayed as-is.
