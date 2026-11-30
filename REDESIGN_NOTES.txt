@@ -1,0 +1,16 @@
+ETH Scout visual refresh
+========================
+
+Updated:
+- index.html: new charcoal left navigation rail and light neutral dashboard canvas.
+- Refined typography, cards, controls, tables, metric panels and responsive layouts.
+- Replaced the static emoji-only loading treatment with an animated football shot into a goal.
+- Added reduced-motion handling for accessibility.
+- Synchronized the theme toggle's initial state with the light default appearance.
+
+Preserved:
+- All original data files, logos, scripts, page content, labels and navigation destinations.
+- Existing match, player, team, scouting, comparison, tactical and statistics workflows.
+- Existing export and local-storage behavior.
+
+No supplied JSON datasets or logo assets were modified.
