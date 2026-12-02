@@ -125,16 +125,31 @@ Added `clubs.json` with all 18 clubs in the 2026/27 Ethiopian Premier League, ca
 `club_data_manifest.json` records the sources and coverage limitations. Squad-size counts are directory-reported counts, not verified individual player records. Do not treat them as proof that every player in each squad is already present. Missing player attributes and performance statistics remain blank rather than fabricated.
 
 
-## Multi-season player database update (2 December 2026)
+## Multi-season player database and profile integration (2 December 2026)
 
-The latest uploaded `meda-main(1).zip` was used as the base project. Its existing club, match, standings, champion, logo, splash, and UI files were retained. The newer charcoal/lime redesign in the uploaded `index.html` was preserved; the season-aware scouting controls and player provenance profile were merged into that page.
+The latest uploaded enriched project ZIP was used as the base. The existing application, navigation, club records, match history, standings, champion data, crests and assets were preserved. Structured player records now include verified roster snapshots, season competition statistics, source-linked individual career profiles and profile/season exports.
 
-- `players.json` and the embedded player array in `index.html` are synchronized at **859 records**.
-- All **502** player rows from the latest uploaded `players.json` were retained.
-- **357** additional season-roster records were added; **44** existing exact player/club rows were enriched with season/source fields without replacing populated legacy attributes.
-- Verified season-tagged roster evidence: **196** rows for 2026/27 and **205** rows for 2025/26.
-- **458** legacy player records remain without a confirmed season. They remain available in the app and are explicitly labelled as season-unverified.
-- `player_season_history.json`, `players_by_season.csv`, `club_season_participation.json`, `player_evidence_unseasoned.json`, `player_appearance_evidence_2026_27.json`, and `data_sources/` retain the detailed audit trail.
-- Earlier seasons are represented in standings/match/club participation data, but a complete player-by-player archive for every earlier season is not yet supported by the verified roster sources. No season or missing player statistic has been fabricated.
+- `players.json` and the embedded player array in `index.html` are synchronized at **1,054 player records** across **875 distinct names**.
+- **31** individual Soccer.et player profiles are currently verified and integrated, linked to **43** player/season records.
+- **844 distinct names** remain without an individually verified profile snapshot in this static archive. They remain searchable in ETH Scout and are included in the automated exact-name roster/profile reconciliation process where the source exposes a valid player page.
+- Season-tagged records include **319** for 2026/27 and **209** for 2025/26; **526** records still have no confirmed season.
+- `player_season_history.json` contains **585** reconciled season-history rows.
+- All **18** clubs, **3,865** match records, **17** historical standings seasons and all **18** club logos are retained.
+- Player profiles display available personal fields, career totals, season breakdowns, match form, goalkeeper metrics and relevant source links. References appear once at the bottom of each profile.
+- Missing values are not filled by guesswork. The full external profile crawl still needs its first run from GitHub Actions.
 
-See `PLAYER_DATA_COVERAGE.md`, `player_merge_report.json`, and `data_sources/source_register.csv` for details.
+See `PLAYER_DATA_COVERAGE.md`, `PLAYER_DATA_SOURCES.md`, `player_profile_sync_report.json` and `player_profile_coverage.csv` for coverage and provenance details.
+
+
+## Player profile data refresh
+
+This build stores player profile information as structured JSON. The scouting profile shows available career totals and season rows, with all external references grouped at the bottom of the profile. Missing personal fields are left blank.
+
+To pull additional public Soccer.et data after publishing this archive:
+
+1. Commit the archive contents to the repository's `main` branch.
+2. Open **Actions** in GitHub.
+3. Run **Sync player data from Soccer.et** using **Run workflow**.
+4. Review the workflow summary and its player/profile counts. A successful run commits refreshed player records, season histories, CSV exports, profile snapshots and the embedded app player data.
+
+The workflow is configured to run weekly as well. The first full crawl can take a while because it checks each available club-season roster and then opens exact player profile and season pages. The live crawl must complete successfully before claiming every available player profile is fully reconciled.

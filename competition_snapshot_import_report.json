@@ -1,0 +1,15 @@
+{
+  "as_of": "2026-12-02",
+  "source_url": "https://soccer.et/competition/cbe-ethiopian-premier-league-2026-27/",
+  "snapshot_observations": 46,
+  "outfield_rows": 25,
+  "goalkeeper_names": 14,
+  "goalkeeper_numeric_values_limited_to_explicit_clean_sheets_and_goals_conceded": true,
+  "scorer_rows": 11,
+  "player_records": 1054,
+  "unique_players": 875,
+  "updated": 46,
+  "added": 0,
+  "promoted_unseasoned_active_or_profile_records": 0,
+  "data_note": "Snapshot table statistics are season-specific and attributed to the Soccer.et competition page. Do not treat absent fields as zero."
+}

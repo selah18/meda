@@ -1,0 +1,479 @@
+{
+  "as_of": "2026-12-02",
+  "manual_profile_pages_verified": 31,
+  "profiles": [
+    {
+      "name": "Abel Yalew",
+      "profile_url": "https://soccer.et/player/abel-yalew/",
+      "current_club": "Sidama Bunna",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 99,
+        "starts": 83,
+        "minutes": 7238,
+        "goals": 38,
+        "assists": 15
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Abinet Demissie",
+      "profile_url": "https://soccer.et/player/abinet-demissie/",
+      "current_club": "Sheger Ketema",
+      "position": "Midfielder",
+      "career_summary": {
+        "appearances": 74,
+        "starts": 68,
+        "minutes": 6111,
+        "goals": 6,
+        "assists": 0,
+        "yellow_cards": 16
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Abubakar Adamu",
+      "profile_url": "https://soccer.et/player/abubakar-adamu/",
+      "current_club": "Ethiopia Bunna",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 12,
+        "starts": 12,
+        "minutes": 1080,
+        "goals": 9,
+        "assists": 0
+      },
+      "season_rows": 2
+    },
+    {
+      "name": "Abubeker Nura",
+      "profile_url": "https://soccer.et/player/abubeker-nuri/",
+      "current_club": "Ethiopia Bunna",
+      "position": "Goalkeeper",
+      "career_summary": {
+        "appearances": 123,
+        "starts": 123,
+        "minutes": 10987,
+        "goals_conceded": 123,
+        "clean_sheets": 50
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Abubeker Sanni",
+      "profile_url": "https://soccer.et/player/abubeker-sanni/",
+      "current_club": "Adama Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 124,
+        "starts": 106,
+        "minutes": 9306,
+        "goals": 27,
+        "assists": 2
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Addis Gidey",
+      "profile_url": "https://soccer.et/player/addis-gidey/",
+      "current_club": "Fasil Kenema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 102,
+        "starts": 75,
+        "minutes": 6848,
+        "goals": 36,
+        "assists": 1
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Anteneh Tefera",
+      "profile_url": "https://soccer.et/player/anteneh-tefera/",
+      "current_club": "Bahir Dar Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 83,
+        "starts": 58,
+        "minutes": 5292,
+        "goals": 34,
+        "assists": 0
+      },
+      "season_rows": 5
+    },
+    {
+      "name": "Ashenafi Elias",
+      "profile_url": "https://soccer.et/player/ashenafi-elias/",
+      "current_club": "Hadiya Hosaena",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 75,
+        "starts": 31,
+        "minutes": 3433,
+        "goals": 4,
+        "assists": 1
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Bekalu Adugna",
+      "profile_url": "https://soccer.et/player/bekalu-adugna/",
+      "current_club": "Ethiopia Medin",
+      "position": "Goalkeeper",
+      "career_summary": {},
+      "season_rows": 0
+    },
+    {
+      "name": "Biniam Ayten",
+      "profile_url": "https://soccer.et/player/biniam-ayten/",
+      "current_club": "Adama Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 97,
+        "starts": 67,
+        "minutes": 6207,
+        "goals": 26,
+        "assists": 1
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Biniam Getachew",
+      "profile_url": "https://soccer.et/player/biniam-getachew/",
+      "current_club": "Hadiya Hosaena",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 102,
+        "starts": 62,
+        "minutes": 5811,
+        "goals": 24,
+        "assists": 2
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Carlos Damtew",
+      "profile_url": "https://soccer.et/player/carlos-damtew/",
+      "current_club": "Wolwalo Adigrat University",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 89,
+        "starts": 70,
+        "minutes": 6382,
+        "goals": 26,
+        "assists": 3
+      },
+      "season_rows": 5
+    },
+    {
+      "name": "Dawit Tefera",
+      "profile_url": "https://soccer.et/player/dawit-tefera/",
+      "current_club": "Negele Arsi",
+      "position": "Midfielder",
+      "career_summary": {
+        "appearances": 137,
+        "starts": 125,
+        "minutes": 10618,
+        "goals": 23,
+        "assists": 9
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Degife Alemu",
+      "profile_url": "https://soccer.et/player/degife-alemu/",
+      "current_club": "Sidama Bunna",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 65,
+        "starts": 47,
+        "minutes": 4301,
+        "goals": 1,
+        "assists": 0,
+        "yellow_cards": 1
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Ermiyas Shumbeza",
+      "profile_url": "https://soccer.et/player/ermiyas-shumbeza/",
+      "current_club": "Ethiopia Bunna",
+      "position": "Midfielder",
+      "career_summary": {
+        "appearances": 44,
+        "starts": 23,
+        "minutes": 1912,
+        "goals": 1,
+        "assists": 0,
+        "yellow_cards": 7
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Eyob Matewos",
+      "profile_url": "https://soccer.et/player/eyob-matewos/",
+      "current_club": "Adama Ketema",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 82,
+        "starts": 72,
+        "minutes": 6124,
+        "goals": 2,
+        "assists": 2,
+        "yellow_cards": 14
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Getaneh Kebede",
+      "profile_url": "https://soccer.et/player/getaneh-kebede/",
+      "current_club": "Hawassa Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 154,
+        "starts": 152,
+        "minutes": 13517,
+        "goals": 79,
+        "assists": 16,
+        "yellow_cards": 13
+      },
+      "season_rows": 9
+    },
+    {
+      "name": "Gezahegn Desalegn",
+      "profile_url": "https://soccer.et/player/gezahegn-desalegn/",
+      "current_club": "Sheger Ketema",
+      "position": "DF",
+      "career_summary": {
+        "appearances": 43,
+        "starts": 31,
+        "minutes": 2917,
+        "goals": 1,
+        "assists": 0
+      },
+      "season_rows": 6
+    },
+    {
+      "name": "Henok Arficho",
+      "profile_url": "https://soccer.et/player/henok-arficho/",
+      "current_club": "Hadiya Hosaena",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 104,
+        "starts": 95,
+        "minutes": 8421,
+        "goals": 9,
+        "assists": 5
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Henok Ermias",
+      "profile_url": "https://soccer.et/player/henok-ermias/",
+      "current_club": "Ethiopia Nigd Bank",
+      "position": "Strikers",
+      "career_summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 1,
+        "assists": 0
+      },
+      "season_rows": 2
+    },
+    {
+      "name": "Henok Yibeltal",
+      "profile_url": "https://soccer.et/player/henok-yibeltal/",
+      "current_club": "Bahir Dar Ketema",
+      "position": "Midfielder",
+      "career_summary": {
+        "appearances": 33,
+        "starts": 13,
+        "minutes": 1339,
+        "goals": 2,
+        "assists": 0
+      },
+      "season_rows": 3
+    },
+    {
+      "name": "Kaleb Beyene",
+      "profile_url": "https://soccer.et/player/kaleb-beyene/",
+      "current_club": "Sheger Ketema",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 63,
+        "starts": 52,
+        "minutes": 4628,
+        "goals": 1,
+        "assists": 0
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Mujib Kassim",
+      "profile_url": "https://soccer.et/player/mujib-kassim/",
+      "current_club": "Adama Ketema",
+      "position": "Forward",
+      "career_summary": {},
+      "season_rows": 2
+    },
+    {
+      "name": "Natnael Daniel",
+      "profile_url": "https://soccer.et/player/natnael-daniel/",
+      "current_club": "Saint George",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 20,
+        "starts": 15,
+        "minutes": 1401,
+        "goals": 14,
+        "assists": 0
+      },
+      "season_rows": 3
+    },
+    {
+      "name": "Seid Habtamu",
+      "profile_url": "https://soccer.et/player/seid-habtamu/",
+      "current_club": "Negele Arsi",
+      "position": "Goalkeeper",
+      "career_summary": {
+        "appearances": 104,
+        "starts": 103,
+        "minutes": 9272,
+        "goals_conceded": 108,
+        "clean_sheets": 37
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Shimeket Gugsa",
+      "profile_url": "https://soccer.et/player/shimeket-gugsa/",
+      "current_club": "Halaba Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 149,
+        "starts": 138,
+        "minutes": 12027,
+        "goals": 17,
+        "assists": 18
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Simon Peter",
+      "profile_url": "https://soccer.et/player/simon-peter/",
+      "current_club": "Ethiopia Nigd Bank",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 91,
+        "starts": 76,
+        "minutes": 6636,
+        "goals": 30,
+        "assists": 3
+      },
+      "season_rows": 5
+    },
+    {
+      "name": "Tafese Solomon",
+      "profile_url": "https://soccer.et/player/tafese-solomon/",
+      "current_club": "Hawassa Ketema",
+      "position": "Midfielder",
+      "career_summary": {
+        "appearances": 118,
+        "starts": 98,
+        "minutes": 8309,
+        "goals": 12,
+        "assists": 11,
+        "yellow_cards": 11,
+        "red_cards": 1
+      },
+      "season_rows": 5
+    },
+    {
+      "name": "Tebarek Hefamo",
+      "profile_url": "https://soccer.et/player/tebarek-hefamo/",
+      "current_club": "Hawassa Ketema",
+      "position": "Forward",
+      "career_summary": {
+        "appearances": 113,
+        "starts": 69,
+        "minutes": 6841,
+        "goals": 16,
+        "assists": 5,
+        "yellow_cards": 13,
+        "red_cards": 1
+      },
+      "season_rows": 7
+    },
+    {
+      "name": "Welid Usman",
+      "profile_url": "https://soccer.et/player/welid-usman/",
+      "current_club": "Ethiopian Insurance",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 1,
+        "assists": 0
+      },
+      "season_rows": 2
+    },
+    {
+      "name": "Wondmeneh Dereje",
+      "profile_url": "https://soccer.et/player/wondmeneh-dereje/",
+      "current_club": "Bahir Dar Ketema",
+      "position": "Defender",
+      "career_summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      "season_rows": 1
+    }
+  ],
+  "new_profile_only_players_added": [],
+  "source": "Soccer.et player profile pages, season-filtered club rosters and competition player statistics; third-party sources are separately identified.",
+  "current_integrated_profile_snapshot": {
+    "verified_unique_individual_profiles": 31,
+    "profile_names": [
+      "Abel Yalew",
+      "Abinet Demissie",
+      "Abubakar Adamu",
+      "Abubeker Nura",
+      "Abubeker Sanni",
+      "Addis Gidey",
+      "Anteneh Tefera",
+      "Ashenafi Elias",
+      "Bekalu Adugna",
+      "Biniam Ayten",
+      "Biniam Getachew",
+      "Carlos Damtew",
+      "Dawit Tefera",
+      "Degife Alemu",
+      "Ermiyas Shumbeza",
+      "Eyob Matewos",
+      "Getaneh Kebede",
+      "Gezahegn Desalegn",
+      "Henok Arficho",
+      "Henok Ermias",
+      "Henok Yibeltal",
+      "Kaleb Beyene",
+      "Mujib Kassim",
+      "Natnael Daniel",
+      "Seid Habtamu",
+      "Shimeket Gugsa",
+      "Simon Peter",
+      "Tafese Solomon",
+      "Tebarek Hefamo",
+      "Welid Usman",
+      "Wondmeneh Dereje"
+    ],
+    "linked_player_records": 43,
+    "current_competition_observations": 46,
+    "season_history_rows": 585
+  },
+  "note": "The app stores structured career and season data and groups the references once at the bottom of each profile. The live all-club/all-season automated crawl is included but must be run after upload."
+}

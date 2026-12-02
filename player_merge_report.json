@@ -65,5 +65,13 @@
   "active_squad_season_unverified_added": 63,
   "appearance_only_added": 24,
   "preservation_rule": "All original 502 rows retained. Existing populated fields are not overwritten; only missing source-backed fields and provenance are added.",
-  "caveat": "This is not a complete historical registered-roster archive for every club-season. Legacy rows and active squad pages without explicit season evidence remain unassigned to a season."
+  "caveat": "The original multi-season reconciliation counts above document the earlier baseline. Current release counts are in current_release_snapshot; this is not a complete historic roster archive for every club-season.",
+  "current_release_snapshot": {
+    "player_records": 1054,
+    "unique_player_name_keys": 875,
+    "verified_individual_profiles": 31,
+    "records_linked_to_verified_profiles": 43,
+    "season_history_rows": 585,
+    "current_2026_27_competition_observations": 46
+  }
 }

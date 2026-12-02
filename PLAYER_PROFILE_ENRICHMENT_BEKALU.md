@@ -19,4 +19,4 @@ The Soccer.et profile URL could not be independently opened by the web retrieval
 
 ## Scope
 
-This is the first fully enriched example record and an implementation pattern for profile-level reconciliation. It does not mean all 948 player records now have individual-profile statistics. Other players retain their existing roster-level source status until their own individual profiles or authoritative data are verified.
+Bekalu is the profile-enrichment reference case. The current build integrates **31 verified individual Soccer.et profile pages** and links profile data to **43 player records**, with season statistics in the player history table. This does not mean all 875 distinct player names have complete personal profiles. Remaining records are retained and marked pending verification where no exact profile match is available.

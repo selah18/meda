@@ -1,0 +1,2012 @@
+[
+  {
+    "name": "Abel Yalew",
+    "player_key": "abelyalew",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abel-yalew/",
+      "verified": true,
+      "profile_name": "Abel Yalew",
+      "position_label": "Forward",
+      "current_club_name": "Sidama Bunna",
+      "summary": {
+        "appearances": 99,
+        "starts": 83,
+        "minutes": 7238,
+        "goals": 38,
+        "assists": 15
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Sidama Bunna",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Sidama Bunna",
+          "appearances": 12,
+          "starts": 12,
+          "minutes": 1080
+        },
+        {
+          "season": "2023/24",
+          "club": "Saint George",
+          "appearances": 10,
+          "starts": 10,
+          "minutes": 891
+        },
+        {
+          "season": "2022/23",
+          "club": "Saint George",
+          "appearances": 22,
+          "starts": 15,
+          "minutes": 1356
+        },
+        {
+          "season": "2021/22",
+          "club": "Saint George",
+          "appearances": 20,
+          "starts": 18,
+          "minutes": 1445
+        },
+        {
+          "season": "2020/21",
+          "club": "Saint George",
+          "appearances": 20,
+          "starts": 18,
+          "minutes": 1480
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/abel-yalew/"
+    }
+  },
+  {
+    "name": "Abinet Demissie",
+    "player_key": "abinetdemissie",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abinet-demissie/",
+      "verified": true,
+      "current_club_name": "Sheger Ketema",
+      "position_label": "Midfielder",
+      "summary": {
+        "appearances": 74,
+        "starts": 68,
+        "minutes": 6111,
+        "goals": 6,
+        "assists": 0,
+        "yellow_cards": 16
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Sheger Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 3,
+          "starts": 3,
+          "minutes": 270,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Wolaitta Dicha",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 25,
+          "minutes": 2315,
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Wolaitta Dicha",
+          "competition": "Ethiopian Premier League + Cup combined",
+          "appearances": 29,
+          "starts": 28,
+          "minutes": 2516,
+          "goals": 5,
+          "assists": 0
+        },
+        {
+          "season": "2021/22",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 10,
+          "starts": 8,
+          "minutes": 705,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2020/21",
+          "club": "Wolaitta Dicha",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 82,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/abinet-demissie/"
+    }
+  },
+  {
+    "name": "Abubakar Adamu",
+    "player_key": "abubakaradamu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abubakar-adamu/",
+      "verified": true,
+      "current_club_name": "Ethiopia Bunna",
+      "position_label": "Defender",
+      "summary": {
+        "appearances": 12,
+        "starts": 12,
+        "minutes": 1080,
+        "goals": 9,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 11,
+          "starts": 11,
+          "minutes": 990,
+          "goals": 9,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/abubakar-adamu/"
+    }
+  },
+  {
+    "name": "Abubeker Nura",
+    "player_key": "abubekernura",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abubeker-nuri/",
+      "verified": true,
+      "current_club_name": "Ethiopia Bunna",
+      "position_label": "Goalkeeper",
+      "summary": {
+        "appearances": 123,
+        "starts": 123,
+        "minutes": 10987,
+        "goals_conceded": 123,
+        "clean_sheets": 50
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Medin",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopia Medin",
+          "competition": "Ethiopian Premier League",
+          "appearances": 34,
+          "starts": 34,
+          "minutes": 3060
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Medin",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 27,
+          "minutes": 2429
+        },
+        {
+          "season": "2022/23",
+          "club": "Ethiopia Medin",
+          "competition": "Ethiopian Premier League",
+          "appearances": 30,
+          "starts": 30,
+          "minutes": 2700
+        },
+        {
+          "season": "2021/22",
+          "club": "Bahir Dar Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 9,
+          "starts": 9,
+          "minutes": 810
+        },
+        {
+          "season": "2020/21",
+          "club": "Jimma Aba Jifar",
+          "competition": "Ethiopian Premier League",
+          "appearances": 15,
+          "starts": 15,
+          "minutes": 1268
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/abubeker-nuri/"
+    }
+  },
+  {
+    "name": "Abubeker Sanni",
+    "player_key": "abubekersanni",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abubeker-sanni/",
+      "verified": true,
+      "profile_name": "Abubeker Sanni",
+      "position_label": "Forward",
+      "current_club_name": "Adama Ketema",
+      "summary": {
+        "appearances": 124,
+        "starts": 106,
+        "minutes": 9306,
+        "goals": 27,
+        "assists": 2
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Adama Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2025/26",
+          "club": "Adama Ketema",
+          "appearances": 6,
+          "starts": 6,
+          "minutes": 540
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopian Insurance",
+          "appearances": 32,
+          "starts": 32,
+          "minutes": 2793
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopian Insurance",
+          "appearances": 22,
+          "starts": 21,
+          "minutes": 1798
+        },
+        {
+          "season": "2022/23",
+          "club": "Wolkite Ketema",
+          "appearances": 27,
+          "starts": 22,
+          "minutes": 1840
+        },
+        {
+          "season": "2021/22",
+          "club": "Wolkite Ketema",
+          "appearances": 9,
+          "starts": 3,
+          "minutes": 389
+        },
+        {
+          "season": "2020/21",
+          "club": "Wolkite Ketema",
+          "appearances": 19,
+          "starts": 13,
+          "minutes": 1179
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/abubeker-sanni/"
+    }
+  },
+  {
+    "name": "Addis Gidey",
+    "player_key": "addisgidey",
+    "profile": {
+      "profile_url": "https://soccer.et/player/addis-gidey/",
+      "verified": true,
+      "profile_name": "Addis Gidey",
+      "position_label": "Forward",
+      "current_club_name": "Fasil Kenema",
+      "summary": {
+        "appearances": 102,
+        "starts": 75,
+        "minutes": 6848,
+        "goals": 36,
+        "assists": 1
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Fasil Kenema",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 12,
+          "starts": 12,
+          "minutes": 1080
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 30,
+          "starts": 27,
+          "minutes": 2343
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 28,
+          "starts": 26,
+          "minutes": 2330
+        },
+        {
+          "season": "2022/23",
+          "club": "Saint George",
+          "appearances": 10,
+          "starts": 0,
+          "minutes": 92
+        },
+        {
+          "season": "2021/22",
+          "club": "Saint George",
+          "appearances": 7,
+          "starts": 3,
+          "minutes": 248
+        },
+        {
+          "season": "2020/21",
+          "club": "Saint George",
+          "appearances": 12,
+          "starts": 6,
+          "minutes": 601
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/addis-gidey/"
+    }
+  },
+  {
+    "name": "Anteneh Tefera",
+    "player_key": "antenehtefera",
+    "profile": {
+      "profile_url": "https://soccer.et/player/anteneh-tefera/",
+      "verified": true,
+      "profile_name": "Anteneh Tefera",
+      "position_label": "Forward",
+      "current_club_name": "Bahir Dar Ketema",
+      "summary": {
+        "appearances": 83,
+        "starts": 58,
+        "minutes": 5292,
+        "goals": 34,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Bahir Dar Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Bahir Dar Ketema",
+          "appearances": 7,
+          "starts": 7,
+          "minutes": 630
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopian Coffee",
+          "appearances": 27,
+          "starts": 26,
+          "minutes": 2090
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopian Coffee",
+          "appearances": 23,
+          "starts": 16,
+          "minutes": 1389
+        },
+        {
+          "season": "2022/23",
+          "club": "Ethiopian Coffee",
+          "appearances": 21,
+          "starts": 5,
+          "minutes": 803
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/anteneh-tefera/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Ashenafi Elias",
+    "player_key": "ashenafielias",
+    "profile": {
+      "profile_url": "https://soccer.et/player/ashenafi-elias/",
+      "verified": true,
+      "profile_name": "Ashenafi Elias",
+      "position_label": "Forward",
+      "current_club_name": "Hadiya Hosaena",
+      "summary": {
+        "appearances": 75,
+        "starts": 31,
+        "minutes": 3433,
+        "goals": 4,
+        "assists": 1
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Hadiya Hosaena",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Hadiya Hosaena",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Adama Ketema",
+          "appearances": 26,
+          "starts": 15,
+          "minutes": 1605
+        },
+        {
+          "season": "2023/24",
+          "club": "Adama Ketema",
+          "appearances": 17,
+          "starts": 2,
+          "minutes": 453
+        },
+        {
+          "season": "2022/23",
+          "club": "Arba Minch Ketema",
+          "appearances": 19,
+          "starts": 8,
+          "minutes": 747
+        },
+        {
+          "season": "2021/22",
+          "club": "Arba Minch Ketema",
+          "appearances": 12,
+          "starts": 5,
+          "minutes": 538
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/ashenafi-elias/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Bekalu Adugna",
+    "player_key": "bekaluadugna",
+    "profile": {
+      "profile_url": "https://soccer.et/player/bekalu-adugna/",
+      "current_club_name": "Ethiopia Medin",
+      "position_label": "Goalkeeper",
+      "shirt_number": 22,
+      "nationality": "Ethiopia",
+      "last_five": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 4
+      },
+      "last_win": {
+        "date": "2024-06-01",
+        "days_ago_displayed": 914
+      },
+      "last_loss": {
+        "date": "2026-04-04",
+        "days_ago_displayed": 242
+      },
+      "season_tabs_displayed": [
+        "2025/26",
+        "2023/24",
+        "2022/23"
+      ],
+      "season_statistics_note": "The supplied Soccer.et screenshot shows a CBE Ethiopian Premier League 2025/26 statistics row. Its column headers are icon-only in the screenshot, so the individual numeric cells were not assigned stat labels.",
+      "game_log_2025_26": "No data for the selected season (as displayed in the supplied Soccer.et screenshot).",
+      "visible_profile_sections": [
+        "Season Statistics",
+        "Game Log",
+        "Season Record",
+        "Career"
+      ],
+      "source_url": "https://soccer.et/player/bekalu-adugna/",
+      "source_capture_note": "Transcribed from the user-provided Soccer.et screenshots on 2026-12-02; live page HTML was not independently retrievable in this session."
+    }
+  },
+  {
+    "name": "Biniam Ayten",
+    "player_key": "biniamayten",
+    "profile": {
+      "profile_url": "https://soccer.et/player/biniam-ayten/",
+      "verified": true,
+      "profile_name": "Biniam Ayten",
+      "position_label": "Forward",
+      "current_club_name": "Adama Ketema",
+      "summary": {
+        "appearances": 97,
+        "starts": 67,
+        "minutes": 6207,
+        "goals": 26,
+        "assists": 1
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Adama Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Adama Ketema",
+          "appearances": 7,
+          "starts": 7,
+          "minutes": 630,
+          "goals": 7
+        },
+        {
+          "season": "2024/25",
+          "club": "Adama Ketema",
+          "appearances": 24,
+          "starts": 21,
+          "minutes": 1835
+        },
+        {
+          "season": "2023/24",
+          "club": "Adama Ketema",
+          "appearances": 29,
+          "starts": 28,
+          "minutes": 2266
+        },
+        {
+          "season": "2022/23",
+          "club": "Adama Ketema",
+          "appearances": 22,
+          "starts": 8,
+          "minutes": 971
+        },
+        {
+          "season": "2021/22",
+          "club": "Adama Ketema",
+          "appearances": 8,
+          "starts": 1,
+          "minutes": 245
+        },
+        {
+          "season": "2020/21",
+          "club": "Adama Ketema",
+          "appearances": 2,
+          "starts": 0,
+          "minutes": 48
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/biniam-ayten/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Biniam Getachew",
+    "player_key": "biniamgetachew",
+    "profile": {
+      "profile_url": "https://soccer.et/player/biniam-getachew/",
+      "verified": true,
+      "profile_name": "Biniam Getachew",
+      "position_label": "Forward",
+      "current_club_name": "Hadiya Hosaena",
+      "summary": {
+        "appearances": 102,
+        "starts": 62,
+        "minutes": 5811,
+        "goals": 24,
+        "assists": 2
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Hadiya Hosaena",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "",
+          "club_history_note": "Ethiopian Coffee and Fasil Kenema",
+          "appearances": 6,
+          "starts": 6,
+          "minutes": 540
+        },
+        {
+          "season": "2024/25",
+          "club": "Fasil Kenema / Ethiopia Nigd Bank",
+          "appearances": 25,
+          "starts": 14,
+          "minutes": 1250
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 25,
+          "starts": 11,
+          "minutes": 1214
+        },
+        {
+          "season": "2022/23",
+          "club": "Diredawa Ketema",
+          "appearances": 27,
+          "starts": 24,
+          "minutes": 2046
+        },
+        {
+          "season": "2021/22",
+          "club": "Addis Ababa Ketema",
+          "appearances": 15,
+          "starts": 4,
+          "minutes": 460
+        },
+        {
+          "season": "2020/21",
+          "club": "Hambericho",
+          "appearances": 3,
+          "starts": 2,
+          "minutes": 211
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/biniam-getachew/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Carlos Damtew",
+    "player_key": "carlosdamtew",
+    "profile": {
+      "profile_url": "https://soccer.et/player/carlos-damtew/",
+      "verified": true,
+      "profile_name": "Carlos Damtew",
+      "position_label": "Forward",
+      "current_club_name": "Wolwalo Adigrat University",
+      "summary": {
+        "appearances": 89,
+        "starts": 70,
+        "minutes": 6382,
+        "goals": 26,
+        "assists": 3
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Wolwalo Adigrat University",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Wolaitta Dicha",
+          "appearances": 7,
+          "starts": 7,
+          "minutes": 630,
+          "goals": 6
+        },
+        {
+          "season": "2024/25",
+          "club": "Wolaitta Dicha",
+          "appearances": 32,
+          "starts": 29,
+          "minutes": 2466,
+          "goals": 7
+        },
+        {
+          "season": "2023/24",
+          "club": "Diredawa Ketema",
+          "appearances": 20,
+          "starts": 12,
+          "minutes": 1255,
+          "goals": 7,
+          "assists": 2
+        },
+        {
+          "season": "2022/23",
+          "club": "Lege Tafo Lege Dadi",
+          "appearances": 29,
+          "starts": 21,
+          "minutes": 1941,
+          "goals": 5,
+          "assists": 1
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/carlos-damtew/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Dawit Tefera",
+    "player_key": "dawittefera",
+    "profile": {
+      "profile_url": "https://soccer.et/player/dawit-tefera/",
+      "verified": true,
+      "profile_name": "Dawit Tefera",
+      "position_label": "Midfielder",
+      "current_club_name": "Negele Arsi",
+      "summary": {
+        "appearances": 137,
+        "starts": 125,
+        "minutes": 10618,
+        "goals": 23,
+        "assists": 9
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Negele Arsi",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Negele Arsi",
+          "appearances": 7,
+          "starts": 7,
+          "minutes": 630
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopian Insurance",
+          "appearances": 34,
+          "starts": 32,
+          "minutes": 2829
+        },
+        {
+          "season": "2023/24",
+          "club": "Saint George",
+          "appearances": 24,
+          "starts": 24,
+          "minutes": 1761
+        },
+        {
+          "season": "2022/23",
+          "club": "Saint George",
+          "appearances": 13,
+          "starts": 9,
+          "minutes": 758
+        },
+        {
+          "season": "2021/22",
+          "club": "Sidama Bunna",
+          "appearances": 25,
+          "starts": 21,
+          "minutes": 1894
+        },
+        {
+          "season": "2020/21",
+          "club": "Sidama Bunna",
+          "appearances": 24,
+          "starts": 22,
+          "minutes": 1966
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/dawit-tefera/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Degife Alemu",
+    "player_key": "degifealemu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/degife-alemu/",
+      "verified": true,
+      "current_club_name": "Sidama Bunna",
+      "position_label": "Defender",
+      "summary": {
+        "appearances": 65,
+        "starts": 47,
+        "minutes": 4301,
+        "goals": 1,
+        "assists": 0,
+        "yellow_cards": 1
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 13,
+          "starts": 8,
+          "minutes": 799,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 22,
+          "starts": 14,
+          "minutes": 1402,
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "season": "2022/23",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 12,
+          "starts": 10,
+          "minutes": 867,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2021/22",
+          "club": "Sidama Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 16,
+          "starts": 13,
+          "minutes": 1053,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/degife-alemu/"
+    }
+  },
+  {
+    "name": "Ermiyas Shumbeza",
+    "player_key": "ermiyasshumbeza",
+    "profile": {
+      "profile_url": "https://soccer.et/player/ermiyas-shumbeza/",
+      "verified": true,
+      "current_club_name": "Ethiopia Bunna",
+      "position_label": "Midfielder",
+      "summary": {
+        "appearances": 44,
+        "starts": 23,
+        "minutes": 1912,
+        "goals": 1,
+        "assists": 0,
+        "yellow_cards": 7
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 21,
+          "starts": 10,
+          "minutes": 764,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 19,
+          "starts": 10,
+          "minutes": 868,
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Cup",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2022/23",
+          "club": "Ethiopia Bunna",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 0,
+          "minutes": 10,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/ermiyas-shumbeza/"
+    }
+  },
+  {
+    "name": "Eyob Matewos",
+    "player_key": "eyobmatewos",
+    "profile": {
+      "profile_url": "https://soccer.et/player/eyob-matewos/",
+      "verified": true,
+      "profile_name": "Eyob Matewos",
+      "position_label": "Defender",
+      "current_club_name": "Adama Ketema",
+      "summary": {
+        "appearances": 82,
+        "starts": 72,
+        "minutes": 6124,
+        "goals": 2,
+        "assists": 2,
+        "yellow_cards": 14
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Adama Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2024/25",
+          "club": "Fasil Kenema",
+          "appearances": 25,
+          "starts": 23,
+          "minutes": 1896,
+          "goals": 1
+        },
+        {
+          "season": "2023/24",
+          "club": "Fasil Kenema",
+          "appearances": 17,
+          "starts": 15,
+          "minutes": 1278
+        },
+        {
+          "season": "2022/23",
+          "club": "Adama Ketema",
+          "appearances": 18,
+          "starts": 16,
+          "minutes": 1433
+        },
+        {
+          "season": "2021/22",
+          "club": "Adama Ketema",
+          "appearances": 7,
+          "starts": 4,
+          "minutes": 377
+        },
+        {
+          "season": "2020/21",
+          "club": "Adama Ketema",
+          "appearances": 13,
+          "starts": 12,
+          "minutes": 960,
+          "goals": 1,
+          "assists": 2
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/eyob-matewos/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Getaneh Kebede",
+    "player_key": "getanehkebede",
+    "profile": {
+      "profile_url": "https://soccer.et/player/getaneh-kebede/",
+      "verified": true,
+      "current_club_name": "Hawassa Ketema",
+      "position_label": "Forward",
+      "summary": {
+        "appearances": 154,
+        "starts": 152,
+        "minutes": 13517,
+        "goals": 79,
+        "assists": 16,
+        "yellow_cards": 13
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 8,
+          "starts": 8,
+          "minutes": 720,
+          "goals": 7,
+          "assists": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 31,
+          "starts": 31,
+          "minutes": 2755,
+          "goals": 13,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 28,
+          "starts": 28,
+          "minutes": 2481,
+          "goals": 9,
+          "assists": 2
+        },
+        {
+          "season": "2023/24",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Cup",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2022/23",
+          "club": "Wolkite Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 30,
+          "starts": 29,
+          "minutes": 2610,
+          "goals": 18,
+          "assists": 8
+        },
+        {
+          "season": "2021/22",
+          "club": "Wolkite Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 27,
+          "minutes": 2430,
+          "goals": 14,
+          "assists": 1
+        },
+        {
+          "season": "2020/21",
+          "club": "Kidus Giorgis",
+          "competition": "Ethiopian Premier League",
+          "appearances": 17,
+          "starts": 16,
+          "minutes": 1463,
+          "goals": 12,
+          "assists": 4
+        },
+        {
+          "season": "2017/18",
+          "club": "Kidus Giorgis",
+          "competition": "Ethiopian Premier League Knockout Cup",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/getaneh-kebede/"
+    }
+  },
+  {
+    "name": "Gezahegn Desalegn",
+    "player_key": "gezahegndesalegn",
+    "profile": {
+      "profile_url": "https://soccer.et/player/gezahegn-desalegn/",
+      "verified": true,
+      "profile_name": "Gezahegn Desalegn",
+      "position_label": "",
+      "current_club_name": "Sheger Ketema",
+      "summary": {
+        "appearances": 43,
+        "starts": 31,
+        "minutes": 2917,
+        "goals": 1,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Sheger Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2025/26",
+          "club": "Sheger Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopian Coffee",
+          "appearances": 8,
+          "starts": 4,
+          "minutes": 438
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopian Coffee",
+          "appearances": 10,
+          "starts": 9,
+          "minutes": 809
+        },
+        {
+          "season": "2022/23",
+          "club": "Ethiopian Coffee",
+          "appearances": 8,
+          "starts": 4,
+          "minutes": 321
+        },
+        {
+          "season": "2021/22",
+          "club": "Ethiopian Coffee",
+          "appearances": 13,
+          "starts": 10,
+          "minutes": 989
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/gezahegn-desalegn/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Henok Arficho",
+    "player_key": "henokarficho",
+    "profile": {
+      "profile_url": "https://soccer.et/player/henok-arficho/",
+      "verified": true,
+      "profile_name": "Henok Arficho",
+      "position_label": "Defender",
+      "current_club_name": "Hadiya Hosaena",
+      "summary": {
+        "appearances": 104,
+        "starts": 95,
+        "minutes": 8421,
+        "goals": 9,
+        "assists": 5
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Hadiya Hosaena",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Hadiya Hosaena",
+          "appearances": 4,
+          "starts": 4,
+          "minutes": 360
+        },
+        {
+          "season": "2024/25",
+          "club": "Hadiya Hosaena",
+          "appearances": 21,
+          "starts": 20,
+          "minutes": 1805
+        },
+        {
+          "season": "2023/24",
+          "club": "Hadiya Hosaena",
+          "appearances": 12,
+          "starts": 10,
+          "minutes": 902
+        },
+        {
+          "season": "2022/23",
+          "club": "Hadiya Hosaena",
+          "appearances": 25,
+          "starts": 23,
+          "minutes": 2021
+        },
+        {
+          "season": "2021/22",
+          "club": "Hadiya Hosaena",
+          "appearances": 20,
+          "starts": 18,
+          "minutes": 1593
+        },
+        {
+          "season": "2020/21",
+          "club": "Hadiya Hosaena",
+          "appearances": 21,
+          "starts": 19,
+          "minutes": 1650
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/henok-arficho/"
+    }
+  },
+  {
+    "name": "Henok Ermias",
+    "player_key": "henokermias",
+    "profile": {
+      "profile_url": "https://soccer.et/player/henok-ermias/",
+      "verified": true,
+      "profile_name": "Henok Ermias",
+      "position_label": "",
+      "current_club_name": "Ethiopia Nigd Bank",
+      "summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 1,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/henok-ermias/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Henok Yibeltal",
+    "player_key": "henokyibeltal",
+    "profile": {
+      "profile_url": "https://soccer.et/player/henok-yibeltal/",
+      "verified": true,
+      "profile_name": "Henok Yibeltal",
+      "position_label": "Midfielder",
+      "current_club_name": "Bahir Dar Ketema",
+      "summary": {
+        "appearances": 33,
+        "starts": 13,
+        "minutes": 1339,
+        "goals": 2,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Bahir Dar Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2025/26",
+          "club": "Bahir Dar Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2024/25",
+          "club": "Bahir Dar Ketema",
+          "appearances": 29,
+          "starts": 9,
+          "minutes": 979,
+          "goals": 2
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/henok-yibeltal/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Kaleb Beyene",
+    "player_key": "kalebbeyene",
+    "profile": {
+      "profile_url": "https://soccer.et/player/kaleb-beyene/",
+      "verified": true,
+      "profile_name": "Kaleb Beyene",
+      "position_label": "Defender",
+      "current_club_name": "Sheger Ketema",
+      "summary": {
+        "appearances": 63,
+        "starts": 52,
+        "minutes": 4628,
+        "goals": 1,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Sheger Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180
+        },
+        {
+          "season": "2025/26",
+          "club": "Sheger Ketema",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 135
+        },
+        {
+          "season": "2024/25",
+          "club": "Arba Minch Ketema",
+          "appearances": 22,
+          "starts": 20,
+          "minutes": 1715,
+          "goals": 1
+        },
+        {
+          "season": "2023/24",
+          "club": "Hadiya Hosaena",
+          "appearances": 17,
+          "starts": 11,
+          "minutes": 1033
+        },
+        {
+          "season": "2022/23",
+          "club": "Hadiya Hosaena",
+          "appearances": 17,
+          "starts": 16,
+          "minutes": 1495
+        },
+        {
+          "season": "2021/22",
+          "club": "Hadiya Hosaena",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "season": "2020/21",
+          "club": "Hadiya Hosaena",
+          "appearances": 3,
+          "starts": 1,
+          "minutes": 70
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/kaleb-beyene/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Mujib Kassim",
+    "player_key": "mujibkassim",
+    "profile": {
+      "profile_url": "https://soccer.et/player/mujib-kassim/",
+      "verified": true,
+      "profile_name": "Mujib Kassim",
+      "position_label": "Forward",
+      "current_club_name": "Adama Ketema",
+      "summary": {},
+      "seasons": [
+        {
+          "season": "2025/26",
+          "club": "Adama Ketema",
+          "appearances": 3,
+          "starts": 3,
+          "minutes": 270,
+          "goals": 2,
+          "assists": 0
+        },
+        {
+          "season": "2026/27",
+          "club": "Adama Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180,
+          "goals": 1
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/mujib-kassim/"
+    }
+  },
+  {
+    "name": "Natnael Daniel",
+    "player_key": "natnaeldaniel",
+    "profile": {
+      "profile_url": "https://soccer.et/player/natnael-daniel/",
+      "verified": true,
+      "profile_name": "Natnael Daniel",
+      "position_label": "Forward",
+      "current_club_name": "Saint George",
+      "summary": {
+        "appearances": 20,
+        "starts": 15,
+        "minutes": 1401,
+        "goals": 14,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Saint George",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 11,
+          "starts": 11,
+          "minutes": 990,
+          "goals": 13
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 8,
+          "starts": 3,
+          "minutes": 321
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/natnael-daniel/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Seid Habtamu",
+    "player_key": "seidhabtamu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/seid-habtamu/",
+      "verified": true,
+      "profile_name": "Seid Habtamu",
+      "position_label": "Goalkeeper",
+      "current_club_name": "Negele Arsi",
+      "summary": {
+        "appearances": 104,
+        "starts": 103,
+        "minutes": 9272,
+        "goals_conceded": 108,
+        "clean_sheets": 37
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Negele Arsi",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        },
+        {
+          "season": "2025/26",
+          "club": "Hawassa Ketema",
+          "appearances": 3,
+          "starts": 3,
+          "minutes": 270
+        },
+        {
+          "season": "2024/25",
+          "club": "Hawassa Ketema",
+          "appearances": 27,
+          "starts": 27,
+          "minutes": 2430
+        },
+        {
+          "season": "2023/24",
+          "club": "Adama Ketema",
+          "appearances": 27,
+          "starts": 27,
+          "minutes": 2414
+        },
+        {
+          "season": "2022/23",
+          "club": "Adama Ketema",
+          "appearances": 20,
+          "starts": 20,
+          "minutes": 1800
+        },
+        {
+          "season": "2021/22",
+          "club": "Wolkite Ketema",
+          "appearances": 15,
+          "starts": 14,
+          "minutes": 1278
+        },
+        {
+          "season": "2020/21",
+          "club": "Wolaitta Dicha",
+          "appearances": 4,
+          "starts": 4,
+          "minutes": 360
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/seid-habtamu/"
+    }
+  },
+  {
+    "name": "Shimeket Gugsa",
+    "player_key": "shimeketgugsa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/shimeket-gugsa/",
+      "verified": true,
+      "current_club_name": "Halaba Ketema",
+      "position_label": "Forward",
+      "summary": {
+        "appearances": 149,
+        "starts": 138,
+        "minutes": 12027,
+        "goals": 17,
+        "assists": 18
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Halaba Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 180,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Midre Genet Shire",
+          "competition": "Ethiopian Premier League",
+          "appearances": 3,
+          "starts": 3,
+          "minutes": 270
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethio Electric",
+          "competition": "Ethiopian Premier League",
+          "appearances": 29,
+          "starts": 27,
+          "minutes": 2296
+        },
+        {
+          "season": "2023/24",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 25,
+          "minutes": 2194
+        },
+        {
+          "season": "2022/23",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 24,
+          "minutes": 2148
+        },
+        {
+          "season": "2021/22",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 27,
+          "minutes": 2253
+        },
+        {
+          "season": "2020/21",
+          "club": "Fasil Kenema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 23,
+          "starts": 22,
+          "minutes": 1988
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/shimeket-gugsa/"
+    }
+  },
+  {
+    "name": "Simon Peter",
+    "player_key": "simonpeter",
+    "profile": {
+      "profile_url": "https://soccer.et/player/simon-peter/",
+      "verified": true,
+      "profile_name": "Simon Peter",
+      "position_label": "Forward",
+      "current_club_name": "Ethiopia Nigd Bank",
+      "summary": {
+        "appearances": 91,
+        "starts": 76,
+        "minutes": 6636,
+        "goals": 30,
+        "assists": 3
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 9,
+          "starts": 9,
+          "minutes": 810,
+          "goals": 7
+        },
+        {
+          "season": "2024/25",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 31,
+          "starts": 28,
+          "minutes": 2472,
+          "goals": 6
+        },
+        {
+          "season": "2023/24",
+          "club": "Ethiopia Nigd Bank",
+          "appearances": 23,
+          "starts": 13,
+          "minutes": 1123,
+          "goals": 9,
+          "assists": 1
+        },
+        {
+          "season": "2022/23",
+          "club": "Ethiopian Insurance",
+          "appearances": 27,
+          "starts": 25,
+          "minutes": 2141,
+          "goals": 8,
+          "assists": 2
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/simon-peter/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Tafese Solomon",
+    "player_key": "tafesesolomon",
+    "profile": {
+      "profile_url": "https://soccer.et/player/tafese-solomon/",
+      "verified": true,
+      "profile_name": "Tafese Solomon",
+      "position_label": "Midfielder",
+      "current_club_name": "Hawassa Ketema",
+      "summary": {
+        "appearances": 118,
+        "starts": 98,
+        "minutes": 8309,
+        "goals": 12,
+        "assists": 11,
+        "yellow_cards": 11,
+        "red_cards": 1
+      },
+      "seasons": [
+        {
+          "season": "2024/25",
+          "club": "Hawassa Ketema",
+          "appearances": 16,
+          "starts": 12,
+          "minutes": 929,
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Hawassa Ketema",
+          "appearances": 24,
+          "starts": 18,
+          "minutes": 1413,
+          "goals": 4,
+          "assists": 3
+        },
+        {
+          "season": "2022/23",
+          "club": "Fasil Kenema",
+          "appearances": 24,
+          "starts": 20,
+          "minutes": 1713,
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "season": "2021/22",
+          "club": "Ethiopian Coffee",
+          "appearances": 23,
+          "starts": 20,
+          "minutes": 1864,
+          "goals": 1,
+          "assists": 2
+        },
+        {
+          "season": "2020/21",
+          "club": "Ethiopian Coffee",
+          "appearances": 22,
+          "starts": 22,
+          "minutes": 1897,
+          "goals": 2,
+          "assists": 6
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/tafese-solomon/",
+      "last_five": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 4,
+        "draws": 1,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2025-05-16"
+      },
+      "last_loss": {
+        "date": "2025-04-03"
+      }
+    }
+  },
+  {
+    "name": "Tebarek Hefamo",
+    "player_key": "tebarekhefamo",
+    "profile": {
+      "profile_url": "https://soccer.et/player/tebarek-hefamo/",
+      "verified": true,
+      "current_club_name": "Hawassa Ketema",
+      "position_label": "Forward",
+      "summary": {
+        "appearances": 113,
+        "starts": 69,
+        "minutes": 6841,
+        "goals": 16,
+        "assists": 5,
+        "yellow_cards": 13,
+        "red_cards": 1
+      },
+      "seasons": [
+        {
+          "season": "2025/26",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 6,
+          "starts": 6,
+          "minutes": 540,
+          "goals": 5,
+          "assists": 0
+        },
+        {
+          "season": "2024/25",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 27,
+          "starts": 20,
+          "minutes": 1814,
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "season": "2023/24",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 26,
+          "starts": 16,
+          "minutes": 1641,
+          "goals": 3,
+          "assists": 4
+        },
+        {
+          "season": "2023/24",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Cup",
+          "appearances": 2,
+          "starts": 2,
+          "minutes": 157,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "season": "2022/23",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 21,
+          "starts": 11,
+          "minutes": 1259,
+          "goals": 3,
+          "assists": 0,
+          "yellow_cards": 3
+        },
+        {
+          "season": "2021/22",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 23,
+          "starts": 9,
+          "minutes": 1029,
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "season": "2020/21",
+          "club": "Hawassa Ketema",
+          "competition": "Ethiopian Premier League",
+          "appearances": 8,
+          "starts": 5,
+          "minutes": 401,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/tebarek-hefamo/"
+    }
+  },
+  {
+    "name": "Welid Usman",
+    "player_key": "welidusman",
+    "profile": {
+      "profile_url": "https://soccer.et/player/welid-usman/",
+      "verified": true,
+      "profile_name": "Welid Usman",
+      "position_label": "Defender",
+      "current_club_name": "Ethiopian Insurance",
+      "summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 1,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2026/27",
+          "club": "Ethiopian Insurance",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 1
+        },
+        {
+          "season": "2025/26",
+          "club": "Ethiopian Insurance",
+          "appearances": 0,
+          "starts": 0,
+          "minutes": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/welid-usman/",
+      "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Wondmeneh Dereje",
+    "player_key": "wondmenehdereje",
+    "profile": {
+      "profile_url": "https://soccer.et/player/wondmeneh-dereje/",
+      "verified": true,
+      "profile_name": "Wondmeneh Dereje",
+      "position_label": "Defender",
+      "current_club_name": "Bahir Dar Ketema",
+      "summary": {
+        "appearances": 1,
+        "starts": 1,
+        "minutes": 90,
+        "goals": 0,
+        "assists": 0
+      },
+      "seasons": [
+        {
+          "season": "2025/26",
+          "club": "Bahir Dar Ketema",
+          "appearances": 1,
+          "starts": 1,
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0
+        }
+      ],
+      "data_source_url": "https://soccer.et/player/wondmeneh-dereje/",
+      "snapshot_date": "2026-12-02"
+    }
+  }
+]

@@ -1,31 +1,32 @@
-# Integration QA — 2 December 2026
+# ETH Scout integration QA — 2 December 2026
 
-## Input
-- Latest user upload: `meda-main(1).zip`
-- SHA-256: `bc3f16e97e4932691780864640060a04efacd9a87f81c8b343ad40b37c466d27`
+## Snapshot validation
 
-## Preserved project data
-- Clubs: 18
-- Matches: 3865
-- Standings season keys: 17
-- Existing player rows from latest upload: 502
-- Final player rows: 859
-- Season-tagged roster rows: 401 (2025/26: 205; 2026/27: 196)
-- Legacy season-unassigned rows: 458
-- Season history rows: 401
-- Club participation rows: 267
-- Existing splash GIF and 18 club logo assets retained.
+- `players.json`: **1,054** records
+- Distinct player names: **875**
+- Verified Soccer.et profile snapshots: **31** distinct names, linked to **43** player records
+- `player_season_history.json`: **585** rows
+- `clubs.json`: **18** clubs
+- `matches.json`: **3,865** match records
+- `standings.json`: **17** season snapshots
+- Local club logo assets: **18** (plus other local artwork)
+- Profile data exports: `player_profiles.json`, `player_profile_coverage.csv`, `player_profile_web_snapshots.json`
 
-## Automated checks
-- All project JSON files parse successfully.
-- Embedded `const players` array parses as JSON and exactly matches `players.json` (859 records).
-- Inline JavaScript passes `node --check`.
-- Season filter and source-aware player profile functions are present.
-- Required app/data/assets files are present.
-- Latest uploaded visual redesign was retained; only the scouting/player data interface functions were extended.
+## Checks run
 
-## Not performed
-A full interactive browser test was not possible in this environment because no Playwright Chromium browser executable is installed. The static app has been syntax-checked and its data and asset integrity checked, but final deployment smoke-testing should still be done in the target GitHub Pages environment.
+- All JSON files parse.
+- `players.json` and the embedded `const players` array in `index.html` match exactly.
+- All 18 club logo paths referenced by `clubs.json` resolve to local files.
+- Soccer.et parser synthetic tests pass for: exact profile-title verification, career-summary extraction, selected-season extraction, roster links, competition player stats, club-name parsing when a logo placeholder appears, nationality, preferred foot and height.
+- JavaScript syntax check is included in the build validation; this archive's inline scripts are also rechecked before packaging.
 
-## Data integrity
-This is not a claim that historical player rosters are complete for every season. The 458 legacy rows remain unassigned to a season. No missing player names, photos, shirt numbers, statistics or historical affiliations were fabricated.
+## Automation
+
+The GitHub Actions workflow checks dated roster pages for all 18 clubs, discovers linked player profiles and newly listed players, requests seasons exposed by each profile, validates the data arrays and commits structured data exports and the updated `index.html`. The workflow is set to manual dispatch and weekly scheduled refresh. It has **not** yet run in GitHub for this archive; a complete external scrape is therefore not claimed in this QA report.
+
+## Known limitations
+
+- 844 of 875 distinct player names are not yet linked to an individually verified profile snapshot in this static build.
+- 526 player records remain without a confirmed season assignment.
+- No live browser session was available for visual interaction testing in this build environment.
+- Missing data remains blank. Do not interpret the presence of a player row as proof that all attributes and match statistics are available.

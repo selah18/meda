@@ -1,9 +1,16 @@
 {
   "build_date": "2026-12-02",
-  "base_archive_sha256": "e9540e0a095a39c438b8c490a1276aed7a2c028e0bd7039f0da149879a6d0b27",
-  "player_count": 948,
-  "history_count": 425,
-  "enriched_player_records": 1,
-  "enriched_player": "Bekalu Adugna",
-  "scope_warning": "Only Bekalu Adugna received individual-profile enrichment in this build; others retain prior verified roster records."
+  "base_archive": "ETH_Scout_Player_Profiles_Enriched(1).zip",
+  "player_count": 1054,
+  "unique_players": 875,
+  "verified_unique_profiles": 31,
+  "records_linked_to_verified_profiles": 43,
+  "season_history_count": 585,
+  "manual_profile_only_snapshot_complete": true,
+  "full_live_profile_sync_completed": false,
+  "clubs": 18,
+  "matches": 3865,
+  "historical_standings_seasons": 17,
+  "archive_root": "index.html at ZIP root",
+  "next_step": "Publish archive contents to main and run Actions \u2192 Sync player data from Soccer.et."
 }
