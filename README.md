@@ -123,3 +123,18 @@ Added `clubs.json` with all 18 clubs in the 2026/27 Ethiopian Premier League, ca
 `players.json` preserves the 472 pre-existing player records and adds the 30 names listed on the 2026/27 Halaba Ketema roster page, with only the listed positions and shirt numbers. Existing player records are assigned `club_id` only where the source club name maps unambiguously to a current club; historical or ambiguous club records remain unassigned rather than being incorrectly attributed.
 
 `club_data_manifest.json` records the sources and coverage limitations. Squad-size counts are directory-reported counts, not verified individual player records. Do not treat them as proof that every player in each squad is already present. Missing player attributes and performance statistics remain blank rather than fabricated.
+
+
+## Multi-season player database update (2 December 2026)
+
+The latest uploaded `meda-main(1).zip` was used as the base project. Its existing club, match, standings, champion, logo, splash, and UI files were retained. The newer charcoal/lime redesign in the uploaded `index.html` was preserved; the season-aware scouting controls and player provenance profile were merged into that page.
+
+- `players.json` and the embedded player array in `index.html` are synchronized at **859 records**.
+- All **502** player rows from the latest uploaded `players.json` were retained.
+- **357** additional season-roster records were added; **44** existing exact player/club rows were enriched with season/source fields without replacing populated legacy attributes.
+- Verified season-tagged roster evidence: **196** rows for 2026/27 and **205** rows for 2025/26.
+- **458** legacy player records remain without a confirmed season. They remain available in the app and are explicitly labelled as season-unverified.
+- `player_season_history.json`, `players_by_season.csv`, `club_season_participation.json`, `player_evidence_unseasoned.json`, `player_appearance_evidence_2026_27.json`, and `data_sources/` retain the detailed audit trail.
+- Earlier seasons are represented in standings/match/club participation data, but a complete player-by-player archive for every earlier season is not yet supported by the verified roster sources. No season or missing player statistic has been fabricated.
+
+See `PLAYER_DATA_COVERAGE.md`, `player_merge_report.json`, and `data_sources/source_register.csv` for details.

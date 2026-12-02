@@ -1,0 +1,100 @@
+[
+  {
+    "season": "2026/27",
+    "club": "Sheger Ketema",
+    "name": "Amir Abdo",
+    "stored_position": "Strikers",
+    "roster_source_position": "M"
+  },
+  {
+    "season": "2026/27",
+    "club": "Ethiopian Insurance",
+    "name": "Dawit Awlachew",
+    "stored_position": "Midfielders",
+    "roster_source_position": "M"
+  },
+  {
+    "season": "2026/27",
+    "club": "Ethiopian Insurance",
+    "name": "Samuel Saliso",
+    "stored_position": "Strikers",
+    "roster_source_position": "F"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Alazar Merne",
+    "stored_position": "Goalkeepers",
+    "roster_source_position": "GK"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Yared Bayeh",
+    "stored_position": "Defenders",
+    "roster_source_position": "DF"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Yared Matewos",
+    "stored_position": "Defenders",
+    "roster_source_position": "DF"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Moges Tumicha",
+    "stored_position": "Midfielders",
+    "roster_source_position": "DF"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Birhanu Bekele",
+    "stored_position": "Defenders",
+    "roster_source_position": "M"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Redwan Nassir",
+    "stored_position": "Midfielders",
+    "roster_source_position": "M"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Iyassu Ronde",
+    "stored_position": "Strikers",
+    "roster_source_position": "F"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Fikadu Maja",
+    "stored_position": "Defenders",
+    "roster_source_position": "F"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Temesgen Mengesha",
+    "stored_position": "Defenders",
+    "roster_source_position": "F"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sidama Bunna",
+    "name": "Abel Yalew",
+    "stored_position": "Strikers",
+    "roster_source_position": "F"
+  },
+  {
+    "season": "2025/26",
+    "club": "Sheger Ketema",
+    "name": "Amir Abdo",
+    "stored_position": "Strikers",
+    "roster_source_position": "F"
+  }
+]

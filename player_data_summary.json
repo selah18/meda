@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-02",
+  "players_total": 859,
+  "players_by_season": {
+    "2026/27": 196,
+    "2025/26": 205,
+    "season_unassigned": 458
+  },
+  "clubs_in_current_competition": 18,
+  "clubs_with_2026_27_season_roster": 7,
+  "clubs_with_2025_26_season_roster": 6,
+  "appearance_only_rows_2026_27": 24,
+  "season_unconfirmed_squad_rows": 63,
+  "historical_standings_seasons": 17,
+  "historical_player_roster_status": "incomplete_before_2025/26",
+  "latest_archive": "meda-main(1).zip",
+  "app_embedded_players": 859,
+  "historical_player_rosters_status": "incomplete before 2025/26"
+}
