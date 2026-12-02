@@ -2,7 +2,7 @@
   "as_of": "2026-12-02",
   "player_records": 4542,
   "unique_players": 1440,
-  "verified_profiles": 162,
+  "verified_profiles": 234,
   "roster_rows_discovered": 4059,
   "roster_rows_added": 0,
   "roster_rows_updated": 4059,
@@ -11,20 +11,14 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 74,
+  "profile_pages_verified": 75,
   "ambiguous_profile_names_not_auto_linked": [
     "Abinet Demissie",
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 312,
-  "profile_failures": [
-    {
-      "name": "Yitagesu Tariqu",
-      "url": "https://soccer.et/player/yitagesu-tariqu/",
-      "reason": "profile title did not exactly match player name"
-    }
-  ],
+  "season_pages_checked": 316,
+  "profile_failures": [],
   "club_page_failures": [],
   "duplicate_roster_seasons_rejected": [
     {
