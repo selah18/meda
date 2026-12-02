@@ -7,7 +7,7 @@ p=parse_profile_page(html,'https://soccer.et/player/sample-player/','Sample Play
 assert p['position_label']=='Goalkeeper'
 assert p['current_club_name']=='Kidus Giorgis'
 assert 'nationality' not in p, p
-assert p['summary']['appearances']==10 and p['summary']['minutes']==700
+assert 'summary' not in p  # avoid mistaking season-only stats for career totals
 assert p['available_seasons']==['2025-26','2024-25']
 assert 'selected_season_record' not in p
 html2='''<html><body><h1>Sample Player</h1><div>Position</div><div>Goalkeeper</div><div>Current Club</div><div>Kidus Giorgis</div><div>Season: 2025/26</div><div>Games Played</div><div>3</div><div>-</div><div>Per Game</div><div>Games Started</div><div>3</div><div>1.0</div><div>Minutes</div><div>270</div><div>90</div></body></html>'''
@@ -55,3 +55,56 @@ assert p4['last_five']==['W','L','D','W','L'], p4
 assert p4['last_five_record']=={'wins':2,'draws':1,'losses':2}, p4
 assert p4['last_win']['date']=='2024-06-01' and p4['last_loss']['date']=='2026-04-04', p4
 print('additional player personal/form fields test passed')
+
+
+# Career chart text extraction: keep club + season + numeric career rows.
+career_html = """<html><body><h1>Test Striker</h1>
+<div>Position</div><div>Forward</div><div>Current Club</div><div>Sidama Bunna</div>
+<h3>Career</h3><div>Club / Season</div>
+<div>Image Sidama Bunna 2 seasons · 2024–2026</div>
+<div>2026/27 CBE Ethiopian Premier League</div><div>1</div><div>1</div><div>90</div><div>0</div><div>0</div><div>—</div>
+<div>2025/26 CBE Ethiopian Premier League</div><div>8</div><div>8</div><div>720</div><div>7</div><div>0</div><div>—</div>
+<div>By season 2 seasons</div></body></html>"""
+pc=parse_profile_page(career_html,'https://soccer.et/player/test-striker/','Test Striker')
+assert len(pc['seasons']) == 2, pc
+assert pc['seasons'][0]['club'] == 'Sidama Bunna'
+assert pc['seasons'][1]['appearances'] == 8 and pc['seasons'][1]['goals'] == 7
+print('career chart season extraction test passed')
+
+
+# Competition top-scorer tables without position columns still provide valid stats.
+scorer_html = """<html><body><table>
+<tr><th>Rank</th><th>Player</th><th>Club</th><th>Played</th><th>Goals</th></tr>
+<tr><td>1</td><td><a href="/player/sample-scorer/">Sample Scorer</a></td><td><a href="/club/kidus-giorgis/">Kidus Giorgis</a></td><td>12</td><td>8</td></tr>
+</table></body></html>"""
+scorers=parse_competition_player_stats(scorer_html,'2024-25','https://soccer.et/competition/epl24-25/')
+assert scorers and scorers[0]['appearances']==12 and scorers[0]['goals']==8, scorers
+print('top-scorer table extraction test passed')
+
+
+# Compact selected-season stat lines are parsed from the requested season URL.
+compact_html = """<html><body><h1>Compact Stats Player</h1>
+<div>Position</div><div>Forward</div><div>Current Club</div><div>Sidama Bunna</div>
+<div>Season Record</div><div>2026/27 2025/26 2024/25 More</div>
+<div>Games Played</div><div>18 5 W 10 D 3 L</div>
+<div>Starts</div><div>12 Sub In 6</div>
+<div>Goals</div><div>4 0.30 / 90 min</div>
+<div>Assists</div><div>2 0.10 / 90 min</div>
+<div>Minutes</div><div>1,195 66 / game</div></body></html>"""
+compact=parse_profile_page(compact_html,'https://soccer.et/player/compact-stats-player/?season=2024-25','Compact Stats Player')
+assert compact['selected_season_record']['season']=='2024/25', compact
+assert compact['selected_season_record']['appearances']==18
+assert compact['selected_season_record']['starts']==12
+assert compact['selected_season_record']['goals']==4
+assert compact['selected_season_record']['minutes']==1195
+print('compact selected-season stats test passed')
+
+
+# Career aggregate is read only from the explicit career-total row.
+career_total_html = """<html><body><h1>Career Total Player</h1>
+<div>Career</div><div>Career — total · 2 seasons</div>
+<div>154</div><div>152</div><div>13,517</div><div>79</div><div>16</div><div>13 Y</div>
+</body></html>"""
+ct=parse_profile_page(career_total_html,'https://soccer.et/player/career-total-player/','Career Total Player')
+assert ct['summary']=={'appearances':154,'starts':152,'minutes':13517,'goals':79,'assists':16}, ct
+print('explicit career total parsing test passed')
