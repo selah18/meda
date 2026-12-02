@@ -2,7 +2,7 @@
   "as_of": "2026-12-02",
   "player_records": 4542,
   "unique_players": 1440,
-  "verified_profiles": 450,
+  "verified_profiles": 500,
   "roster_rows_discovered": 4059,
   "roster_rows_added": 0,
   "roster_rows_updated": 4059,
@@ -11,18 +11,128 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 74,
+  "profile_pages_verified": 52,
   "ambiguous_profile_names_not_auto_linked": [
     "Abinet Demissie",
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 287,
+  "season_pages_checked": 156,
   "profile_failures": [
     {
-      "name": "Bereket Gizawe",
-      "url": "https://soccer.et/player/bereket-gizawe/",
-      "reason": "profile title did not exactly match player name"
+      "name": "B. Ayten",
+      "url": "https://soccer.et/player/b-ayten/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "A. Beketa",
+      "url": "https://soccer.et/player/a-beketa/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "T. Semu",
+      "url": "https://soccer.et/player/t-semu/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "E. Woyasa",
+      "url": "https://soccer.et/player/e-woyasa/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "D. Teshome",
+      "url": "https://soccer.et/player/d-teshome/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "W. Geremew",
+      "url": "https://soccer.et/player/w-geremew/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "K. Koyet",
+      "url": "https://soccer.et/player/k-koyet/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "W. Adugna",
+      "url": "https://soccer.et/player/w-adugna/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "A. Petros",
+      "url": "https://soccer.et/player/a-petros/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "F. Mengistu",
+      "url": "https://soccer.et/player/f-mengistu/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "I. Legesse",
+      "url": "https://soccer.et/player/i-legesse/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "S. Asferi",
+      "url": "https://soccer.et/player/s-asferi/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "Y. Hassen",
+      "url": "https://soccer.et/player/y-hassen/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "S. Tesfaye",
+      "url": "https://soccer.et/player/s-tesfaye/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "R. Girma",
+      "url": "https://soccer.et/player/r-girma/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "L. Taddese",
+      "url": "https://soccer.et/player/l-taddese/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "Z. Anshebo",
+      "url": "https://soccer.et/player/z-anshebo/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "B. Seifu",
+      "url": "https://soccer.et/player/b-seifu/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "M. Addisu",
+      "url": "https://soccer.et/player/m-addisu/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "A. Negsh",
+      "url": "https://soccer.et/player/a-negsh/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "E. Ahmed",
+      "url": "https://soccer.et/player/e-ahmed/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "Y. Belew",
+      "url": "https://soccer.et/player/y-belew/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "G. Walelegn",
+      "url": "https://soccer.et/player/g-walelegn/",
+      "reason": "page not retrievable"
     }
   ],
   "club_page_failures": [],
