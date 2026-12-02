@@ -1,5 +1,35 @@
 [
   {
+    "name": "Abdu Samiu",
+    "player_key": "abdusamiu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abdu-samiu/",
+      "verified": true,
+      "profile_name": "Abdu Samiu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_five": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 3,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-05-06"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Abdulhamid Mubarek",
     "player_key": "abdulhamidmubarek",
     "profile": {
@@ -25,6 +55,117 @@
       },
       "last_loss": {
         "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Abdulkerim Mohammed",
+    "player_key": "abdulkerimmohammed",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abdulkerim-mohammed/",
+      "verified": true,
+      "profile_name": "Abdulkerim Mohammed",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 87,
+        "starts": 76,
+        "minutes": 6893,
+        "goals": 5,
+        "assists": 2
+      },
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-10-09"
+      },
+      "last_loss": {
+        "date": "2026-04-05"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Abdulkerim Worku",
+    "player_key": "abdulkerimworku",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abdulkerim-worku/",
+      "verified": true,
+      "profile_name": "Abdulkerim Worku",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 145,
+        "starts": 139,
+        "minutes": 11829,
+        "goals": 11,
+        "assists": 15
+      },
+      "last_five": [
+        "W",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 4,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2025-10-19"
+      },
+      "last_loss": {
+        "date": "2025-06-15"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Abduselam Yesouf",
+    "player_key": "abduselamyesouf",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abduselam-yesouf/",
+      "verified": true,
+      "profile_name": "Abduselam Yesouf",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 59,
+        "starts": 57,
+        "minutes": 5116,
+        "goals": 5,
+        "assists": 2
+      },
+      "last_five": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-03-05"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
       },
       "seasons": []
     }
@@ -99,6 +240,80 @@
       },
       "last_loss": {
         "date": "2025-06-10"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Abebe Tilahun",
+    "player_key": "abebetilahun",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abebe-tilahun/",
+      "verified": true,
+      "profile_name": "Abebe Tilahun",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 68,
+        "starts": 66,
+        "minutes": 5806,
+        "goals": 3,
+        "assists": 1
+      },
+      "last_five": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 3,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2025-06-23"
+      },
+      "last_loss": {
+        "date": "2025-05-17"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Abel Endale",
+    "player_key": "abelendale",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abel-endale/",
+      "verified": true,
+      "profile_name": "Abel Endale",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 80,
+        "starts": 57,
+        "minutes": 4741,
+        "goals": 5,
+        "assists": 1
+      },
+      "last_five": [
+        "D",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 4,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-05-14"
+      },
+      "last_loss": {
+        "date": "2025-06-04"
       },
       "seasons": []
     }
@@ -259,13 +474,51 @@
     }
   },
   {
+    "name": "Abrham Getachew",
+    "player_key": "abrhamgetachew",
+    "profile": {
+      "profile_url": "https://soccer.et/player/abrham-getachew/",
+      "verified": true,
+      "profile_name": "Abrham Getachew",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 34,
+        "starts": 28,
+        "minutes": 2469,
+        "goals": 1,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-05-30"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Abubakar Adamu",
     "player_key": "abubakaradamu",
     "profile": {
       "profile_url": "https://soccer.et/player/abubakar-adamu/",
       "verified": true,
-      "current_club_name": "Ethiopia Bunna",
-      "position_label": "Defender",
+      "profile_name": "Abubakar Adamu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 12,
         "starts": 12,
@@ -273,27 +526,25 @@
         "goals": 9,
         "assists": 0
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90
-        },
-        {
-          "season": "2025/26",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 11,
-          "starts": 11,
-          "minutes": 990,
-          "goals": 9,
-          "assists": 0
-        }
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/abubakar-adamu/"
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-05-20"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
     }
   },
   {
@@ -302,74 +553,35 @@
     "profile": {
       "profile_url": "https://soccer.et/player/abubeker-nuri/",
       "verified": true,
-      "current_club_name": "Ethiopia Bunna",
-      "position_label": "Goalkeeper",
+      "profile_name": "Abubeker Nura",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 123,
         "starts": 123,
         "minutes": 10987,
-        "goals_conceded": 123,
-        "clean_sheets": 50
+        "goals": 0,
+        "assists": 0
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90
-        },
-        {
-          "season": "2025/26",
-          "club": "Ethiopia Medin",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90
-        },
-        {
-          "season": "2024/25",
-          "club": "Ethiopia Medin",
-          "competition": "Ethiopian Premier League",
-          "appearances": 34,
-          "starts": 34,
-          "minutes": 3060
-        },
-        {
-          "season": "2023/24",
-          "club": "Ethiopia Medin",
-          "competition": "Ethiopian Premier League",
-          "appearances": 27,
-          "starts": 27,
-          "minutes": 2429
-        },
-        {
-          "season": "2022/23",
-          "club": "Ethiopia Medin",
-          "competition": "Ethiopian Premier League",
-          "appearances": 30,
-          "starts": 30,
-          "minutes": 2700
-        },
-        {
-          "season": "2021/22",
-          "club": "Bahir Dar Ketema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 9,
-          "starts": 9,
-          "minutes": 810
-        },
-        {
-          "season": "2020/21",
-          "club": "Jimma Aba Jifar",
-          "competition": "Ethiopian Premier League",
-          "appearances": 15,
-          "starts": 15,
-          "minutes": 1268
-        }
+      "last_five": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/abubeker-nuri/"
+      "last_five_record": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-06-26"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
     }
   },
   {
@@ -449,8 +661,8 @@
       "profile_url": "https://soccer.et/player/addis-gidey/",
       "verified": true,
       "profile_name": "Addis Gidey",
-      "position_label": "Forward",
-      "current_club_name": "Fasil Kenema",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 102,
         "starts": 75,
@@ -458,58 +670,25 @@
         "goals": 36,
         "assists": 1
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Fasil Kenema",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90
-        },
-        {
-          "season": "2025/26",
-          "club": "Ethiopia Nigd Bank",
-          "appearances": 12,
-          "starts": 12,
-          "minutes": 1080
-        },
-        {
-          "season": "2024/25",
-          "club": "Ethiopia Nigd Bank",
-          "appearances": 30,
-          "starts": 27,
-          "minutes": 2343
-        },
-        {
-          "season": "2023/24",
-          "club": "Ethiopia Nigd Bank",
-          "appearances": 28,
-          "starts": 26,
-          "minutes": 2330
-        },
-        {
-          "season": "2022/23",
-          "club": "Saint George",
-          "appearances": 10,
-          "starts": 0,
-          "minutes": 92
-        },
-        {
-          "season": "2021/22",
-          "club": "Saint George",
-          "appearances": 7,
-          "starts": 3,
-          "minutes": 248
-        },
-        {
-          "season": "2020/21",
-          "club": "Saint George",
-          "appearances": 12,
-          "starts": 6,
-          "minutes": 601
-        }
+      "last_five": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "D"
       ],
-      "data_source_url": "https://soccer.et/player/addis-gidey/"
+      "last_five_record": {
+        "wins": 3,
+        "draws": 2,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-05-15"
+      },
+      "last_loss": {
+        "date": "2026-01-21"
+      },
+      "seasons": []
     }
   },
   {
@@ -550,6 +729,80 @@
     }
   },
   {
+    "name": "Alazar Samuel",
+    "player_key": "alazarsamuel",
+    "profile": {
+      "profile_url": "https://soccer.et/player/alazar-samuel/",
+      "verified": true,
+      "profile_name": "Alazar Samuel",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 33,
+        "starts": 3,
+        "minutes": 432,
+        "goals": 0,
+        "assists": 3
+      },
+      "last_five": [
+        "W",
+        "D",
+        "D",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Amanuel Admassu",
+    "player_key": "amanueladmassu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/amanuel-admassu/",
+      "verified": true,
+      "profile_name": "Amanuel Admassu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 72,
+        "starts": 42,
+        "minutes": 4077,
+        "goals": 6,
+        "assists": 2
+      },
+      "last_five": [
+        "D",
+        "W",
+        "D",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-10-19"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Amanuel Endale",
     "player_key": "amanuelendale",
     "profile": {
@@ -582,6 +835,154 @@
       },
       "last_loss": {
         "date": "2024-05-31"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Amanuel Erbo",
+    "player_key": "amanuelerbo",
+    "profile": {
+      "profile_url": "https://soccer.et/player/amanuel-arbo/",
+      "verified": true,
+      "profile_name": "Amanuel Erbo",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 89,
+        "starts": 62,
+        "minutes": 5805,
+        "goals": 34,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "L",
+        "D",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-29"
+      },
+      "last_loss": {
+        "date": "2026-04-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Amanuel Gebremichael",
+    "player_key": "amanuelgebremichael",
+    "profile": {
+      "profile_url": "https://soccer.et/player/amanuel-gebremichael/",
+      "verified": true,
+      "profile_name": "Amanuel Gebremichael",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 108,
+        "starts": 85,
+        "minutes": 7542,
+        "goals": 21,
+        "assists": 6
+      },
+      "last_five": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 2,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-05-06"
+      },
+      "last_loss": {
+        "date": "2025-06-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Amanuel Terfa",
+    "player_key": "amanuelterfa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/amanuel-terfa/",
+      "verified": true,
+      "profile_name": "Amanuel Terfa",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 86,
+        "starts": 75,
+        "minutes": 6633,
+        "goals": 3,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2025-05-24"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Amanuel Yohannes",
+    "player_key": "amanuelyohannes",
+    "profile": {
+      "profile_url": "https://soccer.et/player/amanuel-yohannes/",
+      "verified": true,
+      "profile_name": "Amanuel Yohannes",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 133,
+        "starts": 124,
+        "minutes": 10907,
+        "goals": 7,
+        "assists": 3
+      },
+      "last_five": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2025-06-10"
       },
       "seasons": []
     }
@@ -661,6 +1062,43 @@
     }
   },
   {
+    "name": "Aschalew Tamene",
+    "player_key": "aschalewtamene",
+    "profile": {
+      "profile_url": "https://soccer.et/player/aschalew-tamene/",
+      "verified": true,
+      "profile_name": "Aschalew Tamene",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 119,
+        "starts": 113,
+        "minutes": 9905,
+        "goals": 4,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 3,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-04-21"
+      },
+      "last_loss": {
+        "date": "2026-10-09"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Ashenafi Elias",
     "player_key": "ashenafielias",
     "profile": {
@@ -725,6 +1163,117 @@
     }
   },
   {
+    "name": "Asrat Tunjo",
+    "player_key": "asrattunjo",
+    "profile": {
+      "profile_url": "https://soccer.et/player/asrat-tunjo/",
+      "verified": true,
+      "profile_name": "Asrat Tunjo",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 126,
+        "starts": 116,
+        "minutes": 10306,
+        "goals": 11,
+        "assists": 7
+      },
+      "last_five": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-10-16"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Bahiru Negash",
+    "player_key": "bahirunegash",
+    "profile": {
+      "profile_url": "https://soccer.et/player/bahiru-negash/",
+      "verified": true,
+      "profile_name": "Bahiru Negash",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 84,
+        "starts": 84,
+        "minutes": 7338,
+        "goals": 0,
+        "assists": 1
+      },
+      "last_five": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-04-03"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Befikadu Alemayehu",
+    "player_key": "befikadualemayehu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/befikadu-alemayehu/",
+      "verified": true,
+      "profile_name": "Befikadu Alemayehu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 61,
+        "starts": 59,
+        "minutes": 5179,
+        "goals": 5,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Benjamin Kotey",
     "player_key": "benjaminkotey",
     "profile": {
@@ -757,6 +1306,117 @@
       },
       "last_loss": {
         "date": "2025-06-25"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Bereket Amare",
+    "player_key": "bereketamare",
+    "profile": {
+      "profile_url": "https://soccer.et/player/bereket-amare/",
+      "verified": true,
+      "profile_name": "Bereket Amare",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 81,
+        "starts": 80,
+        "minutes": 6957,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-06-03"
+      },
+      "last_loss": {
+        "date": "2025-06-15"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Bereket Wolde",
+    "player_key": "bereketwolde",
+    "profile": {
+      "profile_url": "https://soccer.et/player/bereket-wolde/",
+      "verified": true,
+      "profile_name": "Bereket Wolde",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 125,
+        "starts": 102,
+        "minutes": 8920,
+        "goals": 5,
+        "assists": 2
+      },
+      "last_five": [
+        "L",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-05"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Bereket Woldeyohannes",
+    "player_key": "bereketwoldeyohannes",
+    "profile": {
+      "profile_url": "https://soccer.et/player/bereket-woldeyohannes/",
+      "verified": true,
+      "profile_name": "Bereket Woldeyohannes",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 115,
+        "starts": 114,
+        "minutes": 10239,
+        "goals": 5,
+        "assists": 3
+      },
+      "last_five": [
+        "L",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2025-10-18"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
       },
       "seasons": []
     }
@@ -873,6 +1533,43 @@
     }
   },
   {
+    "name": "Biniam Fikre",
+    "player_key": "biniamfikre",
+    "profile": {
+      "profile_url": "https://soccer.et/player/biniam-fikre/",
+      "verified": true,
+      "profile_name": "Biniam Fikre",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 110,
+        "starts": 78,
+        "minutes": 7212,
+        "goals": 25,
+        "assists": 3
+      },
+      "last_five": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-05-15"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Biniam Genetu",
     "player_key": "biniamgenetu",
     "profile": {
@@ -916,8 +1613,8 @@
       "profile_url": "https://soccer.et/player/biniam-getachew/",
       "verified": true,
       "profile_name": "Biniam Getachew",
-      "position_label": "Forward",
-      "current_club_name": "Hadiya Hosaena",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 102,
         "starts": 62,
@@ -925,60 +1622,25 @@
         "goals": 24,
         "assists": 2
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Hadiya Hosaena",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90
-        },
-        {
-          "season": "2025/26",
-          "club": "",
-          "club_history_note": "Ethiopian Coffee and Fasil Kenema",
-          "appearances": 6,
-          "starts": 6,
-          "minutes": 540
-        },
-        {
-          "season": "2024/25",
-          "club": "Fasil Kenema / Ethiopia Nigd Bank",
-          "appearances": 25,
-          "starts": 14,
-          "minutes": 1250
-        },
-        {
-          "season": "2023/24",
-          "club": "Ethiopia Nigd Bank",
-          "appearances": 25,
-          "starts": 11,
-          "minutes": 1214
-        },
-        {
-          "season": "2022/23",
-          "club": "Diredawa Ketema",
-          "appearances": 27,
-          "starts": 24,
-          "minutes": 2046
-        },
-        {
-          "season": "2021/22",
-          "club": "Addis Ababa Ketema",
-          "appearances": 15,
-          "starts": 4,
-          "minutes": 460
-        },
-        {
-          "season": "2020/21",
-          "club": "Hambericho",
-          "appearances": 3,
-          "starts": 2,
-          "minutes": 211
-        }
+      "last_five": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/biniam-getachew/",
-      "snapshot_date": "2026-12-02"
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-26"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
     }
   },
   {
@@ -1071,6 +1733,21 @@
     }
   },
   {
+    "name": "Biruk Alemayehu",
+    "player_key": "birukalemayehu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/biruk-alemayehu-2/",
+      "verified": true,
+      "profile_name": "Biruk Alemayehu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_win": {
+        "date": "2026-05-28"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Biruk Belachew",
     "player_key": "birukbelachew",
     "profile": {
@@ -1103,6 +1780,43 @@
       },
       "last_loss": {
         "date": "2026-04-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Biruk Beyene",
+    "player_key": "birukbeyene",
+    "profile": {
+      "profile_url": "https://soccer.et/player/biruk-beyene/",
+      "verified": true,
+      "profile_name": "Biruk Beyene",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 139,
+        "starts": 123,
+        "minutes": 10386,
+        "goals": 35,
+        "assists": 13
+      },
+      "last_five": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-01-16"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
       },
       "seasons": []
     }
@@ -1256,6 +1970,154 @@
     }
   },
   {
+    "name": "Chala Teshita",
+    "player_key": "chalateshita",
+    "profile": {
+      "profile_url": "https://soccer.et/player/chala-teshita/",
+      "verified": true,
+      "profile_name": "Chala Teshita",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 78,
+        "starts": 64,
+        "minutes": 5654,
+        "goals": 15,
+        "assists": 1
+      },
+      "last_five": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2025-12-30"
+      },
+      "last_loss": {
+        "date": "2025-10-20"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Charles Lukwago",
+    "player_key": "charleslukwago",
+    "profile": {
+      "profile_url": "https://soccer.et/player/charles-lukwago/",
+      "verified": true,
+      "profile_name": "Charles Lukwago",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 64,
+        "starts": 63,
+        "minutes": 5698,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2024-05-05"
+      },
+      "last_loss": {
+        "date": "2024-05-18"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Chernet Gugsa",
+    "player_key": "chernetgugsa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/chernet-gugsa/",
+      "verified": true,
+      "profile_name": "Chernet Gugsa",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 159,
+        "starts": 141,
+        "minutes": 12390,
+        "goals": 43,
+        "assists": 10
+      },
+      "last_five": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-02-21"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Dagmawi Araya",
+    "player_key": "dagmawiaraya",
+    "profile": {
+      "profile_url": "https://soccer.et/player/dagmawi-araya/",
+      "verified": true,
+      "profile_name": "Dagmawi Araya",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 62,
+        "starts": 23,
+        "minutes": 2393,
+        "goals": 2,
+        "assists": 1
+      },
+      "last_five": [
+        "D",
+        "D",
+        "L",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-05"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Damene Demissie",
     "player_key": "damenedemissie",
     "profile": {
@@ -1281,6 +2143,80 @@
       },
       "last_loss": {
         "date": "2024-03-03"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Danlad Ibrahim",
+    "player_key": "danladibrahim",
+    "profile": {
+      "profile_url": "https://soccer.et/player/danlad-ibrahim/",
+      "verified": true,
+      "profile_name": "Danlad Ibrahim",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 35,
+        "starts": 35,
+        "minutes": 3098,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-10-19"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Dawit Gebru",
+    "player_key": "dawitgebru",
+    "profile": {
+      "profile_url": "https://soccer.et/player/dawit-gebru/",
+      "verified": true,
+      "profile_name": "Dawit Gebru",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 31,
+        "starts": 25,
+        "minutes": 2245,
+        "goals": 6,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2026-03-14"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
       },
       "seasons": []
     }
@@ -1434,6 +2370,80 @@
     }
   },
   {
+    "name": "Divine Nwachukwu",
+    "player_key": "divinenwachukwu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/divine-nwachukwu/",
+      "verified": true,
+      "profile_name": "Divine Nwachukwu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 36,
+        "starts": 36,
+        "minutes": 3142,
+        "goals": 6,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-12-31"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Edwin Frimpong",
+    "player_key": "edwinfrimpong",
+    "profile": {
+      "profile_url": "https://soccer.et/player/edwin-frimpong/",
+      "verified": true,
+      "profile_name": "Edwin Frimpong",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 134,
+        "starts": 134,
+        "minutes": 12055,
+        "goals": 11,
+        "assists": 1
+      },
+      "last_five": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 4,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-04-21"
+      },
+      "last_loss": {
+        "date": "2025-05-31"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Emmanuel Laryea",
     "player_key": "emmanuellaryea",
     "profile": {
@@ -1550,79 +2560,35 @@
     "profile": {
       "profile_url": "https://soccer.et/player/ermiyas-shumbeza/",
       "verified": true,
-      "current_club_name": "Ethiopia Bunna",
-      "position_label": "Midfielder",
+      "profile_name": "Ermiyas Shumbeza",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 44,
         "starts": 23,
         "minutes": 1912,
         "goals": 1,
-        "assists": 0,
-        "yellow_cards": 7
+        "assists": 0
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2025/26",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2024/25",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 21,
-          "starts": 10,
-          "minutes": 764,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2023/24",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 19,
-          "starts": 10,
-          "minutes": 868,
-          "goals": 1,
-          "assists": 0
-        },
-        {
-          "season": "2023/24",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Cup",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2022/23",
-          "club": "Ethiopia Bunna",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 0,
-          "minutes": 10,
-          "goals": 0,
-          "assists": 0
-        }
+      "last_five": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/ermiyas-shumbeza/"
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
     }
   },
   {
@@ -1691,6 +2657,36 @@
       ],
       "data_source_url": "https://soccer.et/player/eyob-matewos/",
       "snapshot_date": "2026-12-02"
+    }
+  },
+  {
+    "name": "Ezekiel Morake",
+    "player_key": "ezekielmorake",
+    "profile": {
+      "profile_url": "https://soccer.et/player/ezekiel-morake/",
+      "verified": true,
+      "profile_name": "Ezekiel Morake",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2023-05-29"
+      },
+      "last_loss": {
+        "date": "2023-06-03"
+      },
+      "seasons": []
     }
   },
   {
@@ -1909,6 +2905,43 @@
     }
   },
   {
+    "name": "Fitsum Tilahun",
+    "player_key": "fitsumtilahun",
+    "profile": {
+      "profile_url": "https://soccer.et/player/fitsum-tilahun/",
+      "verified": true,
+      "profile_name": "Fitsum Tilahun",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 119,
+        "starts": 110,
+        "minutes": 9623,
+        "goals": 32,
+        "assists": 3
+      },
+      "last_five": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-04-26"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Fuad Abdella",
     "player_key": "fuadabdella",
     "profile": {
@@ -1946,114 +2979,151 @@
     }
   },
   {
+    "name": "Gadissa Mebrate",
+    "player_key": "gadissamebrate",
+    "profile": {
+      "profile_url": "https://soccer.et/player/gadissa-mebrate/",
+      "verified": true,
+      "profile_name": "Gadissa Mebrate",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 103,
+        "starts": 78,
+        "minutes": 6528,
+        "goals": 10,
+        "assists": 5
+      },
+      "last_five": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2025-06-03"
+      },
+      "last_loss": {
+        "date": "2025-06-25"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Gatuoch Panom",
+    "player_key": "gatuochpanom",
+    "profile": {
+      "profile_url": "https://soccer.et/player/gatuoch-panom/",
+      "verified": true,
+      "profile_name": "Gatuoch Panom",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 100,
+        "starts": 90,
+        "minutes": 7909,
+        "goals": 5,
+        "assists": 2
+      },
+      "last_five": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 2,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2025-01-06"
+      },
+      "last_loss": {
+        "date": "2024-10-22"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Geoffrey Wasswa",
+    "player_key": "geoffreywasswa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/geoffrey-wasswa/",
+      "verified": true,
+      "profile_name": "Geoffrey Wasswa",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 55,
+        "starts": 51,
+        "minutes": 4681,
+        "goals": 3,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-12-29"
+      },
+      "last_loss": {
+        "date": "2026-03-04"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Getaneh Kebede",
     "player_key": "getanehkebede",
     "profile": {
       "profile_url": "https://soccer.et/player/getaneh-kebede/",
       "verified": true,
-      "current_club_name": "Hawassa Ketema",
-      "position_label": "Forward",
+      "profile_name": "Getaneh Kebede",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
         "appearances": 154,
         "starts": 152,
         "minutes": 13517,
         "goals": 79,
-        "assists": 16,
-        "yellow_cards": 13
+        "assists": 16
       },
-      "seasons": [
-        {
-          "season": "2026/27",
-          "club": "Hawassa Ketema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2025/26",
-          "club": "Hawassa Ketema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 8,
-          "starts": 8,
-          "minutes": 720,
-          "goals": 7,
-          "assists": 0
-        },
-        {
-          "season": "2024/25",
-          "club": "Fasil Kenema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 31,
-          "starts": 31,
-          "minutes": 2755,
-          "goals": 13,
-          "assists": 0
-        },
-        {
-          "season": "2023/24",
-          "club": "Fasil Kenema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 28,
-          "starts": 28,
-          "minutes": 2481,
-          "goals": 9,
-          "assists": 2
-        },
-        {
-          "season": "2023/24",
-          "club": "Fasil Kenema",
-          "competition": "Ethiopian Cup",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "season": "2022/23",
-          "club": "Wolkite Ketema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 30,
-          "starts": 29,
-          "minutes": 2610,
-          "goals": 18,
-          "assists": 8
-        },
-        {
-          "season": "2021/22",
-          "club": "Wolkite Ketema",
-          "competition": "Ethiopian Premier League",
-          "appearances": 27,
-          "starts": 27,
-          "minutes": 2430,
-          "goals": 14,
-          "assists": 1
-        },
-        {
-          "season": "2020/21",
-          "club": "Kidus Giorgis",
-          "competition": "Ethiopian Premier League",
-          "appearances": 17,
-          "starts": 16,
-          "minutes": 1463,
-          "goals": 12,
-          "assists": 4
-        },
-        {
-          "season": "2017/18",
-          "club": "Kidus Giorgis",
-          "competition": "Ethiopian Premier League Knockout Cup",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        }
+      "last_five": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/getaneh-kebede/"
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-01-30"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
     }
   },
   {
@@ -2336,6 +3406,191 @@
     }
   },
   {
+    "name": "Haider Sherefa",
+    "player_key": "haidersherefa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/haider-sherefa/",
+      "verified": true,
+      "profile_name": "Haider Sherefa",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 129,
+        "starts": 109,
+        "minutes": 9499,
+        "goals": 12,
+        "assists": 6
+      },
+      "last_five": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-10-09"
+      },
+      "last_loss": {
+        "date": "2026-04-05"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Haile Gebretensay",
+    "player_key": "hailegebretensay",
+    "profile": {
+      "profile_url": "https://soccer.et/player/haile-gebretensay/",
+      "verified": true,
+      "profile_name": "Haile Gebretensay",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 49,
+        "starts": 46,
+        "minutes": 4161,
+        "goals": 0,
+        "assists": 2
+      },
+      "last_five": [
+        "L",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 3,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2022-10-20"
+      },
+      "last_loss": {
+        "date": "2022-12-14"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Hailemichael Adefres",
+    "player_key": "hailemichaeladefres",
+    "profile": {
+      "profile_url": "https://soccer.et/player/hailemichael-adefres/",
+      "verified": true,
+      "profile_name": "Hailemichael Adefres",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 95,
+        "starts": 89,
+        "minutes": 7997,
+        "goals": 1,
+        "assists": 6
+      },
+      "last_five": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-06-08"
+      },
+      "last_loss": {
+        "date": "2025-06-24"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Hamza Sultan",
+    "player_key": "hamzasultan",
+    "profile": {
+      "profile_url": "https://soccer.et/player/hamza-sultan/",
+      "verified": true,
+      "profile_name": "Hamza Sultan",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 3,
+        "starts": 2,
+        "minutes": 181,
+        "goals": 2,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2026-03-08"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Henok Adugna",
+    "player_key": "henokadugna",
+    "profile": {
+      "profile_url": "https://soccer.et/player/henok-adugna/",
+      "verified": true,
+      "profile_name": "Henok Adugna",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 129,
+        "starts": 126,
+        "minutes": 11296,
+        "goals": 8,
+        "assists": 11
+      },
+      "last_five": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-04-03"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Henok Arficho",
     "player_key": "henokarficho",
     "profile": {
@@ -2465,6 +3720,80 @@
     }
   },
   {
+    "name": "Henok Yohanes",
+    "player_key": "henokyohanes",
+    "profile": {
+      "profile_url": "https://soccer.et/player/henok-yohanes/",
+      "verified": true,
+      "profile_name": "Henok Yohanes",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 28,
+        "starts": 24,
+        "minutes": 2157,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Ismaïl Ouro-Agoro",
+    "player_key": "ismailouroagoro",
+    "profile": {
+      "profile_url": "https://soccer.et/player/ismail-ouro-agoro/",
+      "verified": true,
+      "profile_name": "Ismaïl Ouro-Agoro",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 49,
+        "starts": 47,
+        "minutes": 4061,
+        "goals": 37,
+        "assists": 4
+      },
+      "last_five": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 3,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2023-07-02"
+      },
+      "last_loss": {
+        "date": "2023-05-11"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Kaleb Beyene",
     "player_key": "kalebbeyene",
     "profile": {
@@ -2497,6 +3826,214 @@
       },
       "last_loss": {
         "date": "2026-04-03"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Kenean Markneh",
+    "player_key": "keneanmarkneh",
+    "profile": {
+      "profile_url": "https://soccer.et/player/kenean-markneh/",
+      "verified": true,
+      "profile_name": "Kenean Markneh",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 99,
+        "starts": 74,
+        "minutes": 6504,
+        "goals": 24,
+        "assists": 5
+      },
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2024-07-05"
+      },
+      "last_loss": {
+        "date": "2024-10-15"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Kirubel Desalegn",
+    "player_key": "kirubeldesalegn",
+    "profile": {
+      "profile_url": "https://soccer.et/player/kirubel-desalegn/",
+      "verified": true,
+      "profile_name": "Kirubel Desalegn",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "D",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-05-23"
+      },
+      "last_loss": {
+        "date": "2025-06-02"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Konkoni Haflz",
+    "player_key": "konkonihaflz",
+    "profile": {
+      "profile_url": "https://soccer.et/player/konkoni-haflz/",
+      "verified": true,
+      "profile_name": "Konkoni Haflz",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 34,
+        "starts": 30,
+        "minutes": 2624,
+        "goals": 12,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 2,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-05-16"
+      },
+      "last_loss": {
+        "date": "2025-06-02"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Kuwaku Duha",
+    "player_key": "kuwakuduha",
+    "profile": {
+      "profile_url": "https://soccer.et/player/kuwaku-duha/",
+      "verified": true,
+      "profile_name": "Kuwaku Duha",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2023-05-29"
+      },
+      "last_loss": {
+        "date": "2023-06-03"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Kwame Frimpong",
+    "player_key": "kwamefrimpong",
+    "profile": {
+      "profile_url": "https://soccer.et/player/kwame-frimpong/",
+      "verified": true,
+      "profile_name": "Kwame Frimpong",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 41,
+        "starts": 33,
+        "minutes": 2844,
+        "goals": 1,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 2,
+        "losses": 3
+      },
+      "last_win": {
+        "date": "2025-01-18"
+      },
+      "last_loss": {
+        "date": "2025-03-06"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Lealem Birhanu",
+    "player_key": "lealembirhanu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/lealem-birhanu/",
+      "verified": true,
+      "profile_name": "Lealem Birhanu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 22,
+        "starts": 21,
+        "minutes": 1966,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2022-05-18"
+      },
+      "last_loss": {
+        "date": "2022-06-13"
       },
       "seasons": []
     }
@@ -2687,6 +4224,154 @@
     }
   },
   {
+    "name": "Mignot Debebe",
+    "player_key": "mignotdebebe",
+    "profile": {
+      "profile_url": "https://soccer.et/player/mignot-debebe/",
+      "verified": true,
+      "profile_name": "Mignot Debebe",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 135,
+        "starts": 133,
+        "minutes": 11957,
+        "goals": 9,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "D",
+        "W",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 3,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-04-09"
+      },
+      "last_loss": {
+        "date": "2025-06-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Mikiyas Tsegaye",
+    "player_key": "mikiyastsegaye",
+    "profile": {
+      "profile_url": "https://soccer.et/player/mikiyas-tsegaye/",
+      "verified": true,
+      "profile_name": "Mikiyas Tsegaye",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 29,
+        "starts": 7,
+        "minutes": 984,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2025-06-14"
+      },
+      "last_loss": {
+        "date": "2025-10-19"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Mintesinot Adane",
+    "player_key": "mintesinotadane",
+    "profile": {
+      "profile_url": "https://soccer.et/player/mintesinot-adane/",
+      "verified": true,
+      "profile_name": "Mintesinot Adane",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 79,
+        "starts": 59,
+        "minutes": 5326,
+        "goals": 1,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 4,
+        "draws": 1,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2025-06-26"
+      },
+      "last_loss": {
+        "date": "2025-05-23"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Mohammed-Nur Nassir",
+    "player_key": "mohammednurnassir",
+    "profile": {
+      "profile_url": "https://soccer.et/player/mohammed-nur-nassir/",
+      "verified": true,
+      "profile_name": "Mohammed-Nur Nassir",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 82,
+        "starts": 72,
+        "minutes": 6432,
+        "goals": 36,
+        "assists": 3
+      },
+      "last_five": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-08"
+      },
+      "last_loss": {
+        "date": "2026-04-15"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Mujib Kassim",
     "player_key": "mujibkassim",
     "profile": {
@@ -2831,6 +4516,80 @@
     }
   },
   {
+    "name": "Natnael Zeleke",
+    "player_key": "natnaelzeleke",
+    "profile": {
+      "profile_url": "https://soccer.et/player/natnael-zeleke/",
+      "verified": true,
+      "profile_name": "Natnael Zeleke",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 101,
+        "starts": 77,
+        "minutes": 7204,
+        "goals": 4,
+        "assists": 2
+      },
+      "last_five": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 4
+      },
+      "last_win": {
+        "date": "2025-06-03"
+      },
+      "last_loss": {
+        "date": "2026-10-09"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Okay Jul",
+    "player_key": "okayjul",
+    "profile": {
+      "profile_url": "https://soccer.et/player/okay-jul/",
+      "verified": true,
+      "profile_name": "Okay Jul",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 47,
+        "starts": 43,
+        "minutes": 3786,
+        "goals": 3,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-26"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Okiki Afolabi",
     "player_key": "okikiafolabi",
     "profile": {
@@ -2868,6 +4627,43 @@
     }
   },
   {
+    "name": "Ramkel James",
+    "player_key": "ramkeljames",
+    "profile": {
+      "profile_url": "https://soccer.et/player/ramkel-james/",
+      "verified": true,
+      "profile_name": "Ramkel James",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 81,
+        "starts": 77,
+        "minutes": 6943,
+        "goals": 11,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Redwan Nassir",
     "player_key": "redwannassir",
     "profile": {
@@ -2900,6 +4696,147 @@
       },
       "last_loss": {
         "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Rejeb Miftah",
+    "player_key": "rejebmiftah",
+    "profile": {
+      "profile_url": "https://soccer.et/player/rejeb-miftah/",
+      "verified": true,
+      "profile_name": "Rejeb Miftah",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 35,
+        "starts": 33,
+        "minutes": 2954,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Remedan Yesouf",
+    "player_key": "remedanyesouf",
+    "profile": {
+      "profile_url": "https://soccer.et/player/remedan-yesouf/",
+      "verified": true,
+      "profile_name": "Remedan Yesouf",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 155,
+        "starts": 149,
+        "minutes": 13323,
+        "goals": 16,
+        "assists": 8
+      },
+      "last_five": [
+        "D",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-04-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Robel Teklemichael",
+    "player_key": "robelteklemichael",
+    "profile": {
+      "profile_url": "https://soccer.et/player/robel-teklemichael/",
+      "verified": true,
+      "profile_name": "Robel Teklemichael",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 50,
+        "starts": 46,
+        "minutes": 4148,
+        "goals": 9,
+        "assists": 6
+      },
+      "last_five": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 2,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2023-05-29"
+      },
+      "last_loss": {
+        "date": "2024-07-03"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Saladin Bergicho",
+    "player_key": "saladinbergicho",
+    "profile": {
+      "profile_url": "https://soccer.et/player/saladin-bergicho/",
+      "verified": true,
+      "profile_name": "Saladin Bergicho",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "last_five": [
+        "W",
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2022-07-01"
+      },
+      "last_loss": {
+        "date": "2022-05-22"
       },
       "seasons": []
     }
@@ -3012,6 +4949,43 @@
     }
   },
   {
+    "name": "Shahidu Mustafa",
+    "player_key": "shahidumustafa",
+    "profile": {
+      "profile_url": "https://soccer.et/player/shahidu-mustafa/",
+      "verified": true,
+      "profile_name": "Shahidu Mustafa",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 39,
+        "starts": 34,
+        "minutes": 3044,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "D",
+        "L",
+        "D",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 0,
+        "draws": 4,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-05-30"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Shimeket Gugsa",
     "player_key": "shimeketgugsa",
     "profile": {
@@ -3112,6 +5086,43 @@
     }
   },
   {
+    "name": "Suleiman Hamid",
+    "player_key": "suleimanhamid",
+    "profile": {
+      "profile_url": "https://soccer.et/player/suleiman-hamid/",
+      "verified": true,
+      "profile_name": "Suleiman Hamid",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 108,
+        "starts": 101,
+        "minutes": 8734,
+        "goals": 7,
+        "assists": 3
+      },
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "D",
+        "D"
+      ],
+      "last_five_record": {
+        "wins": 1,
+        "draws": 3,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2025-06-15"
+      },
+      "last_loss": {
+        "date": "2025-06-09"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Sunday Mutuku",
     "player_key": "sundaymutuku",
     "profile": {
@@ -3174,6 +5185,43 @@
       },
       "last_loss": {
         "date": "2026-10-11"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Taddele Mengesha",
+    "player_key": "taddelemengesha",
+    "profile": {
+      "profile_url": "https://soccer.et/player/taddele-mengesha/",
+      "verified": true,
+      "profile_name": "Taddele Mengesha",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 23,
+        "starts": 14,
+        "minutes": 1293,
+        "goals": 0,
+        "assists": 1
+      },
+      "last_five": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2022-07-01"
+      },
+      "last_loss": {
+        "date": "2022-06-17"
       },
       "seasons": []
     }
@@ -3543,6 +5591,43 @@
     }
   },
   {
+    "name": "Tsega Kedir",
+    "player_key": "tsegakedir",
+    "profile": {
+      "profile_url": "https://soccer.et/player/tsega-kedir/",
+      "verified": true,
+      "profile_name": "Tsega Kedir",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 16,
+        "starts": 10,
+        "minutes": 862,
+        "goals": 2,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 4,
+        "draws": 1,
+        "losses": 0
+      },
+      "last_win": {
+        "date": "2026-05-09"
+      },
+      "last_loss": {
+        "date": "2025-06-14"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Tsegab Gizawe",
     "player_key": "tsegabgizawe",
     "profile": {
@@ -3635,34 +5720,77 @@
     }
   },
   {
+    "name": "Woldeamanuel Getu",
+    "player_key": "woldeamanuelgetu",
+    "profile": {
+      "profile_url": "https://soccer.et/player/woldeamanuel-getu/",
+      "verified": true,
+      "profile_name": "Woldeamanuel Getu",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 80,
+        "starts": 74,
+        "minutes": 6634,
+        "goals": 1,
+        "assists": 0
+      },
+      "last_five": [
+        "D",
+        "W",
+        "D",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-10-19"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Wondmeneh Dereje",
     "player_key": "wondmenehdereje",
     "profile": {
       "profile_url": "https://soccer.et/player/wondmeneh-dereje/",
       "verified": true,
       "profile_name": "Wondmeneh Dereje",
-      "position_label": "Defender",
-      "current_club_name": "Bahir Dar Ketema",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
       "summary": {
-        "appearances": 1,
-        "starts": 1,
-        "minutes": 90,
+        "appearances": 61,
+        "starts": 57,
+        "minutes": 4921,
         "goals": 0,
         "assists": 0
       },
-      "seasons": [
-        {
-          "season": "2025/26",
-          "club": "Bahir Dar Ketema",
-          "appearances": 1,
-          "starts": 1,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0
-        }
+      "last_five": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L"
       ],
-      "data_source_url": "https://soccer.et/player/wondmeneh-dereje/",
-      "snapshot_date": "2026-12-02"
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-10-11"
+      },
+      "last_loss": {
+        "date": "2026-10-16"
+      },
+      "seasons": []
     }
   },
   {
@@ -3881,6 +6009,43 @@
     }
   },
   {
+    "name": "Yitagesu Tariku",
+    "player_key": "yitagesutariku",
+    "profile": {
+      "profile_url": "https://soccer.et/player/yitagesu-tariku/",
+      "verified": true,
+      "profile_name": "Yitagesu Tariku",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 26,
+        "starts": 18,
+        "minutes": 1645,
+        "goals": 0,
+        "assists": 0
+      },
+      "last_five": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "W"
+      ],
+      "last_five_record": {
+        "wins": 2,
+        "draws": 1,
+        "losses": 2
+      },
+      "last_win": {
+        "date": "2026-04-04"
+      },
+      "last_loss": {
+        "date": "2025-10-19"
+      },
+      "seasons": []
+    }
+  },
+  {
     "name": "Yonas Geremew",
     "player_key": "yonasgeremew",
     "profile": {
@@ -3950,6 +6115,43 @@
       },
       "last_loss": {
         "date": "2025-06-04"
+      },
+      "seasons": []
+    }
+  },
+  {
+    "name": "Zelalem Abate",
+    "player_key": "zelalemabate",
+    "profile": {
+      "profile_url": "https://soccer.et/player/zelalem-abate/",
+      "verified": true,
+      "profile_name": "zelalem Abate",
+      "retrieved_on": "2026-12-02",
+      "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+      "summary": {
+        "appearances": 79,
+        "starts": 49,
+        "minutes": 4634,
+        "goals": 15,
+        "assists": 3
+      },
+      "last_five": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "last_five_record": {
+        "wins": 3,
+        "draws": 1,
+        "losses": 1
+      },
+      "last_win": {
+        "date": "2026-04-26"
+      },
+      "last_loss": {
+        "date": "2026-10-11"
       },
       "seasons": []
     }
