@@ -1,6 +1,6 @@
 {
   "build_date": "2026-12-02",
-  "base_archive": "ETH_Scout_Player_Profiles_Enriched(1).zip",
+  "base_archive": "ETH_Scout_All_Player_Profile_Integration(1).zip",
   "player_count": 1054,
   "unique_players": 875,
   "verified_unique_profiles": 31,
@@ -12,5 +12,19 @@
   "matches": 3865,
   "historical_standings_seasons": 17,
   "archive_root": "index.html at ZIP root",
-  "next_step": "Publish archive contents to main and run Actions \u2192 Sync player data from Soccer.et."
+  "next_step": "Publish archive contents to main and run Actions → Sync player data from Soccer.et. Review player_profile_sync_report.json.",
+  "profile_display_missing_value": "—",
+  "profile_ui_unverified_labels_removed": true,
+  "competition_pages_configured": [
+    "2026-27",
+    "2025-26",
+    "2024-25",
+    "2023-24",
+    "2022-23",
+    "2021-22",
+    "2020-21",
+    "2018-19"
+  ],
+  "profile_season_fetch_limit": 30,
+  "sync_scope": "18 club roster pages; player profiles discovered from roster/competition links; available career seasons; competition player-stat and top-scorer tables"
 }

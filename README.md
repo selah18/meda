@@ -153,3 +153,12 @@ To pull additional public Soccer.et data after publishing this archive:
 4. Review the workflow summary and its player/profile counts. A successful run commits refreshed player records, season histories, CSV exports, profile snapshots and the embedded app player data.
 
 The workflow is configured to run weekly as well. The first full crawl can take a while because it checks each available club-season roster and then opens exact player profile and season pages. The live crawl must complete successfully before claiming every available player profile is fully reconciled.
+
+
+## Soccer.et player data sync upgrade
+- Player profiles render missing values as an em dash; no "unverified" text is shown in the player profile.
+- Player profiles display career and season data as structured stats, with one consolidated References section at the bottom.
+- `scripts/sync_soccer_et.py` now parses career-chart rows, selected-season records, competition player-stat rows and top-scorer tables.
+- Competition sources are configured for 2026/27 through the available 2018/19 archive seasons, and club roster sync also attempts the older season filters published by Soccer.et.
+- Publish to `main`, then run GitHub → Actions → Sync player data from Soccer.et. The workflow also runs weekly.
+- The current ZIP preserves 1,054 records and 31 previously verified individual profile snapshots; the full live crawl must complete in Actions before broader profile coverage can be claimed.

@@ -1,32 +1,36 @@
 # ETH Scout integration QA — 2 December 2026
 
-## Snapshot validation
+## Preserved project data
+- Player records: 1,054
+- Distinct player names: 875
+- Verified Soccer.et profile snapshots in the supplied snapshot: 31
+- Records linked to verified profile snapshots: 43
+- Season-history rows: 585
+- Clubs: 18
+- Matches: 3,865
+- Historical standings seasons: 17
+- Club logos: 18
 
-- `players.json`: **1,054** records
-- Distinct player names: **875**
-- Verified Soccer.et profile snapshots: **31** distinct names, linked to **43** player records
-- `player_season_history.json`: **585** rows
-- `clubs.json`: **18** clubs
-- `matches.json`: **3,865** match records
-- `standings.json`: **17** season snapshots
-- Local club logo assets: **18** (plus other local artwork)
-- Profile data exports: `player_profiles.json`, `player_profile_coverage.csv`, `player_profile_web_snapshots.json`
+## Upgrade
+- Player profile fields render unavailable values as an em dash, not "unverified".
+- Removed profile verification and data-status badges from the player detail card.
+- Retained one consolidated References section at the bottom of the player profile.
+- Added career-chart text parsing for player profile pages.
+- Improved selected-season parsing for `?season=YYYY-YY` URLs.
+- Improved season-record numeric extraction from Soccer.et's compact label/value text.
+- Added competition table parsing for both full player-stat tables and top-scorer tables.
+- Added historical competition page URLs for the seasons that are publicly discoverable.
+- Expanded profile season fetching to all seasons exposed by the page selector (up to 30).
+- Added penalty goals, shots and shots-on-target fields to the profile data model.
+- Expanded default roster season attempts to include Soccer.et's listed historical seasons.
 
 ## Checks run
-
+- `python tests/test_sync_soccer_et.py`: passed, including profile personal fields, exact-title matching, season stats, career chart, roster links, current competition rows and top-scorer rows.
+- Python compile check for `scripts/sync_soccer_et.py`: passed.
+- Node `--check` for the embedded application JavaScript: passed.
+- `players.json` and embedded `const players` remain synchronized.
 - All JSON files parse.
-- `players.json` and the embedded `const players` array in `index.html` match exactly.
-- All 18 club logo paths referenced by `clubs.json` resolve to local files.
-- Soccer.et parser synthetic tests pass for: exact profile-title verification, career-summary extraction, selected-season extraction, roster links, competition player stats, club-name parsing when a logo placeholder appears, nationality, preferred foot and height.
-- JavaScript syntax check is included in the build validation; this archive's inline scripts are also rechecked before packaging.
+- All club logo assets referenced by `clubs.json` resolve locally.
 
-## Automation
-
-The GitHub Actions workflow checks dated roster pages for all 18 clubs, discovers linked player profiles and newly listed players, requests seasons exposed by each profile, validates the data arrays and commits structured data exports and the updated `index.html`. The workflow is set to manual dispatch and weekly scheduled refresh. It has **not** yet run in GitHub for this archive; a complete external scrape is therefore not claimed in this QA report.
-
-## Known limitations
-
-- 844 of 875 distinct player names are not yet linked to an individually verified profile snapshot in this static build.
-- 526 player records remain without a confirmed season assignment.
-- No live browser session was available for visual interaction testing in this build environment.
-- Missing data remains blank. Do not interpret the presence of a player row as proof that all attributes and match statistics are available.
+## Sync execution status
+The expanded GitHub Actions workflow is included but has not been run from this local build. The 31 existing profile snapshots and 46 existing 2026/27 competition observations are the verified local snapshot; the full 875-player crawl is not claimed complete. After publishing, run **Actions → Sync player data from Soccer.et → Run workflow**. The job will then refresh available player profiles, season records, competition stats, club rosters and newly discovered players and commit the results.

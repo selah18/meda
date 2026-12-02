@@ -23,7 +23,7 @@
   "clubs_in_current_competition": 18,
   "historical_standings_seasons": 17,
   "full_live_profile_sync_completed": false,
-  "note": "Manual source-verified snapshots are included for the verified profiles. The automated GitHub Actions crawler is provided to fetch remaining public profile and roster data after deployment.",
+  "note": "The existing 31 verified profile snapshots and 46 current 2026/27 competition observations are retained. The expanded automated crawl must run in GitHub Actions to fetch remaining public profile, roster and competition data. Missing app fields render as an em dash.",
   "verified_profile_names": [
     "Abel Yalew",
     "Abinet Demissie",
@@ -58,5 +58,26 @@
     "Wondmeneh Dereje"
   ],
   "network_sync_status": "not_run_in_local_build_environment",
-  "coverage_rule": "Exact-name profile pages only; fields not source-confirmed are blank; no inferred profile URLs are marked verified."
+  "coverage_rule": "Exact-name profile pages only; fields not source-confirmed are blank; no inferred profile URLs are marked verified.",
+  "local_verified_profile_snapshots": 31,
+  "local_competition_snapshot_observations": 46,
+  "new_parser_capabilities": [
+    "career chart season rows",
+    "career totals",
+    "selected season record",
+    "competition player stats",
+    "top scorer tables"
+  ],
+  "configured_competition_seasons": [
+    "2026/27",
+    "2025/26",
+    "2024/25",
+    "2023/24",
+    "2022/23",
+    "2021/22",
+    "2020/21",
+    "2018/19"
+  ],
+  "profile_season_fetch_limit": 30,
+  "profile_display_missing_value": "—"
 }

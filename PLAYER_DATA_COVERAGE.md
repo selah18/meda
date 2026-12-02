@@ -1,90 +1,67 @@
 # ETH Scout player data coverage — 2 December 2026
 
-## Database snapshot
+## Existing integrated snapshot
 
 - Player records: **1,054**
 - Distinct player names: **875**
-- Individual player profiles with a source-verified Soccer.et profile snapshot: **31**
-- Player-record occurrences linked to those verified profiles: **43**
+- Individually verified Soccer.et profile snapshots in this offline archive: **31**
+- Player-record occurrences linked to those profile snapshots: **43**
 - Season-history rows: **585**
-- Season-tagged player records: **528** (319 for 2026/27 and 209 for 2025/26)
 - Current competition clubs retained: **18**
+- Current 2026/27 competition snapshot observations already imported: **46**
 
-## Record types
+The previous snapshot remains intact. This upgrade improves the profile parser, adds competition-stat parsing for historic seasons with known Soccer.et pages, and expands the automated sync window.
 
-| Record grouping | Rows |
-|---|---:|
-| Legacy imported records, season not verified | 460 |
-| Season roster records | 455 |
-| Current squad records without explicit season | 62 |
-| Appearance-only evidence records | 23 |
-| Competition player-stat records | 50 |
-| Profile-only records | 4 |
+## In-app display rule
 
-Record types describe the data provenance and are not additive with season totals when a record has more than one dimension.
+Missing or unavailable values display as an em dash (**—**). The profile does not show "unverified" or "not yet verified" status text. Verification and source metadata remain in the analyst data files and are not presented as player attributes.
 
-## Individual profiles currently enriched
+## Profile data collected when Soccer.et publishes it
 
-The current source-verified profile snapshot includes:
+- Player name, image, position, current club, nationality, date of birth, age, height, preferred foot and shirt number
+- Career totals: appearances, starts, minutes, goals, assists and available disciplinary totals
+- Club-by-club and season-by-season career rows
+- Selected-season statistics, including appearances, starts, minutes, goals, assists, penalty goals, cards and goalkeeper statistics where present
+- Recent form, last win/loss and game logs where readable source data is available
+- Player registrations from season-filtered club rosters
+- Competition-stat rows and top-scorer rows with player-specific links
 
-- Abel Yalew
-- Abinet Demissie
-- Abubakar Adamu
-- Abubeker Nura
-- Abubeker Sanni
-- Addis Gidey
-- Anteneh Tefera
-- Ashenafi Elias
-- Bekalu Adugna
-- Biniam Ayten
-- Biniam Getachew
-- Carlos Damtew
-- Dawit Tefera
-- Degife Alemu
-- Ermiyas Shumbeza
-- Eyob Matewos
-- Getaneh Kebede
-- Gezahegn Desalegn
-- Henok Arficho
-- Henok Ermias
-- Henok Yibeltal
-- Kaleb Beyene
-- Mujib Kassim
-- Natnael Daniel
-- Seid Habtamu
-- Shimeket Gugsa
-- Simon Peter
-- Tafese Solomon
-- Tebarek Hefamo
-- Welid Usman
-- Wondmeneh Dereje
+No unlabeled icon-only numeric column is assigned a statistic label. Where Soccer.et does not publish a value, ETH Scout leaves it blank and the profile renders **—**.
 
-## App integration
+## Competition pages configured for sync
 
-- Player details are held as structured JSON in `players.json` and embedded in the app's `index.html`.
-- Individual profile panels render personal attributes, career totals, season-by-season statistics, player image, current club, last-five form, goalkeeper statistics and other available fields when a source supports them.
-- Season history is stored separately in `player_season_history.json` and exported in `players_by_season.csv`.
-- `player_profiles.json`, `player_profile_coverage.csv` and `player_profile_web_snapshots.json` expose profile coverage and source snapshots for analyst use.
-- Each profile has one consolidated **References** section at the bottom. Source citations are not repeated in the explanatory copy throughout the profile.
-- Unknown or unavailable fields remain blank; unseasoned squad pages and appearance-only evidence are explicitly distinguished.
+- 2026/27 CBE Ethiopian Premier League
+- 2025/26 Ethiopian Premier League
+- 2024/25 Ethiopian Premier League
+- 2023/24 Ethiopian Premier League
+- 2022/23 Betking Ethiopian Premier League
+- 2021/22 Betking Ethiopian Premier League
+- 2020/21 Ethiopian Premier League
+- 2018/19 Ethiopian Premier League
 
-## Automated collection for all available and newly discovered players
+These pages are queried only for player-linked rows. Season-specific player pages and club roster pages remain the primary way to obtain detailed player and roster information.
 
-The repository includes `scripts/sync_soccer_et.py` and `.github/workflows/sync-player-data.yml`. After the archive is published to the `main` branch, run **Actions → Sync player data from Soccer.et → Run workflow**. The workflow is configured to:
+## Automated sync across existing and newly discovered players
 
-1. Check dated roster pages for all 18 clubs across the selected seasons (default 2026/27 through 2018/19).
-2. Discover exact player profile links from rosters and competition statistics pages, including players not already in the database.
-3. Verify that each profile heading exactly matches the roster/player name before accepting its profile data.
-4. Fetch the seasons offered by each confirmed profile and keep career totals separate from season totals.
-5. Update player records, season history, profile coverage, CSV exports, profile snapshots and the embedded app data.
-6. Commit only validated changes back to the repository.
+The repository includes `scripts/sync_soccer_et.py` and `.github/workflows/sync-player-data.yml`.
 
-The automated workflow has been added but **has not yet been executed against Soccer.et** in this local build. Current live-scrape coverage therefore remains 31 of 875 distinct names. The workflow must complete before the remaining players can be described as fully enriched. Network restrictions in the local build environment prevented a full external crawl here.
+After publishing this archive to the `main` branch:
+1. Open **GitHub → Actions → Sync player data from Soccer.et**.
+2. Choose **Run workflow**. The default season list includes the available league seasons and historical season selectors.
+3. The job checks the 18 configured club pages, parses linked competition statistics, discovers new player links, validates exact profile headings, then fetches each season offered by a verified player profile.
+4. It updates player records, season history, the profile index, references, CSV exports and embedded `index.html`.
+5. It validates the JSON/app data and commits successful changes.
+6. The workflow also runs weekly.
 
-## Data quality limits
+The sync job has **not been executed from this local archive build**. Therefore, this ZIP does not claim that all 875 names already have profile pages or complete career data. The 31 existing verified profiles and 46 existing current-season observations are retained; the expanded sync is ready to fetch further data once run in GitHub Actions.
 
-- The 31 profiles above are the only individual player pages included as verified profile snapshots in this archive.
-- **844 distinct player names do not yet have an individually verified profile snapshot.** They remain available as player records and can be matched during the automated roster/profile crawl.
-- 526 records have no confirmed season assignment.
-- Historical seasons are only added where a source page exposes the relevant player/season information; standings or team participation must not be treated as proof of a full squad roster.
-- The supplied player source pages do not expose every attribute for every player. Missing birth dates, heights, footedness, values, match logs and advanced performance fields remain blank until verified.
+## Data quality rules
+
+- A profile is accepted only when its main heading exactly matches the expected player name.
+- Ambiguous player names with multiple different profile URLs are not auto-linked.
+- A roster registration is not treated as a match appearance.
+- Career totals are kept separate from season totals.
+- No absent value is converted to zero.
+- No unavailable profile field is inferred.
+- A missing profile or missing statistic renders as **—** in the app.
+- Historical seasons are included only when Soccer.et exposes a relevant roster/profile/competition page.

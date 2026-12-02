@@ -22,5 +22,16 @@
   "clubs_in_current_competition": 18,
   "historical_standings_seasons": 17,
   "full_live_profile_sync_completed": false,
-  "note": "Manual source-verified snapshots are included for the verified profiles. The automated GitHub Actions crawler is provided to fetch remaining public profile and roster data after deployment."
+  "note": "Manual source-verified snapshots are included for the verified profiles. The automated GitHub Actions crawler is provided to fetch remaining public profile and roster data after deployment.",
+  "profile_display_missing_value": "—",
+  "configured_competition_seasons": [
+    "2026/27",
+    "2025/26",
+    "2024/25",
+    "2023/24",
+    "2022/23",
+    "2021/22",
+    "2020/21",
+    "2018/19"
+  ]
 }
