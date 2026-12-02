@@ -19,10 +19,16 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 TODAY = date.today().isoformat()
 BASE = 'https://soccer.et'
-SEASONS = ['2026-27','2025-26','2024-25','2023-24','2022-23','2021-22','2020-21','2019-20','2018-19']
+SEASONS = ['2026-27','2025-26','2024-25','2023-24','2022-23','2021-22','2020-21','2019-20','2018-19','2017-18','2016-17','2005-06','1997-98','1993-94']
 COMPETITION_PAGES = {
  '2026-27': 'https://soccer.et/competition/cbe-ethiopian-premier-league-2026-27/',
  '2025-26': 'https://soccer.et/competition/ethiopian-premier-league-2025-26/',
+ '2024-25': 'https://soccer.et/competition/epl24-25/',
+ '2023-24': 'https://soccer.et/competition/ethiopian-premier-league-2023-24/',
+ '2022-23': 'https://soccer.et/competition/2022-23-betking-ethiopian-premier-league/',
+ '2021-22': 'https://soccer.et/competition/betking-ethiopian-premier-league/',
+ '2020-21': 'https://soccer.et/competition/13/',
+ '2018-19': 'https://soccer.et/competition/ethiopian-premier-league-2018-19/',
 }
 CLUB_SLUGS = {
  'sidama-bunna':'Sidama Bunna', 'kidus-giorgis':'Saint George', 'ethiopia-bunna':'Ethiopian Coffee',
@@ -34,9 +40,9 @@ CLUB_SLUGS = {
 }
 POSITION_MAP={'GK':'Goalkeepers','DF':'Defenders','M':'Midfielders','F':'Forwards'}
 STAT_LABELS={
- 'Games Played':'appearances','Games Started':'starts','Minutes':'minutes','Goals':'goals','Assists':'assists',
+ 'Games Played':'appearances','Games Started':'starts','Starts':'starts','Minutes':'minutes','Goals':'goals','Assists':'assists',
  'Goals Conceded':'goals_conceded','Clean Sheets':'clean_sheets','Yellow Cards':'yellow_cards','Red Cards':'red_cards',
- 'Saves':'saves','Penalty Saves':'penalty_saves','Shots':'shots','Shots on Target':'shots_on_target'
+ 'Saves':'saves','Penalty Saves':'penalty_saves','Shots':'shots','Penalty Goals':'penalty_goals','Shots on Target':'shots_on_target','Shots on Goal':'shots_on_target'
 }
 SEASON_RE=re.compile(r'^(20\d{2}(?:/\d{2}|-\d{2})?)$')
 NAME_RE=re.compile(r"^[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+(?:\s+[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ'’.-]+){1,4}$")
@@ -130,34 +136,66 @@ def parse_roster_page(html:str, club:str, season:str, source_url:str):
     return text_rows
 
 def parse_competition_player_stats(html:str, season:str, source_url:str):
-    """Extract only rows with an exact player link, club label and position code."""
+    """Extract player-linked league-stat rows; never assign unlabeled numeric columns."""
     soup=BeautifulSoup(html,'html.parser'); out=[]
-    for tr in soup.find_all('tr'):
-        a=tr.find('a',href=re.compile(r'/player/'))
-        if not a: continue
-        name=a.get_text(' ',strip=True)
-        if not NAME_RE.match(name): continue
-        cells=[re.sub(r'\s+',' ',c.get_text(' ',strip=True)).strip() for c in tr.find_all(['th','td'],recursive=False)]
-        if not cells: cells=[re.sub(r'\s+',' ',c.get_text(' ',strip=True)).strip() for c in tr.find_all(['th','td'])]
-        pos_i=next((i for i,x in enumerate(cells) if x in POSITION_MAP),None)
-        if pos_i is None: continue
-        code=cells[pos_i]
-        nums=[]
-        for x in cells[pos_i+1:]:
-            if re.fullmatch(r'\d[\d,]*',x): nums.append(int(x.replace(',','')))
-            elif x not in {'','—','-'}: continue
-            if len(nums)>=3: break
-        if len(nums)<3: continue
-        club=''
-        ca=tr.find('a',href=re.compile(r'/club/'))
-        if ca: club=ca.get_text(' ',strip=True)
-        if not club:
-            img=tr.find('img',alt=True)
-            if img: club=re.sub(r'^Image[: ]*','',img.get('alt','')).strip()
-        if not club: continue
-        out.append({'name':name,'club':club,'position_code':code,'position_group':POSITION_MAP.get(code,''),
-                    'season':season.replace('-','/'),'appearances':nums[0],'starts':nums[1],'minutes':nums[2],
-                    'source_url':source_url,'profile_url':urljoin(BASE,a.get('href',''))})
+    aliases={
+      'played':'appearances','games played':'appearances','apps':'appearances','appearances':'appearances',
+      'starts':'starts','started':'starts','games started':'starts','minutes':'minutes','min':'minutes',
+      'goals':'goals','assists':'assists','yellow cards':'yellow_cards','red cards':'red_cards',
+      'clean sheets':'clean_sheets','goals conceded':'goals_conceded','saves':'saves',
+      'penalty saves':'penalty_saves','shots':'shots','shots on target':'shots_on_target'
+    }
+    for table in soup.find_all('table'):
+        trs=table.find_all('tr')
+        header_row=next((tr for tr in trs[:3] if tr.find_all(['th','td'],recursive=False)),None)
+        headers=[]
+        if header_row:
+            for cell in header_row.find_all(['th','td'],recursive=False):
+                label=' '.join([cell.get_text(' ',strip=True),cell.get('title',''),cell.get('aria-label',''),
+                                cell.get('data-label','')]+[x.get('alt','')+' '+x.get('title','') for x in cell.find_all(['img','svg'])]).strip().casefold()
+                headers.append(re.sub(r'\s+',' ',label))
+        for tr in trs:
+            a=tr.find('a',href=re.compile(r'/player/'))
+            if not a: continue
+            name=a.get_text(' ',strip=True)
+            if not NAME_RE.match(name): continue
+            cells=[re.sub(r'\s+',' ',c.get_text(' ',strip=True)).strip() for c in tr.find_all(['th','td'],recursive=False)]
+            if not cells: cells=[re.sub(r'\s+',' ',c.get_text(' ',strip=True)).strip() for c in tr.find_all(['th','td'])]
+            if not cells: continue
+            club=''
+            ca=tr.find('a',href=re.compile(r'/club/'))
+            if ca: club=ca.get_text(' ',strip=True)
+            if not club:
+                img=tr.find('img',alt=True)
+                if img: club=re.sub(r'^Image[: ]*','',img.get('alt','')).strip()
+            if not club: continue
+            row={'name':name,'club':club,'season':season.replace('-','/'),
+                 'source_url':source_url,'profile_url':urljoin(BASE,a.get('href',''))}
+            pos=next((x for x in cells if x in POSITION_MAP), '')
+            if pos:
+                row['position_code']=pos;row['position_group']=POSITION_MAP[pos]
+            # Header-driven mapping supports top-scorer tables and full player-stat tables.
+            if headers and len(headers)==len(cells):
+                for i,label in enumerate(headers):
+                    key=next((dest for alias,dest in aliases.items() if alias in label),None)
+                    if not key: continue
+                    val=cells[i].replace(',','')
+                    mm=re.search(r'\d+(?:\.\d+)?',val)
+                    if mm:
+                        number=float(mm.group(0))
+                        row[key]=int(number) if number.is_integer() else number
+            # Some current player-stat tables use icon-only headers. Only the
+            # three position-adjacent columns are labelled by the row structure
+            # in the source: appearances, starts and minutes.
+            if 'appearances' not in row and pos:
+                pos_i=cells.index(pos); nums=[]
+                for x in cells[pos_i+1:]:
+                    if re.fullmatch(r'\d[\d,]*',x): nums.append(int(x.replace(',','')))
+                    if len(nums)>=3: break
+                if len(nums)>=3:
+                    row.update({'appearances':nums[0],'starts':nums[1],'minutes':nums[2]})
+            if any(k in row for k in ('appearances','goals','assists','clean_sheets','goals_conceded')):
+                out.append(row)
     unique={}
     for row in out:
         key=(norm(row['name']),norm(row['club']),row['season'])
@@ -167,15 +205,21 @@ def parse_competition_player_stats(html:str, season:str, source_url:str):
 def line_value(lines, label, start=0, end=None):
     target=label.casefold(); end=len(lines) if end is None else min(end,len(lines))
     for i in range(start,end):
-        line=lines[i]
+        line=lines[i].strip()
         if line.casefold().rstrip(':')==target:
-            for nxt in lines[i+1:min(i+5,end)]:
-                if nxt.casefold() in {'per game','-','[select]'}: continue
-                m=re.match(r'^([\d,]+(?:\.\d+)?)$',nxt.replace("'",''))
-                if m:
-                    val=m.group(1).replace(',','')
-                    return float(val) if '.' in val else int(val)
+            candidates=lines[i+1:min(i+6,end)]
+        elif line.casefold().startswith(target+':') or line.casefold().startswith(target+' '):
+            candidates=[line[len(label):]]+lines[i+1:min(i+5,end)]
+        else:
+            continue
+        for nxt in candidates:
+            if nxt.casefold() in {'per game','-','[select]'}: continue
+            m=re.match(r'^\s*([\d,]+(?:\.\d+)?)\b',nxt.replace("'",''))
+            if m:
+                val=m.group(1).replace(',','')
+                return float(val) if '.' in val else int(val)
     return None
+
 
 def parse_profile_page(html:str, url:str, expected_name:str):
     soup=BeautifulSoup(html,'html.parser')
@@ -239,21 +283,21 @@ def parse_profile_page(html:str, url:str, expected_name:str):
         nm=re.search(r'\b(\d{1,3})\b',shirt_value)
         if nm: data['shirt_number']=int(nm.group(1))
     selected=''; selected_idx=-1
-    for li,line in enumerate(lines):
-        mm=re.match(r'^Season\s*:\s*(20\d{2})[/\-](\d{2})$',line,re.I)
-        if mm:
-            selected=f'{mm.group(1)}/{mm.group(2)}'; selected_idx=li; break
-        mm=re.match(r'^(20\d{2})[/\-](\d{2})$',line)
-        if mm:
-            selected=f'{mm.group(1)}/{mm.group(2)}'; selected_idx=li; break
+    requested=parse_qs(urlparse(url).query).get('season',[''])[0]
+    requested_match=re.fullmatch(r'(20\d{2})[/\-](\d{2})',requested)
+    if requested_match:
+        selected=f'{requested_match.group(1)}/{requested_match.group(2)}'
+        selected_idx=next((li for li,line in enumerate(lines) if re.match(rf'^(?:Season\s*:\s*)?{re.escape(selected)}$',line,re.I)),0)
+    else:
+        for li,line in enumerate(lines):
+            mm=re.match(r'^Season\s*:\s*(20\d{2})[/\-](\d{2})$',line,re.I)
+            if mm:
+                selected=f'{mm.group(1)}/{mm.group(2)}'; selected_idx=li; break
+            mm=re.match(r'^(20\d{2})[/\-](\d{2})$',line)
+            if mm:
+                selected=f'{mm.group(1)}/{mm.group(2)}'; selected_idx=li; break
     # On the unfiltered profile page these labels are career aggregates. On a
     # season-filtered page they are selected-season numbers and are stored below.
-    if not selected:
-        summary={}
-        for label,key in STAT_LABELS.items():
-            v=line_value(lines,label)
-            if v is not None: summary[key]=v
-        if summary: data['summary']=summary
     player_img=next((i for i in soup.find_all('img') if norm(i.get('alt',''))==norm(title) and (i.get('src') or i.get('data-src'))),None)
     if player_img:
         data['player_photo_url']=urljoin(url,player_img.get('src') or player_img.get('data-src'))
@@ -287,13 +331,52 @@ def parse_profile_page(html:str, url:str, expected_name:str):
                     mm=re.search(r'\d[\d,]*',val)
                     if mm: rec[k]=int(mm.group(0).replace(',',''))
             if 'appearances' in rec or 'minutes' in rec: seasons.append(rec)
+    career_start=next((i for i,x in enumerate(lines) if x.casefold()=='career'),None)
+    by_season=next((i for i,x in enumerate(lines) if x.casefold()=='by season'),len(lines))
+    if career_start is not None:
+        active_club=''
+        for li in range(career_start,by_season):
+            line=lines[li]
+            cm=re.match(r'^(?:Image\s+)?(.+?)\s+\d+\s+seasons?\s*[·-]',line,re.I)
+            if cm:
+                active_club=cm.group(1).strip()
+                continue
+            sm=re.match(r'^(20\d{2})[/\-](\d{2})\s+(.+)$',line)
+            if not sm: continue
+            season=f'{sm.group(1)}/{sm.group(2)}'
+            competition=sm.group(3).strip()
+            nums=[]
+            for nxt in lines[li+1:min(li+12,by_season)]:
+                if re.match(r'^(20\d{2})[/\-](\d{2})\s+',nxt): break
+                if re.match(r'^(?:Image\s+)?(.+?)\s+\d+\s+seasons?\s*[·-]',nxt,re.I): break
+                mm=re.fullmatch(r'[\d,]+',nxt.strip())
+                if mm: nums.append(int(nxt.replace(',','')))
+                if len(nums)>=5: break
+            if len(nums)>=3:
+                rec={'season':season,'club':active_club or data.get('current_club_name',''),
+                     'competition':competition,'appearances':nums[0],'starts':nums[1],'minutes':nums[2]}
+                if len(nums)>3: rec['goals']=nums[3]
+                if len(nums)>4: rec['assists']=nums[4]
+                if not any(x.get('season')==season and norm(x.get('club'))==norm(rec['club']) and x.get('competition')==competition for x in seasons):
+                    seasons.append(rec)
+    career_total_idx=next((i for i,x in enumerate(lines) if x.casefold().startswith('career') and 'total' in x.casefold()),None)
+    if career_total_idx is not None:
+        total_nums=[]
+        for nxt in lines[career_total_idx+1:career_total_idx+10]:
+            mm=re.fullmatch(r'[\d,]+',nxt.strip())
+            if mm: total_nums.append(int(nxt.replace(',','')))
+            if len(total_nums)>=5: break
+        if len(total_nums)>=3:
+            data['summary']={'appearances':total_nums[0],'starts':total_nums[1],'minutes':total_nums[2]}
+            if len(total_nums)>3: data['summary']['goals']=total_nums[3]
+            if len(total_nums)>4: data['summary']['assists']=total_nums[4]
     if seasons: data['seasons']=seasons
     # Soccer.et's player view is often a vertical data layout, not an HTML table.
     # Extract the selected season by reading explicit labels and their numeric values.
     if selected:
         rec={'season':selected,'club':data.get('current_club_name','')}
         # Read only within the selected-season block; do not accidentally copy career totals.
-        block_end=next((i for i in range(selected_idx+1,len(lines)) if re.match(r'^(?:Season\s*:\s*)?20\d{2}[/\-]\d{2}$',lines[i],re.I)),len(lines))
+        block_end=next((i for i in range(selected_idx+1,len(lines)) if lines[i].casefold() in {'career','career chart','splits','form','game log','references','by competition'}),len(lines))
         for label,key in STAT_LABELS.items():
             v=line_value(lines,label,start=selected_idx+1,end=block_end)
             if v is not None: rec[key]=v
@@ -301,8 +384,17 @@ def parse_profile_page(html:str, url:str, expected_name:str):
             data['selected_season_record']=rec
     # Capture the seasons offered in the page's selector so the sync can fetch each season.
     available=set()
-    for mm in re.finditer(r'\b(20\d{2})[/\-](\d{2})\b',soup.get_text(' ',strip=True)):
-        available.add(f'{mm.group(1)}-{mm.group(2)}')
+    for opt in soup.select('select option'):
+        val=(opt.get('value') or opt.get_text(' ',strip=True)).strip()
+        mm=re.fullmatch(r'(20\d{2})[/\-](\d{2})',val)
+        if mm: available.add(f'{mm.group(1)}-{mm.group(2)}')
+    for a in soup.select('a[href*="season="]'):
+        q=parse_qs(urlparse(a.get('href','')).query).get('season',[''])[0]
+        mm=re.fullmatch(r'(20\d{2})[/\-](\d{2})',q)
+        if mm: available.add(f'{mm.group(1)}-{mm.group(2)}')
+    if not available:
+        for mm in re.finditer(r'\b(20\d{2})[/\-](\d{2})\b',soup.get_text(' ',strip=True)):
+            available.add(f'{mm.group(1)}-{mm.group(2)}')
     data['available_seasons']=sorted(available,reverse=True)
     # Recent form and result dates are retained only when explicit page labels are present.
     for i,x in enumerate(lines):
@@ -435,7 +527,7 @@ def main():
         seasons_to_fetch=parsed.get('available_seasons',[])
         # Also include seasons already assigned to this exact player in ETH Scout.
         seasons_to_fetch=list(dict.fromkeys(seasons_to_fetch + [str(p.get('season','')).replace('/','-') for p in players if norm(p.get('name'))==norm(name) and p.get('season')]))
-        seasons_to_fetch=seasons_to_fetch[:9]
+        seasons_to_fetch=seasons_to_fetch[:30]
         for sv in seasons_to_fetch:
             season_url=with_season(url,sv)
             season_html=get(session,season_url)
@@ -520,18 +612,21 @@ def main():
         idx=next((i for i,p in enumerate(players) if norm(p.get('name'))==norm(r['name']) and norm(p.get('club'))==norm(club) and p.get('season')==season),None)
         if idx is None:
             c=next((c for c in clubs if norm(c['name'])==norm(club)),{})
-            players.append({'name':r['name'],'club':club,'club_id':c.get('id'),'position':r.get('position_group') or r.get('position_code','Unknown'),
+            rec={'name':r['name'],'club':club,'club_id':c.get('id'),'position':r.get('position_group') or r.get('position_code','—'),
               'season':season,'record_type':'competition_player_stats','source_url':r['source_url'],
               'source_scope':'Soccer.et competition player statistics','verification_status':'verified_'+season.replace('/','_')+'_competition_stats',
               'last_verified':TODAY,'profile_source_url':r.get('profile_url',''),'number':'','shirt_number':'',
-              'appearances':r['appearances'],'starts':r['starts'],'minutes':r['minutes']})
+              'field_sources':{'competition_statistics':r['source_url']}}
+            for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','penalty_goals','shots','shots_on_target']:
+                if r.get(stat) is not None: rec[stat]=r[stat]
+            players.append(rec)
             competition_added+=1
         else:
             p=players[idx]
-            for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target']:
+            for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','penalty_goals']:
                 if r.get(stat) is not None: p[stat]=r[stat]
             p['competition_stats_source_url']=r['source_url']
-            p['competition_stats_'+season.replace('/','_')]={k:r[k] for k in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded'] if r.get(k) is not None}
+            p['competition_stats_'+season.replace('/','_')]={k:r[k] for k in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','penalty_goals','shots','shots_on_target'] if r.get(k) is not None}
             p.setdefault('field_sources',{})['competition_stats_'+season.replace('/','_')]=r['source_url']
             competition_updated+=1
     # Apply profile data. Existing record fields are overwritten only with explicit nonempty profile values.
@@ -542,10 +637,10 @@ def main():
         p['profile_source_url']=prof['profile_url'];p['profile_status']='verified_soccer_et_profile'
         field_sources=p.setdefault('field_sources',{});field_sources['player_profile']=prof['profile_url']
         if prof.get('player_photo_url'): p['player_photo_url']=prof['player_photo_url'];field_sources['player_photo_url']=prof['profile_url']
-        if prof.get('nationality') and not p.get('nationality'): p['nationality']=prof['nationality'];field_sources['nationality']=prof['profile_url']
-        if prof.get('position_label') and not p.get('position'): p['position']=prof['position_label'];field_sources['position']=prof['profile_url']
+        if prof.get('nationality'): p['nationality']=prof['nationality'];field_sources['nationality']=prof['profile_url']
+        if prof.get('position_label'): p['position']=prof['position_label'];field_sources['position']=prof['profile_url']
         for field in ['age','shirt_number','preferred_foot','height_cm','date_of_birth']:
-            if prof.get(field) not in (None,'') and p.get(field) in (None,''):
+            if prof.get(field) not in (None,''):
                 p[field]=prof[field];field_sources[field]=prof['profile_url']
         # Career totals and season totals remain separate to prevent all-time values
         # from being mistaken for a single season's performance.
@@ -555,7 +650,7 @@ def main():
                 p['career_'+stat]=value;field_sources['career_'+stat]=prof['profile_url']
         for sr in prof.get('seasons',[]):
             if sr.get('season')==p.get('season') and norm(aliases.get(norm(sr.get('club','')),sr.get('club','')))==norm(p.get('club')):
-                for k in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target']:
+                for k in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','penalty_goals']:
                     if sr.get(k) is not None:
                         p[k]=sr[k];field_sources[f'{k}_{str(p.get("season","")).replace("/","_")}']=prof['profile_url']
     # Materialize profile-derived season lines as player records too. This makes the season
@@ -577,39 +672,56 @@ def main():
                      'source_scope':'Soccer.et player profile season statistics','verification_status':'verified_soccer_et_profile_stats',
                      'profile_status':'verified_soccer_et_profile','last_verified':TODAY,'record_type':'profile_season_statistics',
                      'profile_enrichment':{'profile_source':'Soccer.et','snapshot_date':TODAY,'soccer_et':prof}}
-                for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target']:
+                for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','penalty_goals']:
                     if sr.get(stat) is not None: rec[stat]=sr[stat]
                 players.append(rec); profile_season_rows_added+=1
             else:
                 p=players[idx]
-                for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target']:
+                for stat in ['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','penalty_goals']:
                     if sr.get(stat) is not None: p[stat]=sr[stat]
                 p['profile_enrichment']={'profile_source':'Soccer.et','snapshot_date':TODAY,'soccer_et':prof}
                 p['profile_source_url']=prof['profile_url'];p['profile_status']='verified_soccer_et_profile'
                 p.setdefault('field_sources',{})['player_profile']=prof['profile_url']
-    # Add profile season history without deleting legacy rows.
-    history_keys={(norm(x.get('name')),norm(x.get('club')),x.get('season'),x.get('competition','Ethiopian Premier League')) for x in history}
+    # Add or refresh profile season history without deleting legacy rows.
+    history_index={(norm(x.get('name')),norm(x.get('club')),x.get('season'),x.get('competition','Ethiopian Premier League')):i for i,x in enumerate(history)}
+    stat_fields=['appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','penalty_goals','shots','shots_on_target']
     for p in players:
         prof=found.get(norm(p.get('name','')))
         if not prof: continue
         for sr in prof.get('seasons',[]):
             club=aliases.get(norm(sr.get('club','')),sr.get('club',''))
             k=(norm(p['name']),norm(club),sr.get('season'),sr.get('competition','Ethiopian Premier League'))
-            if k in history_keys: continue
-            row={'name':p['name'],'club':club,'season':sr.get('season'),'position':prof.get('position_label',p.get('position','')),
-                 'source_url':prof['profile_url'],'source_scope':'Soccer.et player profile season statistics',
-                 'verification_status':'verified_soccer_et_profile_stats','record_type':'profile_season_statistics'}
-            row.update(sr); row['club']=club;history.append(row);history_keys.add(k)
-    # Add season-history rows supported by competition statistics pages.
+            if k not in history_index:
+                row={'name':p['name'],'club':club,'season':sr.get('season'),'position':prof.get('position_label',p.get('position','')),
+                     'source_url':prof['profile_url'],'source_scope':'Soccer.et player profile season statistics',
+                     'verification_status':'verified_soccer_et_profile_stats','record_type':'profile_season_statistics'}
+                row.update(sr); row['club']=club
+                history.append(row);history_index[k]=len(history)-1
+            else:
+                row=history[history_index[k]]
+                for field,value in sr.items():
+                    if value not in (None,''): row[field]=value
+                row['verification_status']='verified_soccer_et_profile_stats'
+                row['source_url']=prof['profile_url']
+                row['source_scope']='Soccer.et player profile season statistics'
+    # Add or refresh competition-stat history rows, including top-scorer-only rows.
     for r in competition_rows:
         club=aliases.get(norm(r['club']),r['club'])
         k=(norm(r['name']),norm(club),r['season'],'Ethiopian Premier League')
-        if k in history_keys: continue
-        row={'name':r['name'],'club':club,'season':r['season'],'competition':'Ethiopian Premier League',
-             'appearances':r['appearances'],'starts':r['starts'],'minutes':r['minutes'],
-             'source_url':r['source_url'],'source_scope':'Soccer.et competition player statistics',
-             'verification_status':'verified_'+r['season'].replace('/','_')+'_competition_stats','record_type':'competition_player_stats'}
-        history.append(row);history_keys.add(k)
+        if k not in history_index:
+            row={'name':r['name'],'club':club,'season':r['season'],'competition':'Ethiopian Premier League',
+                 'source_url':r['source_url'],'source_scope':'Soccer.et competition player statistics',
+                 'verification_status':'verified_'+r['season'].replace('/','_')+'_competition_stats','record_type':'competition_player_stats'}
+            for field in stat_fields:
+                if r.get(field) is not None: row[field]=r[field]
+            history.append(row);history_index[k]=len(history)-1
+        else:
+            row=history[history_index[k]]
+            for field in stat_fields:
+                if r.get(field) is not None: row[field]=r[field]
+            row['source_url']=r['source_url']
+            row['source_scope']='Soccer.et competition player statistics'
+            row['verification_status']='verified_'+r['season'].replace('/','_')+'_competition_stats'
     # Set statuses only; no guessed URL is displayed as a verified reference.
     for p in players:
         if p.get('profile_enrichment'): p['profile_status']='verified_soccer_et_profile'
@@ -645,7 +757,7 @@ def main():
     # Sync files consumed by the web app and analyst exports.
     (ROOT/'players.json').write_text(json.dumps(players,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     (ROOT/'player_season_history.json').write_text(json.dumps(history,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
-    fields=['name','club','season','position','number','shirt_number','nationality','date_of_birth','age','height_cm','preferred_foot','appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','market_value','rating','profile_source_url','source_url','source_scope','verification_status','profile_status','record_type']
+    fields=['name','club','season','position','number','shirt_number','nationality','date_of_birth','age','height_cm','preferred_foot','appearances','starts','minutes','goals','assists','yellow_cards','red_cards','clean_sheets','goals_conceded','saves','penalty_saves','shots','shots_on_target','penalty_goals','market_value','rating','profile_source_url','source_url','source_scope','verification_status','profile_status','record_type']
     with (ROOT/'players_by_season.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(players)
     byname=defaultdict(list)
