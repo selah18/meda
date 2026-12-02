@@ -4608,9 +4608,47 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/alazar-memhiru/",
+        "verified": true,
+        "profile_name": "Alazar Memhiru",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 22,
+          "starts": 2,
+          "minutes": 504,
+          "goals": 1,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-06-23"
+        },
+        "last_loss": {
+          "date": "2026-10-11"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/alazar-memhiru/"
+    ]
   },
   {
     "player_key": "alazarmerne",
@@ -6486,9 +6524,47 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/andualem-asnake/",
+        "verified": true,
+        "profile_name": "Andualem Asnake",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 46,
+          "starts": 33,
+          "minutes": 2999,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2025-06-02"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/andualem-asnake/"
+    ]
   },
   {
     "player_key": "andualemseyoum",
@@ -8651,9 +8727,46 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/befikir-gizachew/",
+        "verified": true,
+        "profile_name": "Befikir Gizachew",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 24,
+          "starts": 23,
+          "minutes": 1821,
+          "goals": 4,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 4,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/befikir-gizachew/",
       "https://soccer.et/club/wolaitta-dicha/?season=2026-27"
     ]
   },
@@ -8798,9 +8911,36 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/behailu-tesfaye/",
+        "verified": true,
+        "profile_name": "Behailu Tesfaye",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "seasons": [
+          {
+            "season": "2026/27",
+            "club": "",
+            "goals": 1
+          },
+          {
+            "season": "2025/26",
+            "club": "",
+            "goals": 1
+          }
+        ]
+      }
+    },
+    "references": [
+      "https://soccer.et/player/behailu-tesfaye/"
+    ]
   },
   {
     "player_key": "behailuteshager",
@@ -15953,9 +16093,46 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/diladdis-gebra/",
+        "verified": true,
+        "profile_name": "Diladdis Gebra",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 16,
+          "starts": 9,
+          "minutes": 924,
+          "goals": 1,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-06-17"
+        },
+        "last_loss": {
+          "date": "2026-10-11"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/diladdis-gebra/",
       "https://soccer.et/club/ethiopia-bunna/?season=2026-27"
     ]
   },
@@ -18718,9 +18895,47 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/ferhan-mehadi/",
+        "verified": true,
+        "profile_name": "Ferhan Mehadi",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 2,
+          "starts": 0,
+          "minutes": 8,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-05-17"
+        },
+        "last_loss": {
+          "date": "2025-06-23"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/ferhan-mehadi/"
+    ]
   },
   {
     "player_key": "fetudinjemal",
@@ -22806,9 +23021,40 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/hamdi-tofik/",
+        "verified": true,
+        "profile_name": "Hamdi Tofik",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-05-24"
+        },
+        "last_loss": {
+          "date": "2025-10-18"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/hamdi-tofik/"
+    ]
   },
   {
     "player_key": "hamzasultan",
@@ -27270,9 +27516,33 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/liban-elias/",
+        "verified": true,
+        "profile_name": "Liban Elias",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "seasons": [
+          {
+            "season": "2026/27",
+            "club": "",
+            "goals": 1
+          },
+          {
+            "season": "2025/26",
+            "club": "",
+            "goals": 1
+          }
+        ]
+      }
+    },
+    "references": [
+      "https://soccer.et/player/liban-elias/"
+    ]
   },
   {
     "player_key": "lidetugetachew",
@@ -27865,9 +28135,25 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/mamadou-seck/",
+        "verified": true,
+        "profile_name": "Mamadou Seck",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/mamadou-seck/"
+    ]
   },
   {
     "player_key": "mamadousidibe",
@@ -39050,9 +39336,40 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/temesgen-isayas/",
+        "verified": true,
+        "profile_name": "Temesgen Isayas",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2025-06-02"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/temesgen-isayas/"
+    ]
   },
   {
     "player_key": "temesgenkassu",
@@ -39540,9 +39857,40 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tewodros-ache/",
+        "verified": true,
+        "profile_name": "Tewodros Ache",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/tewodros-ache/"
+    ]
   },
   {
     "player_key": "tewodrosassefa",
@@ -43523,9 +43871,47 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/yidnekachew-yasin/",
+        "verified": true,
+        "profile_name": "Yidnekachew Yasin",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 7,
+          "starts": 2,
+          "minutes": 195,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-02-27"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/yidnekachew-yasin/"
+    ]
   },
   {
     "player_key": "yigermalmequanint",
