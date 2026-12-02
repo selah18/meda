@@ -49,19 +49,3 @@ For safe app integration, import the season-specific roster tables into a new se
 ## Current club list
 
 The 18 club names in `clubs_2026_27.csv` follow the live Soccer Ethiopia 2026/27 competition standings. A few names have known public variants; variants are preserved as alias candidates rather than forcibly merged where identity is not certain.
-
-
-## Integration into the latest ETH Scout project (2026-12-02)
-
-This evidence pack is now integrated into `players.json` and the main `index.html` player database. The uploaded project had 502 records in `players.json`, while its embedded player array had only 472; the 30 previously added Halaba entries were therefore not visible in the web app. The updated project synchronizes both data stores.
-
-- Preserved all 502 records that were already in the uploaded `players.json`.
-- Added 357 new season-tagged player records that were missing from that database.
-- Enriched 44 exact existing player/club rows with verified season and source metadata without replacing any previously populated values.
-- Final app database: 859 records, with 196 tagged 2026/27 and 205 tagged 2025/26.
-- 458 original records remain season-unassigned.
-- Appearance-only and season-unconfirmed squad entries remain in separate evidence files and are not represented as registered rosters.
-
-The app now lets the user filter by 2026/27, 2025/26, all records, or legacy/unassigned records, and shows the source roster URL in the player profile where available.
-
-This remains a **partial historical player reconciliation**, not a claim that every club's squad for all 17 standings seasons has been recovered. Older club/player identities are not assigned to a season without season-specific evidence.
