@@ -1,0 +1,12 @@
+﻿season,player_stats_csv_rows,source_url,source_status,notes
+2026/27,17,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2025/26,52,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2024/25,59,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2023/24,49,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2022/23,34,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2021/22,40,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2020/21,27,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2019/20,0,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,no_player_stats_csv_listed,FootyStats lists no player stats CSV for this season.
+2018/19,14,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,stats_index_only_not_roster,Player-stat CSV row count listed by FootyStats; not treated as a complete squad.
+2017/18,0,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,no_player_stats_csv_listed,FootyStats lists no player stats CSV for this season.
+2016/17,0,https://footystats.org/ethiopia/ethiopia-premier-league/datasets,no_player_stats_csv_listed,FootyStats lists no player stats CSV for this season.
