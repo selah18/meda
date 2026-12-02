@@ -870,11 +870,47 @@
       "2024/25"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abdou-moutalabou/",
+        "verified": true,
+        "profile_name": "Abdou Moutalabou",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 25,
+          "starts": 3,
+          "minutes": 737,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-01-10"
+        },
+        "last_loss": {
+          "date": "2025-03-12"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/player/abdou-moutalabou/",
+      "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24"
     ]
   },
@@ -1054,11 +1090,40 @@
       "2025/26"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abdulahi-alyiu/",
+        "verified": true,
+        "profile_name": "Abdulahi Alyiu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-06-25"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/ethio-electric-2/?season=2025-26",
       "https://soccer.et/player/abdulahi-alyiu/",
+      "https://soccer.et/club/ethio-electric-2/?season=2025-26",
       "https://soccer.et/club/ethio-electric-2/?season=2024-25"
     ]
   },
@@ -1389,8 +1454,22 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abdulmajid-hussien/",
+        "verified": true,
+        "profile_name": "Abdulmajid Hussien",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/abdulmajid-hussien/",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27",
@@ -1409,11 +1488,47 @@
       "2023/24"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abdulrahman-mubarek/",
+        "verified": true,
+        "profile_name": "Abdulrahman Mubarek",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 37,
+          "starts": 28,
+          "minutes": 2377,
+          "goals": 12,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 0,
+          "losses": 4
+        },
+        "last_win": {
+          "date": "2023-07-05"
+        },
+        "last_loss": {
+          "date": "2023-06-30"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/sidama-bunna/?season=2023-24",
       "https://soccer.et/player/abdulrahman-mubarek/",
+      "https://soccer.et/club/sidama-bunna/?season=2023-24",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23"
     ]
   },
@@ -1709,11 +1824,47 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abel-ayele/",
+        "verified": true,
+        "profile_name": "Abel AYele",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 12,
+          "starts": 11,
+          "minutes": 933,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2023-07-01"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/sheger-ketema/?season=2025-26",
       "https://soccer.et/player/abel-ayele/",
+      "https://soccer.et/club/sheger-ketema/?season=2025-26",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27"
     ]
   },
@@ -1871,8 +2022,44 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abel-habtamu/",
+        "verified": true,
+        "profile_name": "Abel Habtamu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 49,
+          "starts": 38,
+          "minutes": 3600,
+          "goals": 13,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-03-04"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/abel-habtamu/",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27",
@@ -1983,8 +2170,44 @@
       "2024/25"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abel-negsh/",
+        "verified": true,
+        "profile_name": "Abel Negsh",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 94,
+          "starts": 64,
+          "minutes": 5699,
+          "goals": 14,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 3,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-10-23"
+        },
+        "last_loss": {
+          "date": "2025-10-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/abel-negsh/",
       "https://soccer.et/club/mechal/?season=2024-25",
@@ -2001,8 +2224,37 @@
       "2020/21"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abel-tariku/",
+        "verified": true,
+        "profile_name": "Abel Tariku",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/abel-tariku/",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
@@ -2471,11 +2723,47 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/abinet-tesfaye/",
+        "verified": true,
+        "profile_name": "Abinet Tesfaye",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 11,
+          "starts": 2,
+          "minutes": 216,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "W",
+          "D",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-10-18"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/ethio-electric-2/?season=2026-27",
       "https://soccer.et/player/abinet-tesfaye/",
+      "https://soccer.et/club/ethio-electric-2/?season=2026-27",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26",
       "https://soccer.et/club/ethio-electric-2/?season=2024-25"
     ]
@@ -3254,11 +3542,47 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/adem-abas/",
+        "verified": true,
+        "profile_name": "Adem Abas",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 39,
+          "starts": 15,
+          "minutes": 1645,
+          "goals": 5,
+          "assists": 4
+        },
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2026-10-16"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/bahir-dar-ketema/?season=2026-27",
       "https://soccer.et/player/adem-abas/",
+      "https://soccer.et/club/bahir-dar-ketema/?season=2026-27",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21",
       "https://soccer.et/club/bahir-dar-ketema/?season=2025-26",
       "https://soccer.et/club/bahir-dar-ketema/?season=2023-24",
@@ -3429,8 +3753,44 @@
       "2026/27"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/akalu-atimo/",
+        "verified": true,
+        "profile_name": "Akalu Atimo",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 53,
+          "starts": 50,
+          "minutes": 4509,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/akalu-atimo/",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27"
@@ -3848,8 +4208,44 @@
       "2026/27"
     ],
     "record_count": 9,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/alembirhan-yigzaw/",
+        "verified": true,
+        "profile_name": "Alembirhan Yigzaw",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 126,
+          "starts": 99,
+          "minutes": 8918,
+          "goals": 8,
+          "assists": 4
+        },
+        "last_five": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 2,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-15"
+        },
+        "last_loss": {
+          "date": "2025-06-15"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/alembirhan-yigzaw/",
       "https://soccer.et/club/mechal/?season=2025-26",
@@ -3874,8 +4270,44 @@
       "2020/21"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/alemneh-girma/",
+        "verified": true,
+        "profile_name": "Alemneh Girma",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 2,
+          "starts": 1,
+          "minutes": 135,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/alemneh-girma/",
       "https://soccer.et/club/mechal/?season=2017-18",
@@ -3947,8 +4379,37 @@
       "2021/22"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/alex-tessema/",
+        "verified": true,
+        "profile_name": "Alex Tessema",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 4,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2022-05-13"
+        },
+        "last_loss": {
+          "date": "2022-05-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/alex-tessema/",
       "https://soccer.et/club/mechal/?season=2021-22"
@@ -4028,11 +4489,47 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/alionzi-nafian-2/",
+        "verified": true,
+        "profile_name": "Alionzi Nafian",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 61,
+          "starts": 61,
+          "minutes": 5478,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 3,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-10-19"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/player/alionzi-nafian-2/",
+      "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27",
       "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24"
@@ -4725,13 +5222,49 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/amin-nesru/",
+        "verified": true,
+        "profile_name": "Amin Nesru",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 49,
+          "starts": 44,
+          "minutes": 4024,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-04"
+        },
+        "last_loss": {
+          "date": "2023-07-01"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/amin-nesru/",
       "https://soccer.et/club/kidus-giorgis/?season=2026-27",
       "https://soccer.et/club/kidus-giorgis/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2022-23",
-      "https://soccer.et/player/amin-nesru/",
       "https://soccer.et/club/mechal/?season=2021-22",
       "https://soccer.et/club/adama-ketema/?season=2021-22",
       "https://soccer.et/club/adama-ketema/?season=2020-21"
@@ -4750,8 +5283,44 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/amir-abdo/",
+        "verified": true,
+        "profile_name": "Amir Abdo",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 6,
+          "starts": 6,
+          "minutes": 540,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2026-04-03"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/amir-abdo/",
       "https://soccer.et/club/sheger-ketema/?season=2025-26",
@@ -6124,8 +6693,44 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/ashenafi-tiruneh/",
+        "verified": true,
+        "profile_name": "Ashenafi Tiruneh",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 58,
+          "starts": 44,
+          "minutes": 3927,
+          "goals": 4,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-05-10"
+        },
+        "last_loss": {
+          "date": "2026-10-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/ashenafi-tiruneh/",
       "https://soccer.et/club/ethio-electric-2/?season=2026-27",
@@ -6945,8 +7550,44 @@
       "2025/26"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/befikadu-asresahegn/",
+        "verified": true,
+        "profile_name": "Befikadu Asresahegn",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 45,
+          "starts": 34,
+          "minutes": 3138,
+          "goals": 3,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-10-28"
+        },
+        "last_loss": {
+          "date": "2026-04-08"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/befikadu-asresahegn/",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26",
@@ -7019,8 +7660,44 @@
       "2026/27"
     ],
     "record_count": 5,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/behailu-girma/",
+        "verified": true,
+        "profile_name": "Behailu Girma",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 106,
+          "starts": 89,
+          "minutes": 7957,
+          "goals": 4,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 3,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-10-16"
+        },
+        "last_loss": {
+          "date": "2025-06-15"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/behailu-girma/",
       "https://soccer.et/club/halaba-ketema/?season=2026-27",
@@ -7041,11 +7718,47 @@
       "2023/24"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/behailu-hailemariam/",
+        "verified": true,
+        "profile_name": "Behailu Hailemariam",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 15,
+          "starts": 7,
+          "minutes": 674,
+          "goals": 0,
+          "assists": 2
+        },
+        "last_five": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2024-05-18"
+        },
+        "last_loss": {
+          "date": "2023-10-15"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/player/behailu-hailemariam/",
+      "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23"
     ]
   },
@@ -8100,8 +8813,44 @@
       "2025/26"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/beza-medhin/",
+        "verified": true,
+        "profile_name": "Beza Medhin",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 10,
+          "starts": 1,
+          "minutes": 256,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-05-10"
+        },
+        "last_loss": {
+          "date": "2022-10-03"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/beza-medhin/",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26",
@@ -8951,8 +9700,37 @@
       "2020/21"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/biniam-tizazu/",
+        "verified": true,
+        "profile_name": "Biniam Tizazu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/biniam-tizazu/",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
@@ -9342,8 +10120,44 @@
       "2026/27"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/biruk-baysa/",
+        "verified": true,
+        "profile_name": "Biruk Baysa",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 30,
+          "starts": 28,
+          "minutes": 2531,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 2,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2025-05-17"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/biruk-baysa/",
       "https://soccer.et/club/sheger-ketema/?season=2026-27"
@@ -9564,8 +10378,37 @@
       "2020/21"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/biruk-getachew/",
+        "verified": true,
+        "profile_name": "Biruk Getachew",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/biruk-getachew/",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
@@ -10727,8 +11570,44 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/charles-muslege/",
+        "verified": true,
+        "profile_name": "Charles Musige",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 95,
+          "starts": 90,
+          "minutes": 7604,
+          "goals": 26,
+          "assists": 2
+        },
+        "last_five": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2026-10-16"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/charles-muslege/",
       "https://soccer.et/club/mechal/?season=2025-26",
@@ -10914,8 +11793,37 @@
       "2023/24"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/chijoke-nnamdi/",
+        "verified": true,
+        "profile_name": "Chijoke Nnamdi",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2024-03-15"
+        },
+        "last_loss": {
+          "date": "2024-03-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/chijoke-nnamdi/",
       "https://soccer.et/club/mechal/?season=2023-24"
@@ -10981,8 +11889,37 @@
       "2021/22"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/clement-ashietey/",
+        "verified": true,
+        "profile_name": "Clement Ashietey",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 4,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2022-05-13"
+        },
+        "last_loss": {
+          "date": "2022-05-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/clement-ashietey/",
       "https://soccer.et/club/mechal/?season=2021-22"
@@ -11001,8 +11938,44 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/collins-kofi-kudjoe/",
+        "verified": true,
+        "profile_name": "Collins Kofi Kudjoe",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 18,
+          "starts": 16,
+          "minutes": 1366,
+          "goals": 5,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-29"
+        },
+        "last_loss": {
+          "date": "2025-11-26"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/collins-kofi-kudjoe/",
       "https://soccer.et/club/mechal/?season=2025-26",
@@ -11359,13 +12332,49 @@
       "2026/27"
     ],
     "record_count": 8,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/dagim-tefera/",
+        "verified": true,
+        "profile_name": "Dagim Tefera",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 39,
+          "starts": 38,
+          "minutes": 3484,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "L",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-06-08"
+        },
+        "last_loss": {
+          "date": "2026-10-11"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/dagim-tefera/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/hawassa-ketema/?season=2025-26",
       "https://soccer.et/club/adama-ketema/?season=2024-25",
-      "https://soccer.et/player/dagim-tefera/",
       "https://soccer.et/club/hawassa-ketema/?season=2026-27",
       "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23",
@@ -11959,8 +12968,44 @@
       "2017/18"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/dawit-estifanos/",
+        "verified": true,
+        "profile_name": "Dawit Estifanos",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 48,
+          "starts": 43,
+          "minutes": 3491,
+          "goals": 6,
+          "assists": 3
+        },
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2024-04-20"
+        },
+        "last_loss": {
+          "date": "2024-01-05"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/dawit-estifanos/",
       "https://soccer.et/club/mechal/?season=2017-18"
@@ -12075,12 +13120,48 @@
       "2026/27"
     ],
     "record_count": 7,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/dawit-mamo/",
+        "verified": true,
+        "profile_name": "Dawit Mamo",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 106,
+          "starts": 104,
+          "minutes": 9026,
+          "goals": 1,
+          "assists": 2
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 3,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-10-19"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/dawit-mamo/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2026-27",
-      "https://soccer.et/player/dawit-mamo/",
       "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23",
@@ -12617,13 +13698,49 @@
       "2025/26"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/desalegn-ketema/",
+        "verified": true,
+        "profile_name": "Desalegn Ketema",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 7,
+          "starts": 3,
+          "minutes": 290,
+          "goals": 1,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-02-27"
+        },
+        "last_loss": {
+          "date": "2025-05-31"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/desalegn-ketema/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24",
-      "https://soccer.et/player/desalegn-ketema/",
       "https://soccer.et/club/mechal/?season=2022-23"
     ]
   },
@@ -13436,8 +14553,37 @@
       "2021/22"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/emmanuel-okutu/",
+        "verified": true,
+        "profile_name": "Emmanuel Okutu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2022-02-17"
+        },
+        "last_loss": {
+          "date": "2022-02-22"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/emmanuel-okutu/",
       "https://soccer.et/club/mechal/?season=2021-22"
@@ -13648,11 +14794,47 @@
       "2024/25"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/endale-zewge/",
+        "verified": true,
+        "profile_name": "Endale Zewge",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 7,
+          "starts": 4,
+          "minutes": 362,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2025-06-15"
+        },
+        "last_loss": {
+          "date": "2025-05-12"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/ethio-electric-2/?season=2024-25",
       "https://soccer.et/player/endale-zewge/",
+      "https://soccer.et/club/ethio-electric-2/?season=2024-25",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
     ]
   },
@@ -14007,8 +15189,44 @@
       "2021/22"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/ermias-hailu/",
+        "verified": true,
+        "profile_name": "Ermias Hailu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 15,
+          "starts": 5,
+          "minutes": 556,
+          "goals": 1,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 4,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2022-05-13"
+        },
+        "last_loss": {
+          "date": "2022-05-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/ermias-hailu/",
       "https://soccer.et/club/mechal/?season=2021-22",
@@ -15174,8 +16392,44 @@
       "2024/25"
     ],
     "record_count": 5,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/fikadu-alemu/",
+        "verified": true,
+        "profile_name": "Fikadu Alemu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 88,
+          "starts": 43,
+          "minutes": 4143,
+          "goals": 19,
+          "assists": 2
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 1,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-04-03"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/fikadu-alemu/",
       "https://soccer.et/club/ethio-electric-2/?season=2024-25",
@@ -15453,8 +16707,37 @@
       "2024/25"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/filmon-gebretsadik/",
+        "verified": true,
+        "profile_name": "Filmon Gebretsadik",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 3,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-04-21"
+        },
+        "last_loss": {
+          "date": "2025-06-15"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/filmon-gebretsadik/",
       "https://soccer.et/club/mechal/?season=2024-25"
@@ -15689,8 +16972,44 @@
       "2026/27"
     ],
     "record_count": 7,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/fitsum-alemu/",
+        "verified": true,
+        "profile_name": "Fitsum Alemu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 114,
+          "starts": 99,
+          "minutes": 8724,
+          "goals": 27,
+          "assists": 9
+        },
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-10-09"
+        },
+        "last_loss": {
+          "date": "2025-06-16"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/fitsum-alemu/",
       "https://soccer.et/club/adama-ketema/?season=2026-27",
@@ -15742,8 +17061,44 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/fitsum-gebremariam/",
+        "verified": true,
+        "profile_name": "Fitsum Gebremariam",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 54,
+          "starts": 30,
+          "minutes": 2927,
+          "goals": 14,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 0,
+          "losses": 4
+        },
+        "last_win": {
+          "date": "2023-07-05"
+        },
+        "last_loss": {
+          "date": "2023-06-30"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/fitsum-gebremariam/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23"
@@ -16936,8 +18291,44 @@
       "2026/27"
     ],
     "record_count": 5,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/getu-hailemariam/",
+        "verified": true,
+        "profile_name": "Getu Hailemariam",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 92,
+          "starts": 84,
+          "minutes": 7720,
+          "goals": 0,
+          "assists": 3
+        },
+        "last_five": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2024-07-05"
+        },
+        "last_loss": {
+          "date": "2024-05-23"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/getu-hailemariam/",
       "https://soccer.et/club/wolwalo-adigrat-university/?season=2026-27",
@@ -17001,8 +18392,8 @@
         "profile_url": "https://soccer.et/player/gezahegn-desalegn/",
         "verified": true,
         "profile_name": "Gezahegn Desalegn",
-        "position_label": "",
-        "current_club_name": "Sheger Ketema",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
         "summary": {
           "appearances": 43,
           "starts": 31,
@@ -17010,52 +18401,25 @@
           "goals": 1,
           "assists": 0
         },
-        "seasons": [
-          {
-            "season": "2026/27",
-            "club": "Sheger Ketema",
-            "appearances": 2,
-            "starts": 2,
-            "minutes": 180
-          },
-          {
-            "season": "2025/26",
-            "club": "Sheger Ketema",
-            "appearances": 2,
-            "starts": 2,
-            "minutes": 180
-          },
-          {
-            "season": "2024/25",
-            "club": "Ethiopian Coffee",
-            "appearances": 8,
-            "starts": 4,
-            "minutes": 438
-          },
-          {
-            "season": "2023/24",
-            "club": "Ethiopian Coffee",
-            "appearances": 10,
-            "starts": 9,
-            "minutes": 809
-          },
-          {
-            "season": "2022/23",
-            "club": "Ethiopian Coffee",
-            "appearances": 8,
-            "starts": 4,
-            "minutes": 321
-          },
-          {
-            "season": "2021/22",
-            "club": "Ethiopian Coffee",
-            "appearances": 13,
-            "starts": 10,
-            "minutes": 989
-          }
+        "last_five": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "D"
         ],
-        "data_source_url": "https://soccer.et/player/gezahegn-desalegn/",
-        "snapshot_date": "2026-12-02"
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2026-04-03"
+        },
+        "seasons": []
       }
     },
     "references": [
@@ -17235,12 +18599,48 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/girum-hagos/",
+        "verified": true,
+        "profile_name": "Girum Hagos",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 98,
+          "starts": 92,
+          "minutes": 8125,
+          "goals": 5,
+          "assists": 1
+        },
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-10"
+        },
+        "last_loss": {
+          "date": "2025-06-15"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/girum-hagos/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2026-27",
-      "https://soccer.et/player/girum-hagos/",
       "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23",
@@ -18108,8 +19508,37 @@
       "2020/21"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/habtamu-tilahun/",
+        "verified": true,
+        "profile_name": "Habtamu Tilahun",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/habtamu-tilahun/",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
@@ -18644,11 +20073,40 @@
       "2026/27"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/hassen-hussien/",
+        "verified": true,
+        "profile_name": "Hassen Hussien",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-03-15"
+        },
+        "last_loss": {
+          "date": "2025-12-29"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/wolaitta-dicha/?season=2026-27",
       "https://soccer.et/player/hassen-hussien/",
+      "https://soccer.et/club/wolaitta-dicha/?season=2026-27",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26"
     ]
   },
@@ -18907,8 +20365,44 @@
       "2022/23"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/henok-ayele/",
+        "verified": true,
+        "profile_name": "Henok Ayele",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 45,
+          "starts": 34,
+          "minutes": 2890,
+          "goals": 16,
+          "assists": 1
+        },
+        "last_five": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 4,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2022-10-20"
+        },
+        "last_loss": {
+          "date": "2022-12-14"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/henok-ayele/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23"
@@ -19587,11 +21081,47 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/ibrahim-hussien/",
+        "verified": true,
+        "profile_name": "Ibrahim Hussien",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 23,
+          "starts": 23,
+          "minutes": 1998,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 0,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2023-05-11"
+        },
+        "last_loss": {
+          "date": "2023-05-17"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2022-23",
       "https://soccer.et/player/ibrahim-hussien/",
+      "https://soccer.et/club/mechal/?season=2022-23",
       "https://soccer.et/club/mechal/?season=2021-22"
     ]
   },
@@ -19605,8 +21135,44 @@
       "2022/23"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/ibrahim-kedir/",
+        "verified": true,
+        "profile_name": "Ibrahim Kedir",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 25,
+          "starts": 15,
+          "minutes": 1360,
+          "goals": 1,
+          "assists": 1
+        },
+        "last_five": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2022-10-20"
+        },
+        "last_loss": {
+          "date": "2023-05-14"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/ibrahim-kedir/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23"
@@ -19680,8 +21246,44 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/idrisu-abdulai/",
+        "verified": true,
+        "profile_name": "Idrisu Abdulai",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 35,
+          "starts": 35,
+          "minutes": 3148,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-04-05"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/idrisu-abdulai/",
       "https://soccer.et/club/negelle-arsi/?season=2026-27",
@@ -19818,11 +21420,47 @@
       "2025/26"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/israel-eshetu/",
+        "verified": true,
+        "profile_name": "Israel Eshetu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 92,
+          "starts": 63,
+          "minutes": 5576,
+          "goals": 14,
+          "assists": 3
+        },
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 2,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2025-05-16"
+        },
+        "last_loss": {
+          "date": "2025-01-16"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/hawassa-ketema/?season=2025-26",
       "https://soccer.et/player/israel-eshetu/",
+      "https://soccer.et/club/hawassa-ketema/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2022-23",
       "https://soccer.et/club/mechal/?season=2021-22",
       "https://soccer.et/club/hawassa-ketema/?season=2024-25",
@@ -22003,8 +23641,37 @@
       "2021/22"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/lidetu-getachew/",
+        "verified": true,
+        "profile_name": "Lidetu Getachew",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 4,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2022-05-13"
+        },
+        "last_loss": {
+          "date": "2022-05-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/lidetu-getachew/",
       "https://soccer.et/club/mechal/?season=2021-22"
@@ -22022,8 +23689,44 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/lidetu-lemma/",
+        "verified": true,
+        "profile_name": "Lidetu Lemma",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 12,
+          "starts": 5,
+          "minutes": 525,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2022-10-20"
+        },
+        "last_loss": {
+          "date": "2023-05-09"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/lidetu-lemma/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
@@ -22702,11 +24405,40 @@
       "2023/24"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/mataye-lule/",
+        "verified": true,
+        "profile_name": "Mataye Lule",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "L",
+          "D",
+          "L",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 3,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2023-12-16"
+        },
+        "last_loss": {
+          "date": "2024-02-02"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/ethiopia-medin/?season=2023-24",
       "https://soccer.et/player/mataye-lule/",
+      "https://soccer.et/club/ethiopia-medin/?season=2023-24",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23"
     ]
   },
@@ -24160,12 +25892,48 @@
       "2025/26"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/mikias-kassahun/",
+        "verified": true,
+        "profile_name": "Mikias Kassahun",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 24,
+          "starts": 22,
+          "minutes": 2009,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-06-25"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/mikias-kassahun/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26",
-      "https://soccer.et/player/mikias-kassahun/",
       "https://soccer.et/club/ethio-electric-2/?season=2024-25"
     ]
   },
@@ -24727,8 +26495,44 @@
       "2024/25"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/minyelu-wondimu/",
+        "verified": true,
+        "profile_name": "Minyelu Wondimu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 121,
+          "starts": 87,
+          "minutes": 7535,
+          "goals": 34,
+          "assists": 2
+        },
+        "last_five": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 3,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2025-04-21"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/minyelu-wondimu/",
       "https://soccer.et/club/mechal/?season=2024-25",
@@ -25622,8 +27426,44 @@
       "2025/26"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/mussie-kebala/",
+        "verified": true,
+        "profile_name": "Mussie Kebala",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 81,
+          "starts": 62,
+          "minutes": 5844,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-06-08"
+        },
+        "last_loss": {
+          "date": "2026-10-11"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/mussie-kebala/",
       "https://soccer.et/club/adama-ketema/?season=2024-25",
@@ -26178,8 +28018,44 @@
       "2025/26"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/natnael-gebregiorgis/",
+        "verified": true,
+        "profile_name": "Natnael Gebregiorgis",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 129,
+          "starts": 78,
+          "minutes": 7690,
+          "goals": 16,
+          "assists": 5
+        },
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 2,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-01-25"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/natnael-gebregiorgis/",
       "https://soccer.et/club/fasil-kenema/?season=2025-26",
@@ -26326,8 +28202,44 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/natnael-solomon/",
+        "verified": true,
+        "profile_name": "Natnael Solomon",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 37,
+          "starts": 27,
+          "minutes": 2427,
+          "goals": 8,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 2,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-10-16"
+        },
+        "last_loss": {
+          "date": "2025-06-25"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/natnael-solomon/",
       "https://soccer.et/club/halaba-ketema/?season=2026-27",
@@ -26522,8 +28434,44 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/nesredin-hailu-2/",
+        "verified": true,
+        "profile_name": "Nesredin Hailu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 24,
+          "starts": 22,
+          "minutes": 2011,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-10-16"
+        },
+        "last_loss": {
+          "date": "2025-06-10"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/nesredin-hailu-2/",
       "https://soccer.et/club/halaba-ketema/?season=2026-27",
@@ -26548,8 +28496,44 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/netsanet-gebremedhin/",
+        "verified": true,
+        "profile_name": "Netsanet Gebremedhin",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 44,
+          "starts": 41,
+          "minutes": 3757,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-04-18"
+        },
+        "last_loss": {
+          "date": "2025-10-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/netsanet-gebremedhin/",
       "https://soccer.et/club/wolwalo-adigrat-university/?season=2026-27",
@@ -27113,8 +29097,22 @@
       "2025/26"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/patrick-sibomana/",
+        "verified": true,
+        "profile_name": "Patrick Sibomana",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_win": {
+          "date": "2026-03-08"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/patrick-sibomana/",
       "https://soccer.et/club/ethio-electric-2/?season=2025-26"
@@ -28472,8 +30470,44 @@
       "2020/21"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/samuel-taye/",
+        "verified": true,
+        "profile_name": "Samuel Taye",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 5,
+          "starts": 5,
+          "minutes": 412,
+          "goals": 2,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2021-07-11"
+        },
+        "last_loss": {
+          "date": "2021-07-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/samuel-taye/",
       "https://soccer.et/club/mechal/?season=2017-18",
@@ -28830,8 +30864,44 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/semere-haftey/",
+        "verified": true,
+        "profile_name": "Semere Haftey",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 76,
+          "starts": 55,
+          "minutes": 4847,
+          "goals": 9,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-02-08"
+        },
+        "last_loss": {
+          "date": "2025-10-18"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/semere-haftey/",
       "https://soccer.et/club/wolwalo-adigrat-university/?season=2026-27",
@@ -29368,8 +31438,44 @@
       "2026/27"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/shimeles-bekele/",
+        "verified": true,
+        "profile_name": "Shimeles Bekele",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 77,
+          "starts": 73,
+          "minutes": 6141,
+          "goals": 24,
+          "assists": 8
+        },
+        "last_five": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2026-10-16"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/shimeles-bekele/",
       "https://soccer.et/club/hawassa-ketema/?season=2025-26",
@@ -29390,11 +31496,47 @@
       "2020/21"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/shimeles-tegegn/",
+        "verified": true,
+        "profile_name": "Shimeles Tegegn",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 12,
+          "starts": 9,
+          "minutes": 774,
+          "goals": 0,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2022-04-29"
+        },
+        "last_loss": {
+          "date": "2022-05-11"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/sidama-bunna/?season=2020-21",
       "https://soccer.et/player/shimeles-tegegn/",
+      "https://soccer.et/club/sidama-bunna/?season=2020-21",
       "https://soccer.et/club/mechal/?season=2017-18"
     ]
   },
@@ -29610,12 +31752,48 @@
       "2024/25"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/sintayehu-waleche/",
+        "verified": true,
+        "profile_name": "Sintayehu Waleche",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 61,
+          "starts": 43,
+          "minutes": 3754,
+          "goals": 3,
+          "assists": 1
+        },
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 3,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-01-21"
+        },
+        "last_loss": {
+          "date": "2025-06-02"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/sintayehu-waleche/",
       "https://soccer.et/club/ethiopia-bunna/?season=2024-25",
       "https://soccer.et/club/ethiopia-bunna/?season=2023-24",
-      "https://soccer.et/player/sintayehu-waleche/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
     ]
@@ -29936,8 +32114,44 @@
       "2023/24"
     ],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/stephen-badu/",
+        "verified": true,
+        "profile_name": "Stephen Badu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 32,
+          "starts": 31,
+          "minutes": 2789,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2024-11-23"
+        },
+        "last_loss": {
+          "date": "2024-12-04"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/stephen-badu/",
       "https://soccer.et/club/mechal/?season=2023-24"
@@ -30685,11 +32899,47 @@
       "2022/23"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tafese-serka/",
+        "verified": true,
+        "profile_name": "Tafese Serka",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 52,
+          "starts": 49,
+          "minutes": 4179,
+          "goals": 3,
+          "assists": 1
+        },
+        "last_five": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 2,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2022-10-20"
+        },
+        "last_loss": {
+          "date": "2023-05-14"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2017-18",
       "https://soccer.et/player/tafese-serka/",
+      "https://soccer.et/club/mechal/?season=2017-18",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
       "https://soccer.et/club/adama-ketema/?season=2020-21"
     ]
@@ -31649,11 +33899,47 @@
       "2023/24"
     ],
     "record_count": 4,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tesfaye-alebachew/",
+        "verified": true,
+        "profile_name": "Tesfaye Alebachew",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 59,
+          "starts": 53,
+          "minutes": 4714,
+          "goals": 1,
+          "assists": 1
+        },
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 3,
+          "draws": 0,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2024-02-17"
+        },
+        "last_loss": {
+          "date": "2024-03-07"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/player/tesfaye-alebachew/",
+      "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23",
       "https://soccer.et/club/hadiya-hossana/?season=2021-22",
       "https://soccer.et/club/hadiya-hossana/?season=2020-21"
@@ -31673,11 +33959,47 @@
       "2022/23"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tesfaye-bekele/",
+        "verified": true,
+        "profile_name": "Tesfaye Bekele",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 44,
+          "starts": 38,
+          "minutes": 3529,
+          "goals": 0,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 0,
+          "losses": 4
+        },
+        "last_win": {
+          "date": "2023-07-05"
+        },
+        "last_loss": {
+          "date": "2023-06-30"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/sidama-bunna/?season=2021-22",
       "https://soccer.et/player/tesfaye-bekele/",
+      "https://soccer.et/club/sidama-bunna/?season=2021-22",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
       "https://soccer.et/club/hadiya-hossana/?season=2020-21"
     ]
@@ -31762,15 +34084,51 @@
       "2026/27"
     ],
     "record_count": 6,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/teshome-belachew/",
+        "verified": true,
+        "profile_name": "Teshome Belachew",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 33,
+          "starts": 23,
+          "minutes": 1947,
+          "goals": 6,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2024-09-28"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/teshome-belachew/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2026-27",
       "https://soccer.et/club/mechal/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2023-24",
       "https://soccer.et/club/mechal/?season=2022-23",
-      "https://soccer.et/player/teshome-belachew/",
       "https://soccer.et/club/mechal/?season=2021-22"
     ]
   },
@@ -32476,8 +34834,44 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tomas-simretu/",
+        "verified": true,
+        "profile_name": "Tomas Simretu",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 58,
+          "starts": 58,
+          "minutes": 5011,
+          "goals": 1,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 1,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2023-07-06"
+        },
+        "last_loss": {
+          "date": "2023-07-01"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/tomas-simretu/",
       "https://soccer.et/club/mechal/?season=2022-23",
@@ -32513,11 +34907,47 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/tsega-derbie/",
+        "verified": true,
+        "profile_name": "Tsega Derbie",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 26,
+          "starts": 16,
+          "minutes": 1530,
+          "goals": 1,
+          "assists": 1
+        },
+        "last_five": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2023-07-05"
+        },
+        "last_loss": {
+          "date": "2023-06-30"
+        },
+        "seasons": []
+      }
+    },
     "references": [
-      "https://soccer.et/club/halaba-ketema/?season=2026-27",
       "https://soccer.et/player/tsega-derbie/",
+      "https://soccer.et/club/halaba-ketema/?season=2026-27",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
       "https://soccer.et/club/ethio-electric-2/?season=2020-21"
     ]
@@ -35011,8 +37441,44 @@
       "2023/24"
     ],
     "record_count": 5,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/yidnekachew-kidane/",
+        "verified": true,
+        "profile_name": "Yidnekachew Kidane",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 11,
+          "starts": 10,
+          "minutes": 950,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2024-05-04"
+        },
+        "last_loss": {
+          "date": "2024-05-31"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/yidnekachew-kidane/",
       "https://soccer.et/club/mechal/?season=2017-18",
@@ -36164,8 +38630,44 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/zerihun-tadele/",
+        "verified": true,
+        "profile_name": "Zerihun Tadele",
+        "retrieved_on": "2026-12-02",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 17,
+          "starts": 16,
+          "minutes": 1498,
+          "goals": 0,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "D",
+          "D",
+          "L",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 0,
+          "draws": 3,
+          "losses": 2
+        },
+        "last_win": {
+          "date": "2022-10-20"
+        },
+        "last_loss": {
+          "date": "2023-04-21"
+        },
+        "seasons": []
+      }
+    },
     "references": [
       "https://soccer.et/player/zerihun-tadele/",
       "https://soccer.et/club/ethio-electric-2/?season=2022-23",
