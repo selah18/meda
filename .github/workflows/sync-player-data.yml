@@ -1,0 +1,68 @@
+name: Sync player data from Soccer.et
+
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: 'Season filters to refresh (comma-separated; default refreshes available seasons)'
+        required: false
+        default: '2026-27,2025-26,2024-25,2023-24,2022-23,2021-22,2020-21,2019-20,2018-19,2017-18,2016-17,2005-06,1997-98,1993-94'
+  schedule:
+    - cron: '20 2 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: soccer-et-player-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scraper dependencies
+        run: python -m pip install --upgrade requests beautifulsoup4
+      - name: Refresh club rosters and player profiles
+        run: |
+          SEASONS='${{ inputs.seasons }}'
+          if [ -z "$SEASONS" ]; then SEASONS='2026-27,2025-26,2024-25,2023-24,2022-23,2021-22,2020-21,2019-20,2018-19,2017-18,2016-17,2005-06,1997-98,1993-94'; fi
+          python scripts/sync_soccer_et.py --seasons "$SEASONS" --profile-limit 1300 --delay 0.35
+      - name: Validate player data and embedded app data
+        run: |
+          python tests/test_sync_soccer_et.py
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          root=Path('.')
+          players=json.loads((root/'players.json').read_text())
+          html=(root/'index.html').read_text()
+          m=re.search(r'const\s+players\s*=\s*',html)
+          assert m, 'missing embedded players array'
+          embedded,end=json.JSONDecoder().raw_decode(html[m.end():])
+          assert embedded==players, 'players.json and embedded player data differ'
+          clubs=json.loads((root/'clubs.json').read_text())
+          assert len(clubs)==18, f'Expected 18 clubs, found {len(clubs)}'
+          profiles=json.loads((root/'player_profiles.json').read_text())
+          assert len(profiles)>0, 'player profile index is empty'
+          assert (root/'player_profile_coverage.csv').exists()
+          assert (root/'player_profile_web_snapshots.json').exists()
+          print('Validated',len(players),'player records,',len(profiles),'distinct players, and 18 clubs')
+          PY
+      - name: Commit refreshed data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add players.json player_season_history.json players_by_season.csv player_profiles.json player_profile_coverage.csv player_profile_web_snapshots.json player_profile_sync_report.json player_data_summary.json player_profile_sync_summary.json index.html
+          if git diff --cached --quiet; then echo 'No player data changes'; exit 0; fi
+          git commit -m 'Refresh Soccer.et player profiles and rosters'
+          git push
