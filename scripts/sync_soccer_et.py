@@ -16,6 +16,12 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
+try:
+    sys.stdout.reconfigure(line_buffering=True)
+    sys.stderr.reconfigure(line_buffering=True)
+except Exception:
+    pass
+
 ROOT = Path(__file__).resolve().parents[1]
 TODAY = date.today().isoformat()
 BASE = 'https://soccer.et'
@@ -440,7 +446,7 @@ def parse_profile_page(html:str, url:str, expected_name:str):
     if game_log: data['game_log']=game_log
     return data
 
-def get(session,url,timeout=25):
+def get(session,url,timeout=(5,10)):
     try:
         r=session.get(url,timeout=timeout)
         if r.status_code==200 and 'text/html' in r.headers.get('content-type','text/html'): return r.text
@@ -456,34 +462,57 @@ def with_season(url:str, season_value:str)->str:
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--seasons',default=','.join(SEASONS),help='comma-separated season query values, e.g. 2026-27,2025-26')
-    ap.add_argument('--profile-limit',type=int,default=1300)
-    ap.add_argument('--delay',type=float,default=0.25)
+    ap.add_argument('--profile-limit',type=int,default=75, help='maximum individual player profiles per run')
+    ap.add_argument('--profile-offset',type=int,default=0, help='start position in the stable profile candidate list')
+    ap.add_argument('--profile-season-limit',type=int,default=5, help='maximum season-filtered pages fetched per player')
+    ap.add_argument('--request-timeout',type=int,default=10, help='per-request read timeout in seconds')
+    ap.add_argument('--delay',type=float,default=0.15)
     args=ap.parse_args()
     players=json.loads((ROOT/'players.json').read_text(encoding='utf-8'))
     clubs=json.loads((ROOT/'clubs.json').read_text(encoding='utf-8'))
     history=json.loads((ROOT/'player_season_history.json').read_text(encoding='utf-8'))
     session=requests.Session()
-    retry=Retry(total=5,connect=5,read=5,status=5,backoff_factor=1.0,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']))
+    retry=Retry(total=1,connect=1,read=1,status=1,backoff_factor=0.5,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']))
     adapter=HTTPAdapter(max_retries=retry,pool_connections=20,pool_maxsize=20)
     session.mount('https://',adapter);session.mount('http://',adapter)
     session.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETHScoutDataSync/1.1; +https://github.com/selah18/meda)','Accept-Language':'en-US,en;q=0.9'})
     season_list=[x.strip() for x in args.seasons.split(',') if x.strip()]
-    roster_rows=[]; roster_fail=[]
+    roster_rows=[]; roster_fail=[]; duplicate_roster_seasons=[]
     # Discover all sourceable club/season rosters, not only the current set.
     for slug_value,club in CLUB_SLUGS.items():
         for season_value in season_list:
             url=f'{BASE}/club/{slug_value}/?season={season_value}'
-            html=get(session,url)
+            html=get(session,url,timeout=(5,args.request_timeout))
             if html:
                 rows=parse_roster_page(html,club,season_value.replace('-','/'),url)
                 roster_rows.extend(rows)
                 if rows: print(f'[ROSTER] {club} {season_value}: {len(rows)}')
             else: roster_fail.append(url)
             time.sleep(args.delay)
+    # Some season query URLs can silently return the same default squad.
+    # If a club has an identical player-name set for multiple seasons, retain
+    # the newest occurrence only; never label the repeated snapshot as history.
+    signatures={}
+    filtered_rosters=[]
+    for row in roster_rows:
+        signatures.setdefault((norm(row['club']), row['season']), set()).add(norm(row['name']))
+    seen_signatures={}
+    for (club_key, season), names in signatures.items():
+        signature=(club_key,tuple(sorted(names)))
+        if signature in seen_signatures:
+            duplicate_roster_seasons.append({'club_key':club_key,'season':season,
+                'duplicate_of':seen_signatures[signature],'player_count':len(names)})
+        else:
+            seen_signatures[signature]=season
+    rejected={(x['club_key'],x['season']) for x in duplicate_roster_seasons}
+    filtered_rosters=[r for r in roster_rows if (norm(r['club']),r['season']) not in rejected]
+    roster_rows=filtered_rosters
+    if duplicate_roster_seasons:
+        print(f'[GUARD] Rejected {len(duplicate_roster_seasons)} repeated club-season roster snapshots; likely ignored season filters', flush=True)
     competition_rows=[]; competition_fail=[]
     for season_value,comp_url in COMPETITION_PAGES.items():
         if season_value not in season_list: continue
-        comp_html=get(session,comp_url)
+        comp_html=get(session,comp_url,timeout=(5,args.request_timeout))
         if comp_html:
             rows=parse_competition_player_stats(comp_html,season_value,comp_url)
             competition_rows.extend(rows)
@@ -509,10 +538,11 @@ def main():
     profile_urls={k:(names_by_key[k],next(iter(urls))) for k,urls in profile_urls_by_name.items() if len(urls)==1}
     # Limit requests after sorting by current-season player links, then records with the newest seasons.
     candidates=[(name,url) for name,url in profile_urls.values() if url]
-    candidates=list(dict.fromkeys(candidates))[:args.profile_limit]
+    candidates=list(dict.fromkeys(candidates))[max(0,args.profile_offset):max(0,args.profile_offset)+max(0,args.profile_limit)]
+    print(f'[PROFILE] Candidate batch offset={args.profile_offset}, limit={args.profile_limit}, selected={len(candidates)}', flush=True)
     found={}; profile_fail=[]; season_pages_checked=0
     for name,url in candidates:
-        html=get(session,url)
+        html=get(session,url,timeout=(5,args.request_timeout))
         if not html:
             profile_fail.append({'name':name,'url':url,'reason':'page not retrievable'})
             time.sleep(args.delay); continue
@@ -527,10 +557,10 @@ def main():
         seasons_to_fetch=parsed.get('available_seasons',[])
         # Also include seasons already assigned to this exact player in ETH Scout.
         seasons_to_fetch=list(dict.fromkeys(seasons_to_fetch + [str(p.get('season','')).replace('/','-') for p in players if norm(p.get('name'))==norm(name) and p.get('season')]))
-        seasons_to_fetch=seasons_to_fetch[:30]
+        seasons_to_fetch=seasons_to_fetch[:max(0,args.profile_season_limit)]
         for sv in seasons_to_fetch:
             season_url=with_season(url,sv)
-            season_html=get(session,season_url)
+            season_html=get(session,season_url,timeout=(5,args.request_timeout))
             season_pages_checked+=1
             if season_html:
                 season_parsed=parse_profile_page(season_html,season_url,name)
@@ -801,7 +831,7 @@ def main():
       'roster_rows_discovered':len(roster_rows),'roster_rows_added':roster_added,'roster_rows_updated':roster_updated,
       'competition_stat_rows_discovered':len(competition_rows),'competition_rows_added':competition_added,'competition_rows_updated':competition_updated,'competition_page_failures':competition_fail,
       'profile_pages_checked':len(candidates),'profile_pages_verified':len(found),'ambiguous_profile_names_not_auto_linked':ambiguous_profile_names,'profile_season_rows_added':profile_season_rows_added,'season_pages_checked':season_pages_checked,'profile_failures':profile_fail,
-      'club_page_failures':roster_fail,'records_by_season':dict(season_counts),'records_by_type':dict(rec_types),
+      'club_page_failures':roster_fail,'duplicate_roster_seasons_rejected':duplicate_roster_seasons,'records_by_season':dict(season_counts),'records_by_type':dict(rec_types),
       'coverage_note':'Profiles without an exact verified Soccer.et heading remain unverified; unknown fields are not inferred.'}
     (ROOT/'player_profile_sync_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     summary={'as_of':TODAY,'players_total':len(players),'unique_players':len(index),'players_by_season':dict(season_counts),
