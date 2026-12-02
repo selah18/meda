@@ -8099,9 +8099,9 @@
     "source_url": "https://soccer.et/club/ethiopia-medin/?season=2026-27",
     "source_scope": "club roster page",
     "verification_status": "verified_2026_27_roster",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-02",
     "record_type": "season_roster",
-    "nationality": "",
+    "nationality": "Ethiopia",
     "age": "",
     "height_cm": "",
     "appearances": "",
@@ -8111,7 +8111,140 @@
     "yellow_cards": "",
     "red_cards": "",
     "clean_sheets": "",
-    "player_photo_url": ""
+    "player_photo_url": "",
+    "preferred_foot": "Right",
+    "market_value": "€10k",
+    "market_value_as_of": "2026-06-29",
+    "market_value_source_url": "https://www.transfermarkt.com/bekalu-adugna/profil/spieler/1483034",
+    "profile_source_url": "https://soccer.et/player/bekalu-adugna/",
+    "soccer_et_club_name": "Ethiopia Medin",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-02",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/bekalu-adugna/",
+        "current_club_name": "Ethiopia Medin",
+        "position_label": "Goalkeeper",
+        "shirt_number": 22,
+        "nationality": "Ethiopia",
+        "last_five": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 0,
+          "losses": 4
+        },
+        "last_win": {
+          "date": "2024-06-01",
+          "days_ago_displayed": 914
+        },
+        "last_loss": {
+          "date": "2026-04-04",
+          "days_ago_displayed": 242
+        },
+        "season_tabs_displayed": [
+          "2025/26",
+          "2023/24",
+          "2022/23"
+        ],
+        "season_statistics_note": "The supplied Soccer.et screenshot shows a CBE Ethiopian Premier League 2025/26 statistics row. Its column headers are icon-only in the screenshot, so the individual numeric cells were not assigned stat labels.",
+        "game_log_2025_26": "No data for the selected season (as displayed in the supplied Soccer.et screenshot).",
+        "visible_profile_sections": [
+          "Season Statistics",
+          "Game Log",
+          "Season Record",
+          "Career"
+        ],
+        "source_url": "https://soccer.et/player/bekalu-adugna/",
+        "source_capture_note": "Transcribed from the user-provided Soccer.et screenshots on 2026-12-02; live page HTML was not independently retrievable in this session."
+      },
+      "global_sports_archive": {
+        "source_url": "https://globalsportsarchive.com/en/soccer/athlete/bekalu-adugna/525653/career",
+        "source_name": "Global Sports Archive",
+        "preferred_foot": "Right",
+        "career_summary": {
+          "appearances": 7,
+          "goals": 0,
+          "minutes": 552,
+          "assists": 0,
+          "yellow_cards": 0,
+          "yellow_red_cards": 0,
+          "red_cards": 0
+        },
+        "seasons": [
+          {
+            "competition": "Ethiopian Premier League",
+            "season": "2025/26",
+            "club": "Ethiopia Medin",
+            "appearances": 3,
+            "goals": 0,
+            "minutes": 270,
+            "assists": 0,
+            "yellow_cards": 0,
+            "yellow_red_cards": 0,
+            "red_cards": 0
+          },
+          {
+            "competition": "Ethiopian Premier League",
+            "season": "2023/24",
+            "club": "Adama Ketema",
+            "appearances": 4,
+            "goals": 0,
+            "minutes": 282,
+            "assists": 0,
+            "yellow_cards": 0,
+            "yellow_red_cards": 0,
+            "red_cards": 0
+          },
+          {
+            "competition": "Ethiopian Premier League",
+            "season": "2022/23",
+            "club": "Adama Ketema",
+            "appearances": 0,
+            "goals": 0,
+            "minutes": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "yellow_red_cards": 0,
+            "red_cards": 0
+          },
+          {
+            "competition": "Ethiopian Premier League",
+            "season": "2021/22",
+            "club": "Adama Ketema",
+            "appearances": 0,
+            "goals": 0,
+            "minutes": 0,
+            "assists": 0,
+            "yellow_cards": 0,
+            "yellow_red_cards": 0,
+            "red_cards": 0
+          }
+        ],
+        "reconciliation_note": "These are Global Sports Archive records, not Soccer.et values. Soccer.et screenshot shows no game-log data for 2025/26 while Global Sports Archive reports 3 league appearances and 270 minutes for that season; the source difference is retained explicitly."
+      },
+      "transfermarkt": {
+        "source_url": "https://www.transfermarkt.com/bekalu-adugna/profil/spieler/1483034",
+        "source_name": "Transfermarkt",
+        "market_value": "€10k",
+        "market_value_last_update": "2026-06-29",
+        "note": "Historical market-value snapshot, not a live valuation."
+      }
+    },
+    "field_sources": {
+      "nationality": "https://soccer.et/player/bekalu-adugna/",
+      "shirt_number": "https://soccer.et/club/ethiopia-medin/?season=2026-27",
+      "position": "https://soccer.et/player/bekalu-adugna/",
+      "form_and_last_result_summary": "https://soccer.et/player/bekalu-adugna/",
+      "career_statistics": "https://globalsportsarchive.com/en/soccer/athlete/bekalu-adugna/525653/career",
+      "preferred_foot": "https://globalsportsarchive.com/en/soccer/athlete/bekalu-adugna/525653/career",
+      "market_value": "https://www.transfermarkt.com/bekalu-adugna/profil/spieler/1483034"
+    }
   },
   {
     "club": "Ethiopian Insurance",

@@ -1,0 +1,9 @@
+{
+  "build_date": "2026-12-02",
+  "base_archive_sha256": "e9540e0a095a39c438b8c490a1276aed7a2c028e0bd7039f0da149879a6d0b27",
+  "player_count": 948,
+  "history_count": 425,
+  "enriched_player_records": 1,
+  "enriched_player": "Bekalu Adugna",
+  "scope_warning": "Only Bekalu Adugna received individual-profile enrichment in this build; others retain prior verified roster records."
+}
