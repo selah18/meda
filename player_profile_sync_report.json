@@ -2,7 +2,7 @@
   "as_of": "2026-12-02",
   "player_records": 4542,
   "unique_players": 1440,
-  "verified_profiles": 308,
+  "verified_profiles": 378,
   "roster_rows_discovered": 4059,
   "roster_rows_added": 0,
   "roster_rows_updated": 4059,
@@ -11,14 +11,20 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 75,
+  "profile_pages_verified": 74,
   "ambiguous_profile_names_not_auto_linked": [
     "Abinet Demissie",
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 261,
-  "profile_failures": [],
+  "season_pages_checked": 303,
+  "profile_failures": [
+    {
+      "name": "Fikadesilase Desaleg",
+      "url": "https://soccer.et/player/fikadesilase-desaleg/",
+      "reason": "profile title did not exactly match player name"
+    }
+  ],
   "club_page_failures": [],
   "duplicate_roster_seasons_rejected": [
     {

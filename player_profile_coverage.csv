@@ -58,20 +58,20 @@ A. Zewdu,azewdu,profile_not_yet_verified,2,Hambericho Durame Sc | Legetafo Leged
 Aaron Anter,aaronanter,profile_not_yet_verified,3,Saint George,2023/24 | 2025/26 | 2026/27,
 Abate Jarso,abatejarso,profile_not_yet_verified,1,Halaba Ketema,2026/27,
 Abayne Amelo,abayneamelo,profile_not_yet_verified,1,Sidama Bunna,2020/21,
-Abayneh Fino,abaynehfino,profile_not_yet_verified,3,Bahir Dar Ketema | Ethio Electric | Hawassa Ketema,2020/21 | 2023/24 | 2024/25,
+Abayneh Fino,abaynehfino,verified_soccer_et_profile,3,Bahir Dar Ketema | Ethio Electric | Hawassa Ketema,2020/21 | 2023/24 | 2024/25,https://soccer.et/player/abayneh-fino/
 Abdallah Hamisi Riziki,abdallahhamisiriziki,profile_not_yet_verified,1,Hadiya Hosaena,2024/25,
 Abdi Wabela,abdiwabela,profile_not_yet_verified,3,Adama Ketema,2022/23 | 2023/24 | 2024/25,
 Abdisa Jemal,abdisajemal,verified_soccer_et_profile,7,Adama Ketema | Ethiopian Insurance,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/abdisa-jemal/
 Abdou Moutalabou,abdoumoutalabou,verified_soccer_et_profile,2,Mechal,2023/24 | 2024/25,https://soccer.et/player/abdou-moutalabou/
 Abdoul Aziz Siahoune,abdoulazizsiahoune,profile_not_yet_verified,1,Bahir Dar Ketema,2023/24,
-Abdoul Karim Nikiema,abdoulkarimnikiema,profile_not_yet_verified,1,Bahir Dar Ketema,2021/22,
+Abdoul Karim Nikiema,abdoulkarimnikiema,verified_soccer_et_profile,1,Bahir Dar Ketema,2021/22,https://soccer.et/player/abdoul-karim-nikiema/
 Abdoulaye Diakhaté,abdoulayediakhate,profile_not_yet_verified,1,Adama Ketema,2026/27,
 Abdu Mohammed,abdumohammed,profile_not_yet_verified,2,Ethiopian Insurance,2025/26 | 2026/27,
 Abdu Samiu,abdusamiu,verified_soccer_et_profile,1,Saint George,2024/25,https://soccer.et/player/abdu-samiu/
 Abdul Ganiu Ismail,abdulganiuismail,verified_soccer_et_profile,2,Ethiopian Insurance,2025/26 | 2026/27,https://soccer.et/player/abdul-ganiu-ismail/
 Abdulahi Alyiu,abdulahialyiu,verified_soccer_et_profile,2,Ethio Electric,2024/25 | 2025/26,https://soccer.et/player/abdulahi-alyiu/
 Abdulaziz Aman,abdulazizaman,profile_not_yet_verified,2,Ethio Electric | Fasil Kenema,2024/25 | 2025/26,
-Abdulbasit Kemal,abdulbasitkemal,profile_not_yet_verified,6,Hawassa Ketema | Negele Arsi | Wolwalo Adigrat University,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Abdulbasit Kemal,abdulbasitkemal,verified_soccer_et_profile,6,Hawassa Ketema | Negele Arsi | Wolwalo Adigrat University,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/abdulbasit-kemal/
 Abdulfeta Sefa,abdulfetasefa,profile_not_yet_verified,4,Adama Ketema,2022/23 | 2023/24 | 2024/25 | 2025/26,
 Abdulhafiz Tofik,abdulhafiztofik,profile_not_yet_verified,3,Ethiopian Coffee | Saint George,2022/23 | 2023/24 | 2024/25,
 Abdulhamid Mubarek,abdulhamidmubarek,verified_soccer_et_profile,3,Saint George,2024/25 | 2025/26 | 2026/27,https://soccer.et/player/abdulhamid-mubarek/
@@ -97,7 +97,7 @@ Abel Fanta,abelfanta,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
 Abel Habtamu,abelhabtamu,verified_soccer_et_profile,4,Ethio Electric,2022/23 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/abel-habtamu/
 Abel Kebede,abelkebede,verified_soccer_et_profile,1,Ethiopian Coffee,2020/21,https://soccer.et/player/abel-kebede/
 Abel Mamo,abelmamo,profile_not_yet_verified,3,Ethiopian Coffee | Mechal,2017/18 | 2020/21 | 2021/22,
-Abel Mamush,abelmamush,profile_not_yet_verified,1,Bahir Dar Ketema,2024/25,
+Abel Mamush,abelmamush,verified_soccer_et_profile,1,Bahir Dar Ketema,2024/25,https://soccer.et/player/abel-mamush/
 Abel Negsh,abelnegsh,verified_soccer_et_profile,2,Mechal,2023/24 | 2024/25,https://soccer.et/player/abel-negsh/
 Abel Tariku,abeltariku,verified_soccer_et_profile,1,Ethio Electric,2020/21,https://soccer.et/player/abel-tariku/
 Abel Wudu,abelwudu,profile_not_yet_verified,2,Bahir Dar Ketema,2020/21 | 2021/22,
@@ -106,10 +106,10 @@ Abel Yonas,abelyonas,profile_not_yet_verified,3,Saint George,2021/22 | 2022/23 |
 Abel Zewdu,abelzewdu,profile_not_yet_verified,1,Hambericho Durame Sc,,
 Abenezer Alemayehu,abenezeralemayehu,profile_not_yet_verified,2,Wolaitta Dicha,2025/26 | 2026/27,
 Abenezer Asfaw,abenezerasfaw,verified_soccer_et_profile,5,Sidama Bunna,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/abenezer-asfaw/
-Abenezer Hizkiel,abenezerhizkiel,profile_not_yet_verified,2,Gamo Chencha FC | Sheger Ketema,2025/26 | 2026/27,
-Abenezer Ote,abenezerote,profile_not_yet_verified,4,Hawassa Ketema | Sheger Ketema,2021/22 | 2022/23 | 2023/24 | 2025/26,
+Abenezer Hizkiel,abenezerhizkiel,verified_soccer_et_profile,2,Gamo Chencha FC | Sheger Ketema,2025/26 | 2026/27,https://soccer.et/player/abenezer-hizkiel/
+Abenezer Ote,abenezerote,verified_soccer_et_profile,4,Hawassa Ketema | Sheger Ketema,2021/22 | 2022/23 | 2023/24 | 2025/26,https://soccer.et/player/abenezer-ote/
 Abenezer Sisay,abenezersisay,profile_not_yet_verified,7,Adama Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
-Abenezer Yohannes,abenezeryohannes,profile_not_yet_verified,7,Fasil Kenema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Abenezer Yohannes,abenezeryohannes,verified_soccer_et_profile,7,Fasil Kenema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/abenezer-yohannes/
 Abeselom Zemenfes,abeselomzemenfes,profile_not_yet_verified,1,Saint George,2023/24,
 Abinet Demissie,abinetdemissie,verified_soccer_et_profile,8,Ethio Electric | Ethiopian Coffee | Hawassa Ketema | Sheger Ketema | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/abinet-demissie/
 Abinet Habte,abinethabte,profile_not_yet_verified,4,Wolaitta Dicha,2023/24 | 2024/25 | 2025/26 | 2026/27,
@@ -133,7 +133,7 @@ Addis Girma,addisgirma,profile_not_yet_verified,1,Adama Ketema,2022/23,
 Addis Hintsa,addishintsa,profile_not_yet_verified,2,Hadiya Hosaena | Wolaitta Dicha,2020/21 | 2021/22,
 Addis Negash,addisnegash,profile_not_yet_verified,1,Ethio Electric,2020/21,
 Addis Tesfaye,addistesfaye,verified_soccer_et_profile,4,Adama Ketema | Ethiopian Insurance | Mechal,2017/18 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/addis-tesfaye/
-Addisalem Tesfaye,addisalemtesfaye,profile_not_yet_verified,3,Hawassa Ketema,2018/19 | 2020/21 | 2021/22,
+Addisalem Tesfaye,addisalemtesfaye,verified_soccer_et_profile,3,Hawassa Ketema,2018/19 | 2020/21 | 2021/22,https://soccer.et/player/addisalem-tesfaye/
 Addisu Atula,addisuatula,verified_soccer_et_profile,5,Hawassa Ketema | Mechal | Saint George | Sidama Bunna,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26,https://soccer.et/player/addisu-atula/
 Addisu Boqe,addisuboqe,profile_not_yet_verified,2,Saint George,2023/24 | 2024/25,
 Addisu Tesfaye,addisutesfaye,profile_not_yet_verified,1,Adama Ketema,2021/22,
@@ -143,12 +143,12 @@ Adugna Tsegaye,adugnatsegaye,profile_not_yet_verified,3,Sidama Bunna,2020/21 | 2
 Afework Hailu,afeworkhailu,profile_not_yet_verified,5,Bahir Dar Ketema | Saint George | Wolwalo Adigrat University,2020/21 | 2021/22 | 2024/25 | 2025/26,
 Afkirot Solomon,afkirotsolomon,profile_not_yet_verified,2,Fasil Kenema,2023/24 | 2024/25,
 Ahmed Hussien,ahmedhussien,profile_not_yet_verified,2,Adama Ketema,2025/26 | 2026/27,
-Ahmed Reshid,ahmedreshid,profile_not_yet_verified,5,Adama Ketema | Bahir Dar Ketema | Mechal | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2026/27,
+Ahmed Reshid,ahmedreshid,verified_soccer_et_profile,5,Adama Ketema | Bahir Dar Ketema | Mechal | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2026/27,https://soccer.et/player/ahmed-reshid/
 Akalu Abera,akaluabera,profile_not_yet_verified,1,Adama Ketema,2020/21,
 Akalu Atimo,akaluatimo,verified_soccer_et_profile,1,Ethio Electric,2026/27,https://soccer.et/player/akalu-atimo/
 Aklesias Girma,aklesiasgirma,profile_not_yet_verified,2,Ethio Electric | Mechal,2017/18 | 2020/21,
 Aklilu Ayanaw,akliluayanaw,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
-Aklilu Tefera,aklilutefera,profile_not_yet_verified,2,Adama Ketema | Hawassa Ketema,2018/19 | 2020/21,
+Aklilu Tefera,aklilutefera,verified_soccer_et_profile,2,Adama Ketema | Hawassa Ketema,2018/19 | 2020/21,https://soccer.et/player/aklilu-tefera/
 Aklilu Walelegn,akliluwalelegn,profile_not_yet_verified,1,Hadiya Hosaena,2022/23,
 Akwer Cham,akwercham,profile_not_yet_verified,1,Mechal,2021/22,
 Alazar Admasu,alazaradmasu,profile_not_yet_verified,1,Hambericho Durame Sc,,
@@ -159,7 +159,7 @@ Alazar Merne,alazarmerne,profile_not_yet_verified,1,Sidama Bunna,2025/26,
 Alazar Samuel,alazarsamuel,verified_soccer_et_profile,6,Ethiopian Coffee | Saint George,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/alazar-samuel/
 Alazar Shimeles,alazarshimeles,verified_soccer_et_profile,6,Adama Ketema | Ethio Electric | Ethiopian Coffee | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/alazar-shimeles/
 Alegnta Markos,alegntamarkos,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
-Alelegn Azene,alelegnazene,profile_not_yet_verified,4,Bahir Dar Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24,
+Alelegn Azene,alelegnazene,verified_soccer_et_profile,4,Bahir Dar Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24,https://soccer.et/player/alelegn-azene/
 Alelegn Muluneh,alelegnmuluneh,profile_not_yet_verified,2,Ethiopian Insurance,2025/26 | 2026/27,
 Alemante Kassa,alemantekassa,profile_not_yet_verified,1,Ethiopian Coffee,2020/21,
 Alemayehu Abebe,alemayehuabebe,profile_not_yet_verified,1,Ethio Electric,2024/25,
@@ -169,7 +169,7 @@ Alemnesh Geremew,alemneshgeremew,verified_soccer_et_profile,2,Ethiopia Nigd Bank
 Alex Tessema,alextessema,verified_soccer_et_profile,1,Mechal,2021/22,https://soccer.et/player/alex-tessema/
 Alfred Nkurunziza,alfrednkurunziza,profile_not_yet_verified,2,Ethiopian Insurance,2025/26 | 2026/27,
 Alhamdu Negash,alhamdunegash,profile_not_yet_verified,2,Ethio Electric,2025/26 | 2026/27,
-Ali Sulieman,alisulieman,profile_not_yet_verified,4,Bahir Dar Ketema | Hawassa Ketema,2021/22 | 2022/23 | 2023/24 | 2024/25,
+Ali Sulieman,alisulieman,verified_soccer_et_profile,4,Bahir Dar Ketema | Hawassa Ketema,2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/ali-sulieman/
 Alionzi Nafian,alionzinafian,verified_soccer_et_profile,4,Ethio Electric | Mechal,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/alionzi-nafian-2/
 Allan Kayiwa,allankayiwa,verified_soccer_et_profile,3,Ethiopian Insurance,2023/24 | 2024/25 | 2025/26,https://soccer.et/player/allan-kayiwa/
 Almaw Ashenafi,almawashenafi,profile_not_yet_verified,2,Sidama Bunna,2021/22 | 2022/23,
@@ -181,7 +181,7 @@ Amanuel Endale,amanuelendale,verified_soccer_et_profile,4,Saint George | Sidama 
 Amanuel Erbo,amanuelerbo,verified_soccer_et_profile,5,Ethiopian Insurance | Kedus Giorgis Squads (1) | Saint George,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/amanuel-arbo/
 Amanuel Gebremichael,amanuelgebremichael,verified_soccer_et_profile,6,Bahir Dar Ketema | Fasil Kenema | Saint George,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/amanuel-gebremichael/
 Amanuel Gizachew,amanuelgizachew,profile_not_yet_verified,1,Ethio Electric,2026/27,
-Amanuel Gobena,amanuelgobena,profile_not_yet_verified,5,Adama Ketema | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,
+Amanuel Gobena,amanuelgobena,verified_soccer_et_profile,5,Adama Ketema | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/amanuel-gobena/
 Amanuel Luel,amanuelluel,profile_not_yet_verified,2,Ethiopian Insurance | Mekelle Kenema,2025/26,
 Amanuel Terfa,amanuelterfa,verified_soccer_et_profile,6,Mechal | Saint George,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/amanuel-terfa/
 Amanuel Teshome,amanuelteshome,profile_not_yet_verified,2,Mechal | Wolaitta Dicha,2017/18 | 2020/21,
@@ -197,7 +197,7 @@ Amir Misbah,amirmisbah,profile_not_yet_verified,1,Saint George,2026/27,
 Amir Mudesir,amirmudesir,verified_soccer_et_profile,4,Ethiopian Insurance | Fasil Kenema,2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/amir-mudesir/
 Amsalu Mengesha,amsalumengesha,profile_not_yet_verified,1,Adama Ketema,2020/21,
 Amsalu Sale,amsalusale,profile_not_yet_verified,4,Bahir Dar Ketema,2022/23 | 2023/24 | 2024/25 | 2025/26,
-Amsalu Tilahun,amsalutilahun,profile_not_yet_verified,7,Bahir Dar Ketema | Fasil Kenema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
+Amsalu Tilahun,amsalutilahun,verified_soccer_et_profile,7,Bahir Dar Ketema | Fasil Kenema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/amsalu-tilahun/
 Anagaw Badeg,anagawbadeg,profile_not_yet_verified,4,Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24,
 Ananiya Getachew,ananiyagetachew,profile_not_yet_verified,3,Bahir Dar Ketema | Ethiopian Insurance,2023/24 | 2024/25 | 2025/26,
 Anas Yusuf,anasyusuf,profile_not_yet_verified,1,Wolaitta Dicha,2026/27,
@@ -278,7 +278,7 @@ B. Tessema,btessema,profile_not_yet_verified,1,Legetafo Legedadi,,
 Badara Sylla,badarasylla,profile_not_yet_verified,1,Mechal,2021/22,
 Bahiru Negash,bahirunegash,verified_soccer_et_profile,8,Saint George | Sheger Ketema,2017/18 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bahiru-negash/
 Basiru Umar,basiruumar,verified_soccer_et_profile,1,Ethiopian Insurance,2022/23,https://soccer.et/player/basiru-umar/
-Baye Gezahegn,bayegezahegn,profile_not_yet_verified,5,Bahir Dar Ketema | Hadiya Hosaena | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,
+Baye Gezahegn,bayegezahegn,verified_soccer_et_profile,5,Bahir Dar Ketema | Hadiya Hosaena | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/baye-gezahegn/
 Befikadu Alemayehu,befikadualemayehu,verified_soccer_et_profile,4,Ethiopian Coffee,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/befikadu-alemayehu/
 Befikadu Asresahegn,befikaduasresahegn,verified_soccer_et_profile,2,Ethio Electric,2024/25 | 2025/26,https://soccer.et/player/befikadu-asresahegn/
 Befikadu Hizkiel,befikaduhizkiel,profile_not_yet_verified,2,Wolaitta Dicha,2025/26 | 2026/27,
@@ -291,7 +291,7 @@ Behailu Teshager,behailuteshager,profile_not_yet_verified,1,Wolaitta Dicha,2022/
 Behaylu Girma,behaylugirma,profile_not_yet_verified,1,Shire Endaselassie Fc Squads (1,,
 Bekalu Adugna,bekaluadugna,verified_soccer_et_profile,5,Adama Ketema | Ethiopian Insurance,2021/22 | 2022/23 | 2023/24 | 2025/26 | 2026/27,https://soccer.et/player/bekalu-adugna/
 Bekalu Bekuru,bekalubekuru,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
-Bekalu Genene,bekalugenene,profile_not_yet_verified,3,Adama Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23,
+Bekalu Genene,bekalugenene,verified_soccer_et_profile,3,Adama Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23,https://soccer.et/player/bekalu-genene/
 Belay Abayneh,belayabayneh,profile_not_yet_verified,1,Adama Ketema,2020/21,
 Belay Belguda,belaybelguda,profile_not_yet_verified,1,Sidama Bunna,2022/23,
 Benard ochieng,benardochieng,verified_soccer_et_profile,1,Ethiopian Insurance,2023/24,https://soccer.et/player/benard-ochieng/
@@ -302,8 +302,8 @@ Bereket Desta,bereketdesta,verified_soccer_et_profile,6,Fasil Kenema | Mechal,20
 Bereket Gizaw,bereketgizaw,profile_not_yet_verified,3,Fasil Kenema | Negele Arsi,2024/25 | 2025/26 | 2026/27,
 Bereket Gizawe,bereketgizawe,profile_not_yet_verified,3,Fasil Kenema | Negele Arsi,2024/25 | 2025/26 | 2026/27,
 Bereket Kekaleb,bereketkekaleb,verified_soccer_et_profile,3,Ethiopian Insurance | Mechal,2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bereket-kekaleb/
-Bereket Samuel,bereketsamuel,profile_not_yet_verified,5,Hawassa Ketema | Wolwalo Adigrat University,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
-Bereket Tigabu,berekettigabu,profile_not_yet_verified,7,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Bereket Samuel,bereketsamuel,verified_soccer_et_profile,5,Hawassa Ketema | Wolwalo Adigrat University,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bereket-samuel/
+Bereket Tigabu,berekettigabu,verified_soccer_et_profile,7,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bereket-tigabu/
 Bereket Wolde,bereketwolde,verified_soccer_et_profile,7,Negele Arsi | Saint George | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bereket-wolde/
 Bereket Woldeyohannes,bereketwoldeyohannes,verified_soccer_et_profile,7,Ethio Electric | Ethiopian Coffee | Hadiya Hosaena | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/bereket-woldeyohannes/
 Bereket Wondimu,bereketwondimu,profile_not_yet_verified,3,Hadiya Hosaena | Hambericho Durame Sc | Wolaitta Dicha,2020/21 | 2024/25,
@@ -354,8 +354,8 @@ Biruk Kalbore,birukkalbore,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
 Biruk Markos,birukmarkos,verified_soccer_et_profile,5,Hadiya Hosaena | Mechal,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/biruk-markos/
 Biruk Mengesha,birukmengesha,profile_not_yet_verified,2,Adama Ketema,2020/21 | 2021/22,
 Biruk Mulugeta,birukmulugeta,verified_soccer_et_profile,5,Bahir Dar Ketema | Ethiopian Insurance | Sidama Bunna,2021/22 | 2022/23 | 2023/24 | 2025/26 | 2026/27,https://soccer.et/player/biruk-mulugeta/
-Biruk Semu,biruksemu,profile_not_yet_verified,3,Bahir Dar Ketema | Mechal,2021/22 | 2025/26 | 2026/27,
-Biruk Tadele,biruktadele,profile_not_yet_verified,3,Hawassa Ketema,2023/24 | 2024/25 | 2025/26,
+Biruk Semu,biruksemu,verified_soccer_et_profile,3,Bahir Dar Ketema | Mechal,2021/22 | 2025/26 | 2026/27,https://soccer.et/player/biruk-semu/
+Biruk Tadele,biruktadele,verified_soccer_et_profile,3,Hawassa Ketema,2023/24 | 2024/25 | 2025/26,https://soccer.et/player/biruk-tadele/
 Biruk Tamirat,biruktamirat,profile_not_yet_verified,1,Ethio Electric,2026/27,
 Biruk Tarekegn,biruktarekegn,verified_soccer_et_profile,5,Saint George,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/biruk-tarekeg/
 Biruk Yalew,birukyalew,profile_not_yet_verified,2,Bahir Dar Ketema,2020/21 | 2021/22,
@@ -392,7 +392,7 @@ Charles Lukwago,charleslukwago,verified_soccer_et_profile,3,Hawassa Ketema | Sai
 Charles Musige,charlesmusige,verified_soccer_et_profile,2,Bahir Dar Ketema | Mechal,2025/26 | 2026/27,https://soccer.et/player/charles-muslege/
 Charles Ribbanu,charlesribbanu,profile_not_yet_verified,2,Adama Ketema | Bahir Dar Ketema,2022/23 | 2023/24,
 Cherenet Mengistu,cherenetmengistu,profile_not_yet_verified,2,Wolaitta Dicha,2024/25 | 2025/26,
-Chernet Awush,chernetawush,profile_not_yet_verified,7,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
+Chernet Awush,chernetawush,verified_soccer_et_profile,7,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/chernet-awush/
 Chernet Domosh,chernetdomosh,profile_not_yet_verified,1,Halaba Ketema,2026/27,
 Chernet Gugsa,chernetgugsa,verified_soccer_et_profile,7,Bahir Dar Ketema | Mechal | Saint George | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/chernet-gugsa/
 Chernet Ufaysa,chernetufaysa,profile_not_yet_verified,2,Wolaitta Dicha,2025/26 | 2026/27,
@@ -439,7 +439,7 @@ Daniel Abera,danielabera,profile_not_yet_verified,3,Ethiopian Insurance | Hawass
 Daniel Agyei,danielagyei,profile_not_yet_verified,1,Wolaitta Dicha,2020/21,
 Daniel Darge,danieldarge,profile_not_yet_verified,3,Ethiopian Coffee | Mechal | Shire Endaselassie Fc Squads (1,2024/25 | 2026/27,
 Daniel Demssie,danieldemssie,profile_not_yet_verified,3,Adama Ketema | Ethiopian Insurance,2022/23 | 2024/25 | 2025/26,
-Daniel Derbie,danielderbie,profile_not_yet_verified,4,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23,
+Daniel Derbie,danielderbie,verified_soccer_et_profile,4,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23,https://soccer.et/player/daniel-derbie/
 Daniel Fitsum,danielfitsum,profile_not_yet_verified,5,Fasil Kenema,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
 Daniel Hailu,danielhailu,profile_not_yet_verified,1,Bahir Dar Ketema,2024/25,
 Daniel Nathaniel,danielnathaniel,profile_not_yet_verified,1,Kedus Giorgis Squads (1),,
@@ -456,12 +456,12 @@ Dawit Degarege,dawitdegarege,profile_not_yet_verified,1,Bahir Dar Ketema,2024/25
 Dawit Estifanos,dawitestifanos,verified_soccer_et_profile,2,Mechal | Sebeta Kenema Squads (1),2017/18,https://soccer.et/player/dawit-estifanos/
 Dawit Gebrie,dawitgebrie,profile_not_yet_verified,1,Bahir Dar Ketema,2025/26,
 Dawit Gebru,dawitgebru,verified_soccer_et_profile,3,Ethiopian Coffee | Wolwalo Adigrat University,2024/25 | 2025/26 | 2026/27,https://soccer.et/player/dawit-gebru/
-Dawit Kassaw,dawitkassaw,profile_not_yet_verified,2,Sheger Ketema,2025/26 | 2026/27,
+Dawit Kassaw,dawitkassaw,verified_soccer_et_profile,2,Sheger Ketema,2025/26 | 2026/27,https://soccer.et/player/dawit-kassaw/
 Dawit Mamo,dawitmamo,verified_soccer_et_profile,7,Mechal,2017/18 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/dawit-mamo/
 Dawit Melese,dawitmelese,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
 Dawit Nibret,dawitnibret,profile_not_yet_verified,1,Ethio Electric,2025/26,
 Dawit Shiferaw,dawitshiferaw,profile_not_yet_verified,1,Ethiopian Coffee,2024/25,
-Dawit Taddese,dawittaddese,profile_not_yet_verified,8,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Dawit Taddese,dawittaddese,verified_soccer_et_profile,8,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/dawit-taddese/
 Dawit Tefera,dawittefera,verified_soccer_et_profile,115,Adama Ketema | Bahir Dar Ketema | Ethio Electric | Ethiopia Nigd Bank | Ethiopian Coffee | Ethiopian Insurance | Fasil Kenema | Gamo Chencha FC | Hadiya Hosaena | Halaba Ketema | Hawassa Ketema | Mechal | Negele Arsi | Saint George | Sheger Ketema | Sidama Bunna | Wolaitta Dicha | Wolwalo Adigrat University,2017/18 | 2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/dawit-tefera/
 Dawit Worku,dawitworku,profile_not_yet_verified,3,Bahir Dar Ketema | Mechal,2021/22 | 2022/23 | 2023/24,
 Dawit Yimer,dawityimer,profile_not_yet_verified,1,Adama Ketema,2021/22,
@@ -486,7 +486,7 @@ Dinkneh Kebede,dinknehkebede,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
 Dirshaye Menza,dirshayemenza,profile_not_yet_verified,2,Ethiopia Nigd Bank,2023/24 | 2024/25,
 Divine Nwachukwu,divinenwachukwu,verified_soccer_et_profile,3,Ethiopian Coffee,2024/25 | 2025/26 | 2026/27,https://soccer.et/player/divine-nwachukwu/
 Dula Mulatu,dulamulatu,profile_not_yet_verified,2,Fasil Kenema | Hadiya Hosaena,2020/21 | 2022/23,
-Duresa Shubisa,duresashubisa,profile_not_yet_verified,2,Bahir Dar Ketema,2022/23 | 2023/24,
+Duresa Shubisa,duresashubisa,verified_soccer_et_profile,2,Bahir Dar Ketema,2022/23 | 2023/24,https://soccer.et/player/duresa-shubisa/
 Duressa Gemechu,duressagemechu,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
 E. Ahmed,eahmed,profile_not_yet_verified,1,Addis Ababa Ketema,,
 E. Ataro,eataro,profile_not_yet_verified,2,Jimma Kenema | Legetafo Legedadi,,
@@ -520,12 +520,12 @@ Endashaw Eshete,endashaweshete,profile_not_yet_verified,3,Bahir Dar Ketema | Eth
 Endashaw Wodajo,endashawwodajo,profile_not_yet_verified,1,Bahir Dar Ketema,2026/27,
 Endeshaw Eshetu,endeshaweshetu,profile_not_yet_verified,1,Wolaitta Dicha,2023/24,
 Endeshawe Urga,endeshaweurga,profile_not_yet_verified,3,Ethiopian Coffee,2024/25 | 2025/26 | 2026/27,
-Enyew Kassahun,enyewkassahun,profile_not_yet_verified,4,Ethiopian Insurance | Fasil Kenema | Hawassa Ketema,2020/21 | 2023/24 | 2024/25 | 2026/27,
+Enyew Kassahun,enyewkassahun,verified_soccer_et_profile,4,Ethiopian Insurance | Fasil Kenema | Hawassa Ketema,2020/21 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/enyew-kassahun/
 Enyew Sileshi,enyewsileshi,profile_not_yet_verified,1,Saint George,2026/27,
-Ephrem Ashamo,ephremashamo,profile_not_yet_verified,3,Hawassa Ketema,2020/21 | 2021/22 | 2022/23,
+Ephrem Ashamo,ephremashamo,verified_soccer_et_profile,3,Hawassa Ketema,2020/21 | 2021/22 | 2022/23,https://soccer.et/player/ephrem-ashamo/
 Ephrem Hailemariam,ephremhailemariam,profile_not_yet_verified,2,Wolwalo Adigrat University,2024/25 | 2025/26,
 Ephrem Tamirat,ephremtamirat,verified_soccer_et_profile,1,Sidama Bunna,2026/27,https://soccer.et/player/ephrem-tamirat/
-Ephrem Zekarias,ephremzekarias,profile_not_yet_verified,2,Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22,
+Ephrem Zekarias,ephremzekarias,verified_soccer_et_profile,2,Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22,https://soccer.et/player/ephrem-zekarias/
 Ephrim Hailu,ephrimhailu,profile_not_yet_verified,2,Fasil Kenema,2024/25 | 2025/26,
 Ermias Belay,ermiasbelay,profile_not_yet_verified,1,Hawassa Ketema,2021/22,
 Ermias Dejene,ermiasdejene,profile_not_yet_verified,1,Sidama Bunna,,
@@ -540,7 +540,7 @@ Eshetu Kebede,eshetukebede,profile_not_yet_verified,1,Ethiopian Insurance,2023/2
 Eshetu Teshome,eshetuteshome,profile_not_yet_verified,1,Negele Arsi,2025/26,
 Esubalew Mulugeta,esubalewmulugeta,profile_not_yet_verified,2,Ethio Electric | Sidama Bunna,2020/21 | 2026/27,
 Etsegenet Bizuneh,etsegenetbizuneh,verified_soccer_et_profile,2,Ethiopia Nigd Bank,2021/22 | 2022/23,https://soccer.et/player/etsegenet-bizuneh/
-Eyob Alemayehu,eyobalemayehu,profile_not_yet_verified,6,Hadiya Hosaena | Hawassa Ketema | Wolaitta Dicha | Wolwalo Adigrat University,2020/21 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Eyob Alemayehu,eyobalemayehu,verified_soccer_et_profile,6,Hadiya Hosaena | Hawassa Ketema | Wolaitta Dicha | Wolwalo Adigrat University,2020/21 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/eyob-alemayehu/
 Eyob GebereMariam,eyobgeberemariam,verified_soccer_et_profile,4,Ethio Electric | Ethiopian Insurance | Hadiya Hosaena,2022/23 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/eyob-geberemariam/
 Eyob Matewos,eyobmatewos,verified_soccer_et_profile,7,Adama Ketema | Fasil Kenema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/eyob-matewos/
 Eyob Nebyat,eyobnebyat,profile_not_yet_verified,2,Ethio Electric,2025/26 | 2026/27,
@@ -566,7 +566,7 @@ Fana Zenebe,fanazenebe,profile_not_yet_verified,2,Ethiopia Nigd Bank,2022/23 | 2
 Fanuel Adamu,fanueladamu,profile_not_yet_verified,2,Saint George,2025/26 | 2026/27,
 Faruk Shikhalo,farukshikhalo,profile_not_yet_verified,1,Saint George,2025/26,
 Fasil Abebayehu,fasilabebayehu,profile_not_yet_verified,1,Halaba Ketema,2026/27,
-Fasil Asmamaw,fasilasmamaw,profile_not_yet_verified,2,Bahir Dar Ketema | Fasil Kenema,2018/19 | 2022/23,
+Fasil Asmamaw,fasilasmamaw,verified_soccer_et_profile,2,Bahir Dar Ketema | Fasil Kenema,2018/19 | 2022/23,https://soccer.et/player/fasil-asmamawe/
 Fasil Chonisa,fasilchonisa,profile_not_yet_verified,1,Sidama Bunna,2023/24,
 Fasil Gebremichael,fasilgebremichael,profile_not_yet_verified,5,Bahir Dar Ketema | Ethiopian Insurance | Fasil Kenema | Saint George,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
 Fasil Geremew,fasilgeremew,profile_not_yet_verified,2,Hawassa Ketema,2022/23 | 2023/24,
@@ -586,7 +586,7 @@ Fikadu Maja,fikadumaja,profile_not_yet_verified,1,Sidama Bunna,2025/26,
 Fikadu Mekonnen,fikadumekonnen,profile_not_yet_verified,2,Wolaitta Dicha | Wolwalo Adigrat University,2022/23 | 2025/26,
 Fikadu Tariku,fikadutariku,profile_not_yet_verified,2,Ethiopian Coffee,2025/26 | 2026/27,
 Fikreab Tsegaye,fikreabtsegaye,profile_not_yet_verified,2,Hadiya Hosaena,2023/24 | 2024/25,
-Fikremikael Alemu,fikremikaelalemu,profile_not_yet_verified,6,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
+Fikremikael Alemu,fikremikaelalemu,verified_soccer_et_profile,6,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/fikremikael-alemu/
 Fikreyesus Tewoldebrhan,fikreyesustewoldebrhan,verified_soccer_et_profile,6,Ethiopian Coffee | Hadiya Hosaena | Sidama Bunna,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/fikreyesus-tewoldebrhan/
 Fikru Alemayehu,fikrualemayehu,profile_not_yet_verified,4,Adama Ketema | Sheger Ketema,2023/24 | 2024/25 | 2025/26 | 2026/27,
 Fikru Petros,fikrupetros,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
@@ -600,7 +600,7 @@ Firew Shibiru,firewshibiru,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026
 Firew Solomon,firewsolomon,verified_soccer_et_profile,7,Bahir Dar Ketema | Halaba Ketema | Mechal | Sidama Bunna | Wolwalo Adigrat University,2017/18 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/firew-solomon/
 Fisseha Tomas,fissehatomas,profile_not_yet_verified,3,Adama Ketema | Halaba Ketema | Wolaitta Dicha,2020/21 | 2021/22 | 2026/27,
 Fitsum Alemu,fitsumalemu,verified_soccer_et_profile,7,Adama Ketema | Bahir Dar Ketema | Fasil Kenema | Mechal,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/fitsum-alemu/
-Fitsum Fithalew,fitsumfithalew,profile_not_yet_verified,7,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Fitsum Fithalew,fitsumfithalew,verified_soccer_et_profile,7,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/fitsum-fithalew/
 Fitsum Gebremariam,fitsumgebremariam,verified_soccer_et_profile,2,Ethio Electric | Sebeta Kenema Squads (1),2022/23,https://soccer.et/player/fitsum-gebremariam/
 Fitsum Girma,fitsumgirma,profile_not_yet_verified,2,Wolaitta Dicha,2023/24 | 2024/25,
 Fitsum Roba,fitsumroba,profile_not_yet_verified,2,Ethiopian Insurance,2025/26 | 2026/27,
@@ -609,10 +609,10 @@ Fitsum Tilahun,fitsumtilahun,verified_soccer_et_profile,4,Bahir Dar Ketema | Sai
 Fozia Mohammed,foziamohammed,verified_soccer_et_profile,2,Ethiopia Nigd Bank,2020/21 | 2021/22,https://soccer.et/player/fozia-mohammed/
 Francis Kahata,franciskahata,profile_not_yet_verified,1,Sidama Bunna,2021/22,
 Frewoyni Gebru,frewoynigebru,profile_not_yet_verified,1,Ethiopia Nigd Bank,2020/21,
-Frezer Kassa,frezerkassa,profile_not_yet_verified,6,Bahir Dar Ketema | Fasil Kenema | Hadiya Hosaena | Saint George,2017/18 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,
+Frezer Kassa,frezerkassa,verified_soccer_et_profile,6,Bahir Dar Ketema | Fasil Kenema | Hadiya Hosaena | Saint George,2017/18 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/frezer-kassa/
 Fryat Tasew,fryattasew,profile_not_yet_verified,1,Shire Endaselassie Fc Squads (1,,
 Fuad Abdella,fuadabdella,verified_soccer_et_profile,5,Saint George | Wolkite Ketema,2022/23 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/fuad-abdella/
-Fuad Fereja,fuadfereja,profile_not_yet_verified,2,Bahir Dar Ketema,2021/22 | 2022/23,
+Fuad Fereja,fuadfereja,verified_soccer_et_profile,2,Bahir Dar Ketema,2021/22 | 2022/23,https://soccer.et/player/fuad-fereja/
 Fuad Habib,fuadhabib,profile_not_yet_verified,2,Saint George,2021/22 | 2022/23,
 Fuad Ibrahim,fuadibrahim,profile_not_yet_verified,5,Adama Ketema | Ethiopian Coffee,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
 Fuad Nesru,fuadnesru,profile_not_yet_verified,1,Ethiopian Coffee,2020/21,
@@ -628,7 +628,7 @@ G. Mebrate,gmebrate,profile_not_yet_verified,1,Wolkite Ketema,,
 G. Nega,gnega,profile_not_yet_verified,1,Shire Endaselassie Fc Squads (1,,
 G. Walelegn,gwalelegn,profile_not_yet_verified,1,Addis Ababa Ketema,,
 G. Zelalem,gzelalem,profile_not_yet_verified,1,Sebeta Kenema Squads (1),,
-Gabriel Ahmed,gabrielahmed,profile_not_yet_verified,1,Hawassa Ketema,2020/21,
+Gabriel Ahmed,gabrielahmed,verified_soccer_et_profile,1,Hawassa Ketema,2020/21,https://soccer.et/player/gabriel-ahmed/
 Gabriel Shuaib,gabrielshuaib,profile_not_yet_verified,2,Addis Ababa Ketema | Sebeta Kenema Squads (1),,
 Gaddisa Wado,gaddisawado,profile_not_yet_verified,1,Adama Ketema,2023/24,
 Gadissa Mebrate,gadissamebrate,verified_soccer_et_profile,3,Saint George | Wolwalo Adigrat University,2017/18 | 2020/21 | 2024/25,https://soccer.et/player/gadissa-mebrate/
@@ -657,7 +657,7 @@ Gezahegn Belguda,gezahegnbelguda,profile_not_yet_verified,1,Sidama Bunna,2023/24
 Gezahegn Desalegn,gezahegndesalegn,verified_soccer_et_profile,6,Ethiopian Coffee | Sheger Ketema,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/gezahegn-desalegn/
 Gibbi Jobe,gibbijobe,profile_not_yet_verified,1,Ethiopia Nigd Bank,2026/27,
 Girma Bekele,girmabekele,verified_soccer_et_profile,7,Hadiya Hosaena | Hawassa Ketema | Sidama Bunna,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/girma-bekele/
-Girma Dissasa,girmadissasa,profile_not_yet_verified,7,Bahir Dar Ketema | Mechal,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Girma Dissasa,girmadissasa,verified_soccer_et_profile,7,Bahir Dar Ketema | Mechal,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/girma-dissasa/
 Girmachew Hizkel,girmachewhizkel,profile_not_yet_verified,3,Ethiopian Insurance,2024/25 | 2025/26 | 2026/27,
 Girum Assefa,girumassefa,profile_not_yet_verified,3,Sidama Bunna,2020/21 | 2021/22 | 2022/23,
 Girum Hagos,girumhagos,verified_soccer_et_profile,6,Mechal,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/girum-hagos/
@@ -709,7 +709,7 @@ Hamdi Tofik,hamditofik,profile_not_yet_verified,1,Dire Dawa Kenema,,
 Hamza Sultan,hamzasultan,verified_soccer_et_profile,3,Ethiopian Coffee,2024/25 | 2025/26 | 2026/27,https://soccer.et/player/hamza-sultan/
 Hamze Hassen,hamzehassen,profile_not_yet_verified,1,Dire Dawa Kenema,,
 Hanna Tesfaye,hannatesfaye,verified_soccer_et_profile,2,Ethiopia Nigd Bank,2022/23 | 2023/24,https://soccer.et/player/hanna-tesfaye/
-Hariston Hessou,haristonhessou,profile_not_yet_verified,1,Bahir Dar Ketema,2020/21,
+Hariston Hessou,haristonhessou,verified_soccer_et_profile,1,Bahir Dar Ketema,2020/21,https://soccer.et/player/hariston-hessou/
 Hassen Hussien,hassenhussien,verified_soccer_et_profile,2,Ethio Electric | Wolaitta Dicha,2025/26 | 2026/27,https://soccer.et/player/hassen-hussien/
 Hassen Zeleke,hassenzeleke,profile_not_yet_verified,1,Wolaitta Dicha,2023/24,
 Hayder Mudessir,haydermudessir,profile_not_yet_verified,1,Bahir Dar Ketema,2026/27,
@@ -717,14 +717,14 @@ Hayder Shikur,haydershikur,profile_not_yet_verified,1,Halaba Ketema,2026/27,
 Henok Adugna,henokadugna,verified_soccer_et_profile,7,Saint George | Sheger Ketema,2017/18 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26 | 2026/27,https://soccer.et/player/henok-adugna/
 Henok Anjaw,henokanjaw,profile_not_yet_verified,1,Ethio Electric,2022/23,
 Henok Arficho,henokarficho,verified_soccer_et_profile,7,Hadiya Hosaena,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/henok-arficho/
-Henok Awoke,henokawoke,profile_not_yet_verified,1,Bahir Dar Ketema,2020/21,
+Henok Awoke,henokawoke,verified_soccer_et_profile,1,Bahir Dar Ketema,2020/21,https://soccer.et/player/henok-awoke/
 Henok Ayele,henokayele,verified_soccer_et_profile,1,Ethio Electric,2022/23,https://soccer.et/player/henok-ayele/
 Henok Dilbi,henokdilbi,profile_not_yet_verified,4,Ethiopian Coffee | Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23,
 Henok Ermias,henokermias,verified_soccer_et_profile,116,Adama Ketema | Bahir Dar Ketema | Ethio Electric | Ethiopia Nigd Bank | Ethiopian Coffee | Ethiopian Insurance | Fasil Kenema | Gamo Chencha FC | Hadiya Hosaena | Halaba Ketema | Hawassa Ketema | Mechal | Negele Arsi | Saint George | Sheger Ketema | Sidama Bunna | Wolaitta Dicha | Wolwalo Adigrat University,2017/18 | 2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/henok-ermias/
 Henok Fikre,henokfikre,profile_not_yet_verified,2,Sidama Bunna,2023/24 | 2024/25,
 Henok Gebregziabher,henokgebregziabher,profile_not_yet_verified,2,Wolwalo Adigrat University,2024/25 | 2025/26,
 Henok Gebrehiwot,henokgebrehiwot,profile_not_yet_verified,4,Ethio Electric,2022/23 | 2024/25 | 2025/26 | 2026/27,
-Henok Isaias,henokisaias,profile_not_yet_verified,2,Bahir Dar Ketema,2021/22 | 2022/23,
+Henok Isaias,henokisaias,verified_soccer_et_profile,2,Bahir Dar Ketema,2021/22 | 2022/23,https://soccer.et/player/henok-isaias/
 Henok Kassahun,henokkassahun,profile_not_yet_verified,2,Adama Ketema,2025/26 | 2026/27,
 Henok Tamiru,henoktamiru,profile_not_yet_verified,1,Ethio Electric,2025/26,
 Henok Tewelde,henoktewelde,profile_not_yet_verified,1,Shire Endaselassie Fc Squads (1,,
@@ -769,7 +769,7 @@ Jabir Mulu,jabirmulu,profile_not_yet_verified,3,Fasil Kenema,2023/24 | 2024/25 |
 Jafar Delil,jafardelil,profile_not_yet_verified,1,Mechal,2021/22,
 Jafar Mudesir,jafarmudesir,profile_not_yet_verified,2,Dire Dawa Kenema | Hadiya Hosaena,2026/27,
 Jaylan Kemal,jaylankemal,profile_not_yet_verified,1,Wolkite Ketema,,
-Jebesa Miessa,jebesamiessa,profile_not_yet_verified,2,Sheger Ketema,2025/26 | 2026/27,
+Jebesa Miessa,jebesamiessa,verified_soccer_et_profile,2,Sheger Ketema,2025/26 | 2026/27,https://soccer.et/player/jebesa-miessa/
 Jegbay Konneh,jegbaykonneh,profile_not_yet_verified,1,Mechal,2026/27,
 Jemal Tassew,jemaltassew,profile_not_yet_verified,2,Adama Ketema | Fasil Kenema,2018/19 | 2021/22,
 Jemil Yakob,jemilyakob,profile_not_yet_verified,5,Adama Ketema | Negele Arsi,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2026/27,
@@ -790,11 +790,11 @@ K. Wondimu,kwondimu,profile_not_yet_verified,1,Legetafo Legedadi,,
 K. Zenebe,kzenebe,profile_not_yet_verified,1,Legetafo Legedadi,,
 Kakpo Cherif-Dine,kakpocherifdine,profile_not_yet_verified,1,Ethio Electric,2022/23,
 Kalab Feleke,kalabfeleke,profile_not_yet_verified,2,Ethiopian Coffee,2025/26 | 2026/27,
-Kale'ab Wubishet,kaleabwubishet,profile_not_yet_verified,7,Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Kale'ab Wubishet,kaleabwubishet,verified_soccer_et_profile,7,Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/kaleab-wubishet/
 Kaleab Fiku,kaleabfiku,profile_not_yet_verified,2,Ethiopian Coffee,2022/23 | 2023/24,
 Kaleb Beyene,kalebbeyene,verified_soccer_et_profile,115,Adama Ketema | Bahir Dar Ketema | Ethio Electric | Ethiopia Nigd Bank | Ethiopian Coffee | Ethiopian Insurance | Fasil Kenema | Gamo Chencha FC | Hadiya Hosaena | Halaba Ketema | Hawassa Ketema | Mechal | Negele Arsi | Saint George | Sheger Ketema | Sidama Bunna | Wolaitta Dicha | Wolwalo Adigrat University,2017/18 | 2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/kaleb-beyene/
 Kalid Areb,kalidareb,profile_not_yet_verified,1,Ethiopian Coffee,2026/27,
-Kalkidan Zelalem,kalkidanzelalem,profile_not_yet_verified,6,Fasil Kenema | Hawassa Ketema | Wolaitta Dicha,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Kalkidan Zelalem,kalkidanzelalem,verified_soccer_et_profile,6,Fasil Kenema | Hawassa Ketema | Wolaitta Dicha,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/kalkidan-zelalem/
 Kalusha Alhassan,kalushaalhassan,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
 Kassim Rezak,kassimrezak,profile_not_yet_verified,1,Wolwalo Adigrat University,2024/25,
 Kebe Bizuneh,kebebizuneh,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
@@ -846,7 +846,7 @@ L. Lowe,llowe,profile_not_yet_verified,1,Ethiopia Nigd Bank,,
 L. Taddese,ltaddese,profile_not_yet_verified,1,Addis Ababa Ketema,,
 Lamine Kumare,laminekumare,profile_not_yet_verified,1,Adama Ketema,2020/21,
 Lawrence Edward,lawrenceedward,profile_not_yet_verified,2,Adama Ketema | Sidama Bunna,2020/21,
-Lawrence Lartey,lawrencelartey,profile_not_yet_verified,4,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23,
+Lawrence Lartey,lawrencelartey,verified_soccer_et_profile,4,Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23,https://soccer.et/player/lawrence-lartey/
 Lealem Birhanu,lealembirhanu,verified_soccer_et_profile,2,Saint George,2017/18 | 2020/21,https://soccer.et/player/lealem-birhanu/
 Leykun Negash,leykunnegash,profile_not_yet_verified,1,Sidama Bunna,2020/21,
 Leyla Arif,leylaarif,profile_not_yet_verified,2,Ethiopia Nigd Bank,2023/24 | 2024/25,
@@ -898,8 +898,8 @@ Markos Biruk,markosbiruk,profile_not_yet_verified,1,Mekelakeya,,
 Martin Kizza,martinkizza,profile_not_yet_verified,1,Fasil Kenema,2024/25,
 Mastewal Gachefo,mastewalgachefo,profile_not_yet_verified,1,Bahir Dar Ketema,2026/27,
 Mataye Lule,matayelule,verified_soccer_et_profile,2,Ethio Electric | Ethiopian Insurance,2022/23 | 2023/24,https://soccer.et/player/mataye-lule/
-Mawuli Osei,mawuliosei,profile_not_yet_verified,3,Bahir Dar Ketema | Fasil Kenema,2021/22 | 2022/23,
-Medhane Birhane,medhanebirhane,profile_not_yet_verified,5,Adama Ketema | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26,
+Mawuli Osei,mawuliosei,verified_soccer_et_profile,3,Bahir Dar Ketema | Fasil Kenema,2021/22 | 2022/23,https://soccer.et/player/mawuli-osei/
+Medhane Birhane,medhanebirhane,verified_soccer_et_profile,5,Adama Ketema | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26,https://soccer.et/player/medhane-birhane/
 Medina Awol,medinaawol,verified_soccer_et_profile,4,Ethiopia Nigd Bank,2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/medina-awol/
 Mehari Mena,meharimena,verified_soccer_et_profile,5,Saint George | Sidama Bunna,2017/18 | 2020/21 | 2021/22 | 2022/23 | 2023/24,https://soccer.et/player/mehari-mena/
 Mekbib Degefu,mekbibdegefu,verified_soccer_et_profile,6,Mechal | Sidama Bunna | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/mekbib-degefu/
@@ -909,15 +909,15 @@ Melaku Ayele,melakuayele,profile_not_yet_verified,3,Ethiopian Coffee,2022/23 | 2
 Melaku Elias,melakuelias,profile_not_yet_verified,2,Adama Ketema,2023/24 | 2024/25,
 Melaku Wolde,melakuwolde,profile_not_yet_verified,1,Hadiya Hosaena,2021/22,
 Melat Demeke,melatdemeke,profile_not_yet_verified,1,Ethiopia Nigd Bank,2020/21,
-Melese Mishamo,melesemishamo,profile_not_yet_verified,5,Hadiya Hosaena | Sheger Ketema,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Melese Mishamo,melesemishamo,verified_soccer_et_profile,5,Hadiya Hosaena | Sheger Ketema,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/melese-mishamo/
 Melkamu Bogale,melkamubogale,profile_not_yet_verified,7,Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
-Menaf Awol,menafawol,profile_not_yet_verified,6,Adama Ketema | Bahir Dar Ketema | Fasil Kenema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26 | 2026/27,
+Menaf Awol,menafawol,verified_soccer_et_profile,6,Adama Ketema | Bahir Dar Ketema | Fasil Kenema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2025/26 | 2026/27,https://soccer.et/player/menaf-awol/
 Mengesha Ayeru,mengeshaayeru,profile_not_yet_verified,2,Fasil Kenema,2023/24 | 2024/25,
 Mengisteab Markos,mengisteabmarkos,profile_not_yet_verified,1,Hawassa Ketema,2025/26,
-Mensah Nsouhoho,mensahnsouhoho,profile_not_yet_verified,3,Hadiya Hosaena | Hawassa Ketema,2018/19 | 2020/21 | 2021/22,
+Mensah Nsouhoho,mensahnsouhoho,verified_soccer_et_profile,3,Hadiya Hosaena | Hawassa Ketema,2018/19 | 2020/21 | 2021/22,https://soccer.et/player/mensah-nsouhoho/
 Mequanint Kassa,mequanintkassa,profile_not_yet_verified,4,Sidama Bunna,2021/22 | 2022/23 | 2023/24 | 2025/26,
 Mesafint Paulos,mesafintpaulos,profile_not_yet_verified,2,Saint George,2025/26 | 2026/27,
-Mesay Agegnehu,mesayagegnehu,profile_not_yet_verified,7,Bahir Dar Ketema | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Mesay Agegnehu,mesayagegnehu,verified_soccer_et_profile,7,Bahir Dar Ketema | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/mesay-agegnehu/
 Mesay Nicole,mesaynicole,profile_not_yet_verified,7,Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
 Mesay Solomon,mesaysolomon,profile_not_yet_verified,3,Wolaitta Dicha,2024/25 | 2025/26 | 2026/27,
 Mesay Temesgen,mesaytemesgen,verified_soccer_et_profile,3,Ethiopia Nigd Bank,2022/23 | 2023/24 | 2024/25,https://soccer.et/player/mesay-temesgen/
@@ -931,7 +931,7 @@ Mesfin Washe,mesfinwashe,verified_soccer_et_profile,3,Ethiopian Insurance,2022/2
 Meskelu Letebo,meskeluletebo,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
 Mesoud Mohammed,mesoudmohammed,profile_not_yet_verified,2,Adama Ketema,2022/23 | 2023/24,
 Messay Ayano,messayayano,profile_not_yet_verified,3,Hadiya Hosaena | Sidama Bunna,2020/21 | 2021/22 | 2022/23,
-Messay Paulos,messaypaulos,profile_not_yet_verified,1,Hawassa Ketema,2018/19,
+Messay Paulos,messaypaulos,verified_soccer_et_profile,1,Hawassa Ketema,2018/19,https://soccer.et/player/messay-paulos/
 Messay Solomon,messaysolomon,profile_not_yet_verified,1,Wolaitta Dicha,2024/25,
 Mesud Mohammed,mesudmohammed,profile_not_yet_verified,1,Dire Dawa Kenema,,
 Metabachew Mulu,metabachewmulu,profile_not_yet_verified,2,Fasil Kenema,2018/19 | 2020/21,
@@ -940,7 +940,7 @@ Michael Habtamu,michaelhabtamu,profile_not_yet_verified,1,Sheger Ketema,2025/26,
 Michael Kporvi,michaelkporvi,verified_soccer_et_profile,3,Adama Ketema | Sidama Bunna,2023/24 | 2024/25 | 2025/26,https://soccer.et/player/michael-kporul/
 Michael Samson,michaelsamson,profile_not_yet_verified,1,Bahir Dar Ketema,2026/27,
 Michael Sefah,michaelsefah,profile_not_yet_verified,1,Adama Ketema,2025/26,
-Michel Otulu,michelotulu,profile_not_yet_verified,3,Ethiopian Insurance | Hawassa Ketema,2023/24 | 2024/25 | 2025/26,
+Michel Otulu,michelotulu,verified_soccer_et_profile,3,Ethiopian Insurance | Hawassa Ketema,2023/24 | 2024/25 | 2025/26,https://soccer.et/player/michel-otulu/
 Mickel Samake,mickelsamake,profile_not_yet_verified,6,Fasil Kenema | Hadiya Hosaena,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,
 Mignot Debebe,mignotdebebe,verified_soccer_et_profile,7,Fasil Kenema | Hawassa Ketema | Saint George,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/mignot-debebe/
 Mihret Tesema,mihrettesema,profile_not_yet_verified,1,Ethiopia Nigd Bank,2020/21,
@@ -955,14 +955,14 @@ Mikael Teshome,mikaelteshome,profile_not_yet_verified,1,Sidama Bunna,2021/22,
 Mikias Bedaso,mikiasbedaso,profile_not_yet_verified,2,Ethiopian Coffee,2025/26 | 2026/27,
 Mikias Birhane,mikiasbirhane,profile_not_yet_verified,2,Adama Ketema,2025/26 | 2026/27,
 Mikias Fikre,mikiasfikre,profile_not_yet_verified,1,Negele Arsi,2025/26,
-Mikias Girma,mikiasgirma,profile_not_yet_verified,1,Bahir Dar Ketema,2020/21,
+Mikias Girma,mikiasgirma,verified_soccer_et_profile,1,Bahir Dar Ketema,2020/21,https://soccer.et/player/mikias-girma/
 Mikias Kassahun,mikiaskassahun,verified_soccer_et_profile,3,Ethio Electric | Mechal,2024/25 | 2025/26,https://soccer.et/player/mikias-kassahun/
 Mikias Mekonnen,mikiasmekonnen,verified_soccer_et_profile,3,Ethio Electric | Ethiopian Coffee,2020/21 | 2021/22 | 2022/23,https://soccer.et/player/mikias-mekonnen/
 Mikias Ofoysa,mikiasofoysa,profile_not_yet_verified,1,Mechal,2023/24,
 Mikiyas Eshetu,mikiyaseshetu,profile_not_yet_verified,1,Mekelle Kenema,,
 Mikiyas Kasahun,mikiyaskasahun,profile_not_yet_verified,1,Mekelakeya,,
 Mikiyas Tsegaye,mikiyastsegaye,verified_soccer_et_profile,4,Ethiopian Coffee,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/mikiyas-tsegaye/
-Milion Hailu,milionhailu,profile_not_yet_verified,2,Sheger Ketema,2025/26 | 2026/27,
+Milion Hailu,milionhailu,verified_soccer_et_profile,2,Sheger Ketema,2025/26 | 2026/27,https://soccer.et/player/milion-hailu/
 Milion Solomon,milionsolomon,verified_soccer_et_profile,6,Adama Ketema | Ethiopian Insurance | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/milion-solomon/
 Million Ergeze,millionergeze,profile_not_yet_verified,1,Wolkite Ketema,,
 Mintamir Melese,mintamirmelese,profile_not_yet_verified,3,Mechal | Wolaitta Dicha,2024/25 | 2025/26 | 2026/27,
@@ -988,7 +988,7 @@ Mohammed Abdul Rahaman,mohammedabdulrahaman,profile_not_yet_verified,1,Arba Minc
 Mohammed Abera,mohammedabera,verified_soccer_et_profile,4,Ethiopian Insurance | Mechal,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/mohammed-abera/
 Mohammed Feydu,mohammedfeydu,profile_not_yet_verified,2,Adama Ketema,2025/26 | 2026/27,
 Mohammed Kone,mohammedkone,profile_not_yet_verified,1,Saint George,2024/25,
-Mohammed Muntari,mohammedmuntari,profile_not_yet_verified,4,Hadiya Hosaena | Hawassa Ketema | Sidama Bunna,2020/21 | 2021/22 | 2022/23 | 2023/24,
+Mohammed Muntari,mohammedmuntari,verified_soccer_et_profile,4,Hadiya Hosaena | Hawassa Ketema | Sidama Bunna,2020/21 | 2021/22 | 2022/23 | 2023/24,https://soccer.et/player/mohammed-muntari/
 Mohammed Nuredin,mohammednuredin,profile_not_yet_verified,1,Sheger Ketema,2025/26,
 Mohammed-Nur Nassir,mohammednurnassir,verified_soccer_et_profile,3,Ethiopian Coffee | Negele Arsi,2022/23 | 2023/24 | 2026/27,https://soccer.et/player/mohammed-nur-nassir/
 Moise Pouaty,moisepouaty,profile_not_yet_verified,2,Fasil Kenema,2025/26 | 2026/27,
@@ -1067,7 +1067,7 @@ Oumed Ukuri,oumedukuri,profile_not_yet_verified,3,Hadiya Hosaena,2020/21 | 2021/
 P. Eboussi,peboussi,profile_not_yet_verified,1,Negele Arsi Ketema Fc,,
 P. Minyamer,pminyamer,profile_not_yet_verified,1,Hambericho Durame Sc,,
 P. Paajoe,ppaajoe,profile_not_yet_verified,1,Hambericho Durame Sc,,
-Pape Seydou,papeseydou,profile_not_yet_verified,5,Bahir Dar Ketema | Hadiya Hosaena,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Pape Seydou,papeseydou,verified_soccer_et_profile,5,Bahir Dar Ketema | Hadiya Hosaena,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/pepe-sedio/
 Pascal Eboussi,pascaleboussi,profile_not_yet_verified,2,Negele Arsi,2025/26 | 2026/27,
 Patrick Matasi,patrickmatasi,profile_not_yet_verified,1,Saint George,2020/21,
 Patrick Sibomana,patricksibomana,verified_soccer_et_profile,1,Ethio Electric,2025/26,https://soccer.et/player/patrick-sibomana/
@@ -1119,12 +1119,12 @@ Sadik Dari,sadikdari,profile_not_yet_verified,5,Adama Ketema,2022/23 | 2023/24 |
 Saidu Fofanah,saidufofanah,profile_not_yet_verified,1,Wolaitta Dicha,2026/27,
 Saladin Bergicho,saladinbergicho,verified_soccer_et_profile,2,Saint George,2020/21 | 2021/22,https://soccer.et/player/saladin-bergicho/
 Saladin Seid,saladinseid,verified_soccer_et_profile,3,Saint George | Sidama Bunna,2020/21 | 2021/22 | 2022/23,https://soccer.et/player/saladin-seid/
-Salamlak Tegegn,salamlaktegegn,profile_not_yet_verified,4,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24,
+Salamlak Tegegn,salamlaktegegn,verified_soccer_et_profile,4,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24,https://soccer.et/player/salamlak-tegegn/
 Salifou Fofana,salifoufofana,profile_not_yet_verified,1,Hadiya Hosaena,2020/21,
 Salifu Ibrahim,salifuibrahim,profile_not_yet_verified,1,Wolaitta Dicha,2025/26,
 Samba Seck,sambaseck,profile_not_yet_verified,1,Halaba Ketema,2026/27,
 Samson Teka,samsonteka,profile_not_yet_verified,1,Wolwalo Adigrat University,2024/25,
-Samson Tilahun,samsontilahun,profile_not_yet_verified,5,Bahir Dar Ketema | Hadiya Hosaena | Mechal | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26,
+Samson Tilahun,samsontilahun,verified_soccer_et_profile,5,Bahir Dar Ketema | Hadiya Hosaena | Mechal | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26,https://soccer.et/player/samson-tilahun/
 Samuel Belachew,samuelbelachew,profile_not_yet_verified,3,Mechal | Mekelakeya,2025/26 | 2026/27,
 Samuel Berasa,samuelberasa,profile_not_yet_verified,3,Sidama Bunna,2023/24 | 2024/25 | 2025/26,
 Samuel Jagiso,samueljagiso,profile_not_yet_verified,3,Wolaitta Dicha,2021/22 | 2022/23 | 2023/24,
@@ -1145,7 +1145,7 @@ Semere Kidanemariam,semerekidanemariam,profile_not_yet_verified,1,Wolwalo Adigra
 Senaf Wakuma,senafwakuma,verified_soccer_et_profile,2,Ethiopia Nigd Bank,2023/24 | 2024/25,https://soccer.et/player/senaf-wakuma/
 Senait Bogale,senaitbogale,verified_soccer_et_profile,5,Ethiopia Nigd Bank,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/senait-bogale/
 Serawit Feya,serawitfeya,profile_not_yet_verified,1,Arba Minch Kenema,,
-Seth Osei,sethosei,profile_not_yet_verified,1,Bahir Dar Ketema,2025/26,
+Seth Osei,sethosei,verified_soccer_et_profile,1,Bahir Dar Ketema,2025/26,https://soccer.et/player/seth-osei/
 Seyoum Ledamo,seyoumledamo,profile_not_yet_verified,2,Sidama Bunna,2024/25 | 2025/26,
 Seyoum Tesfaye,seyoumtesfaye,verified_soccer_et_profile,1,Ethiopian Coffee,2021/22,https://soccer.et/player/seyoum-tesfaye/
 Shahidu Mustafa,shahidumustafa,verified_soccer_et_profile,6,Saint George,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/shahidu-mustafa/
@@ -1178,7 +1178,7 @@ Solomon Gebrekirstos,solomongebrekirstos,profile_not_yet_verified,1,Shire Endase
 Solomon Gemechu,solomongemechu,profile_not_yet_verified,1,Wolwalo Adigrat University,2024/25,
 Solomon Getachew,solomongetachew,profile_not_yet_verified,1,Wolwalo Adigrat University,2024/25,
 Solomon Habte,solomonhabte,profile_not_yet_verified,2,Sidama Bunna,2021/22 | 2022/23,
-Solomon Wodessa,solomonwodessa,profile_not_yet_verified,6,Bahir Dar Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
+Solomon Wodessa,solomonwodessa,verified_soccer_et_profile,6,Bahir Dar Ketema | Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/solomon-wodessa/
 Stephen Badu,stephenbadu,verified_soccer_et_profile,1,Mechal,2023/24,https://soccer.et/player/stephen-badu/
 Stephen Nyarko,stephennyarko,profile_not_yet_verified,1,Hadiya Hosaena,2022/23,
 Suleiman Hamid,suleimanhamid,verified_soccer_et_profile,4,Hadiya Hosaena | Saint George | Wolaitta Dicha,2020/21 | 2021/22 | 2022/23 | 2026/27,https://soccer.et/player/suleiman-hamid/
@@ -1245,7 +1245,7 @@ Teman Habib,temanhabib,profile_not_yet_verified,1,Mekelakeya,,
 Temesgen Bejrond,temesgenbejrond,profile_not_yet_verified,3,Sidama Bunna,2020/21 | 2021/22 | 2025/26,
 Temesgen Birhanu,temesgenbirhanu,verified_soccer_et_profile,7,Hadiya Hosaena | Saint George,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/temesgen-birhanu/
 Temesgen Castro,temesgencastro,profile_not_yet_verified,3,Ethiopian Coffee | Fasil Kenema,2020/21 | 2021/22 | 2024/25,
-Temesgen Derese,temesgenderese,profile_not_yet_verified,1,Bahir Dar Ketema,2021/22,
+Temesgen Derese,temesgenderese,verified_soccer_et_profile,1,Bahir Dar Ketema,2021/22,https://soccer.et/player/temesgen-derese/
 Temesgen Gebrekidan,temesgengebrekidan,profile_not_yet_verified,3,Ethiopian Coffee | Mechal,2017/18 | 2021/22 | 2022/23,
 Temesgen Isayas,temesgenisayas,profile_not_yet_verified,1,Arba Minch Kenema,,
 Temesgen Kassu,temesgenkassu,profile_not_yet_verified,2,Mechal,2024/25 | 2025/26,
@@ -1299,7 +1299,7 @@ Tsega'ab Yohannes,tsegaabyohannes,profile_not_yet_verified,6,Halaba Ketema | Haw
 Tsegaab Markos,tsegaabmarkos,profile_not_yet_verified,1,Hadiya Hosaena,2023/24,
 Tsegab Gizawe,tsegabgizawe,verified_soccer_et_profile,4,Hadiya Hosaena | Saint George,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/tsegab-gizawe/
 Tseganesh Werana,tseganeshwerana,verified_soccer_et_profile,2,Ethiopia Nigd Bank,2021/22 | 2022/23,https://soccer.et/player/tseganesh-werana/
-Tsegasew Dimamu,tsegasewdimamu,profile_not_yet_verified,3,Ethiopian Insurance | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23,
+Tsegasew Dimamu,tsegasewdimamu,verified_soccer_et_profile,3,Ethiopian Insurance | Hadiya Hosaena | Hawassa Ketema,2020/21 | 2021/22 | 2022/23,https://soccer.et/player/tsegasew-dimamu/
 Tsegay Tsehaye,tsegaytsehaye,profile_not_yet_verified,1,Shire Endaselassie Fc Squads (1,,
 Tsegaye Abera,tsegayeabera,verified_soccer_et_profile,6,Bahir Dar Ketema | Gamo Chencha FC | Sidama Bunna | Wolaitta Dicha,2020/21 | 2022/23 | 2023/24 | 2024/25 | 2026/27,https://soccer.et/player/tsegaye-abera/
 Tsegaye Balcha,tsegayebalcha,profile_not_yet_verified,1,Adama Ketema,2020/21,
@@ -1325,13 +1325,13 @@ Wogayehu Burka,wogayehuburka,profile_not_yet_verified,1,Wolwalo Adigrat Universi
 Wogene Gezahegn,wogenegezahegn,verified_soccer_et_profile,5,Ethiopian Insurance,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/wogene-gezahegn/
 Woldeamanuel,woldeamanuel,insufficient_name_for_safe_profile_match,1,Sebeta Kenema Squads (1),,
 Woldeamanuel Getu,woldeamanuelgetu,verified_soccer_et_profile,6,Ethio Electric | Ethiopian Coffee,2020/21 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/woldeamanuel-getu/
-Wondmagegn Hailu,wondmagegnhailu,profile_not_yet_verified,5,Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26,
-Wondmagegn Maereg,wondmagegnmaereg,profile_not_yet_verified,7,Ethio Electric | Hadiya Hosaena | Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26 | 2026/27,
+Wondmagegn Hailu,wondmagegnhailu,verified_soccer_et_profile,5,Hawassa Ketema,2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26,https://soccer.et/player/wondmagegn-hailu/
+Wondmagegn Maereg,wondmagegnmaereg,verified_soccer_et_profile,7,Ethio Electric | Hadiya Hosaena | Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/wondmagegn-maereg/
 Wondmagegn Markos,wondmagegnmarkos,profile_not_yet_verified,1,Fasil Kenema,2022/23,
 Wondmagegn Melaku,wondmagegnmelaku,profile_not_yet_verified,2,Ethiopian Coffee,2025/26 | 2026/27,
 Wondmeneh Dereje,wondmenehdereje,verified_soccer_et_profile,6,Bahir Dar Ketema | Ethiopian Coffee,2020/21 | 2021/22 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/wondmeneh-dereje/
 Wondwossen Ashenafi,wondwossenashenafi,profile_not_yet_verified,2,Wolaitta Dicha,2021/22 | 2022/23,
-Wondwossen Belete,wondwossenbelete,profile_not_yet_verified,4,Bahir Dar Ketema,2023/24 | 2024/25 | 2025/26 | 2026/27,
+Wondwossen Belete,wondwossenbelete,verified_soccer_et_profile,4,Bahir Dar Ketema,2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/wondwossen-belete/
 Workyitades Abebe,workyitadesabebe,profile_not_yet_verified,1,Gamo Chencha FC,2026/27,
 Wosenu Ali,wosenuali,profile_not_yet_verified,1,Bahir Dar Ketema,2020/21,
 Wossen Taye,wossentaye,profile_not_yet_verified,2,Adama Ketema,2025/26 | 2026/27,
@@ -1369,14 +1369,14 @@ Yakubu Mohammoed,yakubumohammoed,verified_soccer_et_profile,2,Sidama Bunna,2021/
 Yared Bayeh,yaredbayeh,verified_soccer_et_profile,8,Bahir Dar Ketema | Fasil Kenema | Sidama Bunna,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yared-bayeh/
 Yared Bekele,yaredbekele,profile_not_yet_verified,6,Hadiya Hosaena,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26,
 Yared Birhanu,yaredbirhanu,profile_not_yet_verified,3,Adama Ketema | Ethiopian Insurance | Fasil Kenema,2020/21 | 2025/26 | 2026/27,
-Yared Biruk,yaredbiruk,profile_not_yet_verified,5,Hawassa Ketema | Negele Arsi,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Yared Biruk,yaredbiruk,verified_soccer_et_profile,5,Hawassa Ketema | Negele Arsi,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yared-biruk/
 Yared Darza,yareddarza,verified_soccer_et_profile,6,Ethiopian Insurance | Wolaitta Dicha,2020/21 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yared-darza/
 Yared Dawit,yareddawit,profile_not_yet_verified,3,Wolaitta Dicha,2020/21 | 2021/22 | 2022/23,
 Yared Hassen,yaredhassen,profile_not_yet_verified,1,Saint George,2021/22,
 Yared Kassaye,yaredkassaye,verified_soccer_et_profile,5,Ethiopian Insurance | Mechal,2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yared-kassaye/
 Yared Kebede,yaredkebede,profile_not_yet_verified,3,Mechal | Sidama Bunna | Wolwalo Adigrat University,2020/21 | 2023/24 | 2025/26,
 Yared Matewos,yaredmatewos,profile_not_yet_verified,1,Sidama Bunna,2025/26,
-Yared Mekonnen,yaredmekonnen,profile_not_yet_verified,2,Gamo Chencha FC | Sheger Ketema,2025/26 | 2026/27,
+Yared Mekonnen,yaredmekonnen,verified_soccer_et_profile,2,Gamo Chencha FC | Sheger Ketema,2025/26 | 2026/27,https://soccer.et/player/yared-mekonnen/
 Yared Mohamed,yaredmohamed,profile_not_yet_verified,1,Ethiopian Insurance,2024/25,
 Yared Mohammed,yaredmohammed,profile_not_yet_verified,2,Ethiopian Insurance | Halaba Ketema,2024/25 | 2026/27,
 Yared Tadesse,yaredtadesse,profile_not_yet_verified,1,Dire Dawa Kenema,,
@@ -1406,7 +1406,7 @@ Yohannes Afera,yohannesafera,profile_not_yet_verified,1,Mekelle Kenema,,
 Yohannes Dereje,yohannesdereje,profile_not_yet_verified,1,Bahir Dar Ketema,2025/26,
 Yohannes Derso,yohannesderso,profile_not_yet_verified,4,Fasil Kenema,2022/23 | 2023/24 | 2024/25 | 2025/26,
 Yohannes Mengistu,yohannesmengistu,verified_soccer_et_profile,6,Mechal,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yohannes-mengistu/
-Yohannes Segebo,yohannessegebo,profile_not_yet_verified,5,Ethio Electric | Ethiopian Insurance | Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2024/25,
+Yohannes Segebo,yohannessegebo,verified_soccer_et_profile,5,Ethio Electric | Ethiopian Insurance | Hawassa Ketema,2018/19 | 2020/21 | 2021/22 | 2022/23 | 2024/25,https://soccer.et/player/yohannes-segebo/
 Yonas Geremew,yonasgeremew,verified_soccer_et_profile,5,Adama Ketema | Ethiopian Insurance | Sidama Bunna | Wolwalo Adigrat University,2020/21 | 2021/22 | 2022/23 | 2023/24 | 2024/25,https://soccer.et/player/yonas-geremew/
 Yonas Girmay,yonasgirmay,profile_not_yet_verified,1,Wolaitta Dicha,2020/21,
 Yonas Solomon,yonassolomon,profile_not_yet_verified,1,Ethio Electric,2022/23,
@@ -1417,7 +1417,7 @@ Yonatan Taye,yonatantaye,profile_not_yet_verified,1,Bahir Dar Ketema,2026/27,
 Yordanos Miuz,yordanosmiuz,profile_not_yet_verified,2,Ethiopia Nigd Bank,2021/22 | 2022/23,
 Yordanos Sisay,yordanossisay,profile_not_yet_verified,2,Ethiopian Coffee,2025/26 | 2026/27,
 Yordanos Tsegaye,yordanostsegaye,profile_not_yet_verified,1,Hawassa Ketema,2025/26,
-Yosef Tarekegn,yoseftarekegn,profile_not_yet_verified,9,Adama Ketema | Hawassa Ketema | Mechal | Mekelakeya | Sheger Ketema,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,
+Yosef Tarekegn,yoseftarekegn,verified_soccer_et_profile,9,Adama Ketema | Hawassa Ketema | Mechal | Mekelakeya | Sheger Ketema,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/yosef-tarekegn/
 Yosef Yohannes,yosefyohannes,verified_soccer_et_profile,5,Adama Ketema | Sidama Bunna,2020/21 | 2021/22 | 2023/24 | 2024/25 | 2025/26,https://soccer.et/player/yosef-yohannes/
 Youssouf Mooru,youssoufmooru,profile_not_yet_verified,2,Ethio Electric | Sheger Ketema,2025/26 | 2026/27,
 Z. Anshebo,zanshebo,profile_not_yet_verified,1,Addis Ababa Ketema,,
@@ -1429,11 +1429,11 @@ Zekarias Kebede,zekariaskebede,profile_not_yet_verified,1,Adama Ketema,2021/22,
 Zekarias Tuji,zekariastuji,profile_not_yet_verified,2,Ethiopian Coffee | Wolaitta Dicha,2020/21 | 2021/22,
 Zelalem Abate,zelalemabate,verified_soccer_et_profile,6,Ethiopian Coffee | Wolaitta Dicha,2021/22 | 2022/23 | 2023/24 | 2024/25 | 2025/26 | 2026/27,https://soccer.et/player/zelalem-abate/
 Zelalem Hiwot,zelalemhiwot,profile_not_yet_verified,1,Ethiopian Insurance,2026/27,
-Zelalem Isaias,zelalemisaias,profile_not_yet_verified,1,Hawassa Ketema,2020/21,
+Zelalem Isaias,zelalemisaias,verified_soccer_et_profile,1,Hawassa Ketema,2020/21,https://soccer.et/player/zelalem-isaias/
 Zelalem Iyasu,zelalemiyasu,profile_not_yet_verified,1,Wolaitta Dicha,2020/21,
 Zelalem Mengistu,zelalemmengistu,profile_not_yet_verified,1,Sheger Ketema,2025/26,
 Zenaw Ferede,zenawferede,profile_not_yet_verified,3,Bahir Dar Ketema,2020/21 | 2021/22 | 2022/23,
-Zenebe Kedir,zenebekedir,profile_not_yet_verified,4,Ethiopian Coffee | Hawassa Ketema | Sheger Ketema,2020/21 | 2022/23 | 2025/26 | 2026/27,
+Zenebe Kedir,zenebekedir,verified_soccer_et_profile,4,Ethiopian Coffee | Hawassa Ketema | Sheger Ketema,2020/21 | 2022/23 | 2025/26 | 2026/27,https://soccer.et/player/zenebe-kedir/
 Zeresenay Leul,zeresenayleul,profile_not_yet_verified,1,Mekelle Kenema,,
 Zerihun Birhanu,zerihunbirhanu,profile_not_yet_verified,1,Adama Ketema,2020/21,
 Zerihun Tadele,zerihuntadele,verified_soccer_et_profile,2,Ethio Electric,2020/21 | 2022/23,https://soccer.et/player/zerihun-tadele/
