@@ -4,9 +4,21 @@ on:
   workflow_dispatch:
     inputs:
       seasons:
-        description: 'Season filters to refresh (comma-separated; default refreshes available seasons)'
+        description: 'Season filters to refresh (comma-separated)'
         required: false
         default: '2026-27,2025-26,2024-25,2023-24,2022-23,2021-22,2020-21,2019-20,2018-19,2017-18,2016-17,2005-06,1997-98,1993-94'
+      profile_offset:
+        description: 'Profile batch offset (0, 75, 150, 225...)'
+        required: false
+        default: '0'
+      profile_limit:
+        description: 'Maximum profiles in this run (recommended 75)'
+        required: false
+        default: '75'
+      profile_season_limit:
+        description: 'Maximum season pages per profile (recommended 5)'
+        required: false
+        default: '5'
   schedule:
     - cron: '20 2 * * 1'
 
@@ -20,26 +32,41 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 180
+    env:
+      PYTHONUNBUFFERED: '1'
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           ref: main
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Install scraper dependencies
         run: python -m pip install --upgrade requests beautifulsoup4
+
       - name: Refresh club rosters and player profiles
+        env:
+          SEASONS_INPUT: ${{ inputs.seasons }}
+          PROFILE_OFFSET_INPUT: ${{ inputs.profile_offset }}
+          PROFILE_LIMIT_INPUT: ${{ inputs.profile_limit }}
+          PROFILE_SEASON_LIMIT_INPUT: ${{ inputs.profile_season_limit }}
         run: |
-          SEASONS='${{ inputs.seasons }}'
-          if [ -z "$SEASONS" ]; then SEASONS='2026-27,2025-26,2024-25,2023-24,2022-23,2021-22,2020-21,2019-20,2018-19,2017-18,2016-17,2005-06,1997-98,1993-94'; fi
-          python scripts/sync_soccer_et.py --seasons "$SEASONS" --profile-limit 1300 --delay 0.35
+          SEASONS="$SEASONS_INPUT"
+          [ -n "$SEASONS" ] || SEASONS='2026-27,2025-26,2024-25,2023-24,2022-23,2021-22,2020-21,2019-20,2018-19,2017-18,2016-17,2005-06,1997-98,1993-94'
+          PROFILE_OFFSET="${PROFILE_OFFSET_INPUT:-0}"
+          PROFILE_LIMIT="${PROFILE_LIMIT_INPUT:-75}"
+          PROFILE_SEASON_LIMIT="${PROFILE_SEASON_LIMIT_INPUT:-5}"
+          echo "Starting bounded Soccer.et sync: seasons=$SEASONS, profile_offset=$PROFILE_OFFSET, profile_limit=$PROFILE_LIMIT, profile_season_limit=$PROFILE_SEASON_LIMIT"
+          python -u scripts/sync_soccer_et.py --seasons "$SEASONS" --profile-offset "$PROFILE_OFFSET" --profile-limit "$PROFILE_LIMIT" --profile-season-limit "$PROFILE_SEASON_LIMIT" --request-timeout 10 --delay 0.15
+
       - name: Validate player data and embedded app data
         run: |
-          python tests/test_sync_soccer_et.py
+          python -u tests/test_sync_soccer_et.py
           python - <<'PY'
           import json,re
           from pathlib import Path
@@ -58,6 +85,7 @@ jobs:
           assert (root/'player_profile_web_snapshots.json').exists()
           print('Validated',len(players),'player records,',len(profiles),'distinct players, and 18 clubs')
           PY
+
       - name: Commit refreshed data
         run: |
           git config user.name 'github-actions[bot]'
