@@ -1,37 +1,28 @@
 {
   "as_of": "2026-12-02",
-  "players_total": 1054,
-  "unique_players": 875,
-  "verified_soccer_et_profiles": 31,
-  "records_linked_to_verified_profiles": 43,
-  "players_without_verified_profile": 844,
+  "players_total": 4542,
+  "unique_players": 1440,
   "players_by_season": {
-    "season_unassigned": 526,
-    "2026/27": 319,
-    "2025/26": 209
+    "season_unassigned": 462,
+    "2026/27": 596,
+    "2025/26": 673,
+    "2024/25": 610,
+    "2023/24": 536,
+    "2022/23": 534,
+    "2021/22": 458,
+    "2020/21": 465,
+    "2018/19": 130,
+    "2017/18": 78
   },
   "records_by_type": {
     "legacy_unverified": 460,
-    "season_roster": 455,
-    "competition_player_stats": 50,
-    "active_squad_season_unverified": 62,
-    "appearance_only": 23,
-    "profile_only": 4
+    "season_roster": 4075,
+    "active_squad_season_unverified": 1,
+    "competition_player_stats": 5,
+    "profile_only": 1
   },
-  "season_history_rows": 585,
+  "verified_soccer_et_profiles": 95,
+  "records_linked_to_verified_profiles": 1596,
   "clubs_in_current_competition": 18,
-  "historical_standings_seasons": 17,
-  "full_live_profile_sync_completed": false,
-  "note": "Manual source-verified snapshots are included for the verified profiles. The automated GitHub Actions crawler is provided to fetch remaining public profile and roster data after deployment.",
-  "profile_display_missing_value": "—",
-  "configured_competition_seasons": [
-    "2026/27",
-    "2025/26",
-    "2024/25",
-    "2023/24",
-    "2022/23",
-    "2021/22",
-    "2020/21",
-    "2018/19"
-  ]
+  "historical_standings_seasons": 17
 }

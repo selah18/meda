@@ -1,83 +1,867 @@
 {
   "as_of": "2026-12-02",
-  "snapshot_type": "locally integrated verified snapshot",
-  "players_total": 1054,
-  "unique_players": 875,
-  "verified_soccer_et_profiles": 31,
-  "records_linked_to_verified_profiles": 43,
-  "players_without_verified_profile": 844,
-  "players_by_season": {
-    "season_unassigned": 526,
-    "2026/27": 319,
-    "2025/26": 209
+  "player_records": 4542,
+  "unique_players": 1440,
+  "verified_profiles": 95,
+  "roster_rows_discovered": 4059,
+  "roster_rows_added": 3488,
+  "roster_rows_updated": 571,
+  "competition_stat_rows_discovered": 0,
+  "competition_rows_added": 0,
+  "competition_rows_updated": 0,
+  "competition_page_failures": [],
+  "profile_pages_checked": 75,
+  "profile_pages_verified": 75,
+  "ambiguous_profile_names_not_auto_linked": [
+    "Abinet Demissie",
+    "Yabsira Tesfaye"
+  ],
+  "profile_season_rows_added": 0,
+  "season_pages_checked": 314,
+  "profile_failures": [],
+  "club_page_failures": [],
+  "duplicate_roster_seasons_rejected": [
+    {
+      "club_key": "sidamabunna",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "sidamabunna",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "sidamabunna",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "sidamabunna",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "sidamabunna",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "sidamabunna",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "saintgeorge",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 43
+    },
+    {
+      "club_key": "saintgeorge",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "saintgeorge",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "saintgeorge",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "saintgeorge",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 46
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopiancoffee",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2020/21",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 38
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2018/19",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2017/18",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2016/17",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "2005/06",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "1997/98",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianinsurance",
+      "season": "1993/94",
+      "duplicate_of": "2021/22",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2025/26",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2018/19",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2017/18",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2016/17",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "2005/06",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "1997/98",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethiopianigdbank",
+      "season": "1993/94",
+      "duplicate_of": "2026/27",
+      "player_count": 11
+    },
+    {
+      "club_key": "mechal",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 43
+    },
+    {
+      "club_key": "mechal",
+      "season": "2018/19",
+      "duplicate_of": "2020/21",
+      "player_count": 11
+    },
+    {
+      "club_key": "mechal",
+      "season": "2016/17",
+      "duplicate_of": "2020/21",
+      "player_count": 11
+    },
+    {
+      "club_key": "mechal",
+      "season": "2005/06",
+      "duplicate_of": "2020/21",
+      "player_count": 11
+    },
+    {
+      "club_key": "mechal",
+      "season": "1997/98",
+      "duplicate_of": "2020/21",
+      "player_count": 11
+    },
+    {
+      "club_key": "mechal",
+      "season": "1993/94",
+      "duplicate_of": "2020/21",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2021/22",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 41
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2018/19",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2017/18",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2016/17",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "2005/06",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "1997/98",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "ethioelectric",
+      "season": "1993/94",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2023/24",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2022/23",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2021/22",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2020/21",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 38
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2018/19",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2017/18",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2016/17",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "2005/06",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "1997/98",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "shegerketema",
+      "season": "1993/94",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "hawassaketema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "hawassaketema",
+      "season": "2016/17",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "hawassaketema",
+      "season": "2005/06",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "hawassaketema",
+      "season": "1997/98",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "hawassaketema",
+      "season": "1993/94",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 40
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "bahirdarketema",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "fasilkenema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "fasilkenema",
+      "season": "2016/17",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "fasilkenema",
+      "season": "2005/06",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "fasilkenema",
+      "season": "1997/98",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "fasilkenema",
+      "season": "1993/94",
+      "duplicate_of": "2017/18",
+      "player_count": 11
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 43
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "adamaketema",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 43
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolaittadicha",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "2017/18",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "2016/17",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "2005/06",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "1997/98",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "hadiyahosaena",
+      "season": "1993/94",
+      "duplicate_of": "2018/19",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2023/24",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2022/23",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2021/22",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2020/21",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 38
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2018/19",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2017/18",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2016/17",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "2005/06",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "1997/98",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "negelearsi",
+      "season": "1993/94",
+      "duplicate_of": "2024/25",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2022/23",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2021/22",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2020/21",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2018/19",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2017/18",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2016/17",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "2005/06",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "1997/98",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "wolwaloadigratuniversity",
+      "season": "1993/94",
+      "duplicate_of": "2023/24",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2024/25",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2023/24",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2022/23",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2021/22",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2020/21",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 40
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2018/19",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2017/18",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2016/17",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "2005/06",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "1997/98",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "halabaketema",
+      "season": "1993/94",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2024/25",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2023/24",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2022/23",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2021/22",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2020/21",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2019/20",
+      "duplicate_of": "2026/27",
+      "player_count": 19
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2018/19",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2017/18",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2016/17",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "2005/06",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "1997/98",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    },
+    {
+      "club_key": "gamochenchafc",
+      "season": "1993/94",
+      "duplicate_of": "2025/26",
+      "player_count": 11
+    }
+  ],
+  "records_by_season": {
+    "season_unassigned": 462,
+    "2026/27": 596,
+    "2025/26": 673,
+    "2024/25": 610,
+    "2023/24": 536,
+    "2022/23": 534,
+    "2021/22": 458,
+    "2020/21": 465,
+    "2018/19": 130,
+    "2017/18": 78
   },
   "records_by_type": {
     "legacy_unverified": 460,
-    "season_roster": 455,
-    "competition_player_stats": 50,
-    "active_squad_season_unverified": 62,
-    "appearance_only": 23,
-    "profile_only": 4
+    "season_roster": 4075,
+    "active_squad_season_unverified": 1,
+    "competition_player_stats": 5,
+    "profile_only": 1
   },
-  "season_history_rows": 585,
-  "clubs_in_current_competition": 18,
-  "historical_standings_seasons": 17,
-  "full_live_profile_sync_completed": false,
-  "note": "The existing 31 verified profile snapshots and 46 current 2026/27 competition observations are retained. The expanded automated crawl must run in GitHub Actions to fetch remaining public profile, roster and competition data. Missing app fields render as an em dash.",
-  "verified_profile_names": [
-    "Abel Yalew",
-    "Abinet Demissie",
-    "Abubakar Adamu",
-    "Abubeker Nura",
-    "Abubeker Sanni",
-    "Addis Gidey",
-    "Anteneh Tefera",
-    "Ashenafi Elias",
-    "Bekalu Adugna",
-    "Biniam Ayten",
-    "Biniam Getachew",
-    "Carlos Damtew",
-    "Dawit Tefera",
-    "Degife Alemu",
-    "Ermiyas Shumbeza",
-    "Eyob Matewos",
-    "Getaneh Kebede",
-    "Gezahegn Desalegn",
-    "Henok Arficho",
-    "Henok Ermias",
-    "Henok Yibeltal",
-    "Kaleb Beyene",
-    "Mujib Kassim",
-    "Natnael Daniel",
-    "Seid Habtamu",
-    "Shimeket Gugsa",
-    "Simon Peter",
-    "Tafese Solomon",
-    "Tebarek Hefamo",
-    "Welid Usman",
-    "Wondmeneh Dereje"
-  ],
-  "network_sync_status": "not_run_in_local_build_environment",
-  "coverage_rule": "Exact-name profile pages only; fields not source-confirmed are blank; no inferred profile URLs are marked verified.",
-  "local_verified_profile_snapshots": 31,
-  "local_competition_snapshot_observations": 46,
-  "new_parser_capabilities": [
-    "career chart season rows",
-    "career totals",
-    "selected season record",
-    "competition player stats",
-    "top scorer tables"
-  ],
-  "configured_competition_seasons": [
-    "2026/27",
-    "2025/26",
-    "2024/25",
-    "2023/24",
-    "2022/23",
-    "2021/22",
-    "2020/21",
-    "2018/19"
-  ],
-  "profile_season_fetch_limit": 30,
-  "profile_display_missing_value": "—"
+  "coverage_note": "Profiles without an exact verified Soccer.et heading remain unverified; unknown fields are not inferred."
 }
