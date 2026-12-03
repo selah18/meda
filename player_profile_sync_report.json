@@ -11,7 +11,7 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 74,
+  "profile_pages_verified": 75,
   "profile_candidate_source": "actual /player/ links found on Soccer.et club roster and competition pages; previously verified profile URLs only",
   "synthetic_profile_urls_created": 0,
   "profile_fetch_diagnostics": [],
@@ -20,14 +20,8 @@
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 328,
-  "profile_failures": [
-    {
-      "name": "Fikadesilase Desaleg",
-      "url": "https://soccer.et/player/fikadesilase-desaleg/",
-      "reason": "profile title did not exactly match player name"
-    }
-  ],
+  "season_pages_checked": 337,
+  "profile_failures": [],
   "club_page_failures": [],
   "duplicate_roster_seasons_rejected": [
     {
