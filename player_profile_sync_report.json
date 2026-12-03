@@ -11,7 +11,7 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 75,
+  "profile_pages_verified": 74,
   "profile_candidate_source": "actual /player/ links found on Soccer.et club roster and competition pages; previously verified profile URLs only",
   "synthetic_profile_urls_created": 0,
   "profile_fetch_diagnostics": [],
@@ -20,8 +20,14 @@
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 341,
-  "profile_failures": [],
+  "season_pages_checked": 369,
+  "profile_failures": [
+    {
+      "name": "Bereket Gizawe",
+      "url": "https://soccer.et/player/bereket-gizawe/",
+      "reason": "profile title did not exactly match player name"
+    }
+  ],
   "club_page_failures": [],
   "duplicate_roster_seasons_rejected": [
     {
