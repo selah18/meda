@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "players_total": 4542,
   "unique_players": 1440,
   "players_by_season": {
@@ -21,8 +21,8 @@
     "competition_player_stats": 5,
     "profile_only": 1
   },
-  "verified_soccer_et_profiles": 512,
-  "records_linked_to_verified_profiles": 3093,
+  "verified_soccer_et_profiles": 521,
+  "records_linked_to_verified_profiles": 3114,
   "clubs_in_current_competition": 18,
   "historical_standings_seasons": 17
 }

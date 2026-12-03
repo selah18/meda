@@ -5803,9 +5803,39 @@
       "2025/26"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/amanuel-luel/",
+        "verified": true,
+        "profile_name": "Amanuel Luel",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 2,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-06-15"
+        },
+        "last_loss": {
+          "date": "2026-04-04"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/amanuel-luel/",
       "https://soccer.et/club/ethiopia-medin/?season=2025-26"
     ]
   },
@@ -13130,9 +13160,46 @@
       "2026/27"
     ],
     "record_count": 5,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/chalchew-menberu/",
+        "verified": true,
+        "profile_name": "Chalchew Menberu",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 34,
+          "starts": 28,
+          "minutes": 2410,
+          "goals": 0,
+          "assists": 1
+        },
+        "last_five": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 0,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "last_loss": {
+          "date": "2025-06-24"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/chalchew-menberu/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/adama-ketema/?season=2024-25",
       "https://soccer.et/club/mechal/?season=2026-27",
@@ -21151,9 +21218,28 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/getahun-mesfin/",
+        "verified": true,
+        "profile_name": "Getahun Mesfin",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "seasons": [
+          {
+            "season": "2026/27",
+            "club": "",
+            "goals": 1
+          }
+        ]
+      }
+    },
+    "references": [
+      "https://soccer.et/player/getahun-mesfin/"
+    ]
   },
   {
     "player_key": "getanehkebede",
@@ -24523,9 +24609,39 @@
       "2025/26"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/imoro-manaf/",
+        "verified": true,
+        "profile_name": "Imoro Manaf",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "D",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 3,
+          "losses": 1
+        },
+        "last_win": {
+          "date": "2025-10-19"
+        },
+        "last_loss": {
+          "date": "2025-05-13"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/imoro-manaf/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/wolwalo-adigrat-university/?season=2024-25"
     ]
@@ -27027,9 +27143,40 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/kofi-mensah/",
+        "verified": true,
+        "profile_name": "Kofi Mensah",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 2,
+          "draws": 0,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2023-07-01"
+        },
+        "last_loss": {
+          "date": "2023-07-06"
+        },
+        "seasons": []
+      }
+    },
+    "references": [
+      "https://soccer.et/player/kofi-mensah/"
+    ]
   },
   {
     "player_key": "kokkoyet",
@@ -34020,9 +34167,39 @@
       "2025/26"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/paulos-mergia/",
+        "verified": true,
+        "profile_name": "Paulos Mergia",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_five": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "last_five_record": {
+          "wins": 4,
+          "draws": 1,
+          "losses": 0
+        },
+        "last_win": {
+          "date": "2025-10-19"
+        },
+        "last_loss": {
+          "date": "2025-04-04"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/paulos-mergia/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2024-25"
     ]
@@ -35465,9 +35642,35 @@
       "2026/27"
     ],
     "record_count": 3,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/samuel-belachew/",
+        "verified": true,
+        "profile_name": "Samuel Belachew",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_win": {
+          "date": "2026-10-11"
+        },
+        "seasons": [
+          {
+            "season": "2026/27",
+            "club": "",
+            "goals": 1
+          },
+          {
+            "season": "2025/26",
+            "club": "",
+            "goals": 1
+          }
+        ]
+      }
+    },
     "references": [
+      "https://soccer.et/player/samuel-belachew/",
       "https://soccer.et/club/mechal/?season=2025-26",
       "https://soccer.et/club/mechal/?season=2026-27"
     ]
@@ -39438,9 +39641,46 @@
       "2022/23"
     ],
     "record_count": 2,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/temesgen-tesfaye/",
+        "verified": true,
+        "profile_name": "Temesgen Tesfaye",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "summary": {
+          "appearances": 25,
+          "starts": 16,
+          "minutes": 1421,
+          "goals": 3,
+          "assists": 0
+        },
+        "last_five": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "last_five_record": {
+          "wins": 1,
+          "draws": 1,
+          "losses": 3
+        },
+        "last_win": {
+          "date": "2025-06-15"
+        },
+        "last_loss": {
+          "date": "2026-03-05"
+        },
+        "seasons": []
+      }
+    },
     "references": [
+      "https://soccer.et/player/temesgen-tesfaye/",
       "https://soccer.et/club/ethiopia-medin/?season=2022-23"
     ]
   },
@@ -44287,9 +44527,36 @@
     ],
     "seasons": [],
     "record_count": 1,
-    "profile_status": "profile_not_yet_verified",
-    "profile_enrichment": null,
-    "references": []
+    "profile_status": "verified_soccer_et_profile",
+    "profile_enrichment": {
+      "profile_source": "Soccer.et",
+      "snapshot_date": "2026-12-03",
+      "soccer_et": {
+        "profile_url": "https://soccer.et/player/yohannes-afera/",
+        "verified": true,
+        "profile_name": "Yohannes Afera",
+        "retrieved_on": "2026-12-03",
+        "player_photo_url": "https://soccer.et/wp-content/uploads/2022/02/Live-score-01.jpg",
+        "last_loss": {
+          "date": "2026-04-04"
+        },
+        "seasons": [
+          {
+            "season": "2026/27",
+            "club": "",
+            "goals": 1
+          },
+          {
+            "season": "2025/26",
+            "club": "",
+            "goals": 1
+          }
+        ]
+      }
+    },
+    "references": [
+      "https://soccer.et/player/yohannes-afera/"
+    ]
   },
   {
     "player_key": "yohannesdereje",

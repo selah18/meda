@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "player_records": 4542,
   "unique_players": 1440,
-  "verified_profiles": 512,
+  "verified_profiles": 521,
   "roster_rows_discovered": 4059,
   "roster_rows_added": 0,
   "roster_rows_updated": 4059,
@@ -11,327 +11,342 @@
   "competition_rows_updated": 0,
   "competition_page_failures": [],
   "profile_pages_checked": 75,
-  "profile_pages_verified": 12,
+  "profile_pages_verified": 9,
   "ambiguous_profile_names_not_auto_linked": [
     "Abinet Demissie",
     "Yabsira Tesfaye"
   ],
   "profile_season_rows_added": 0,
-  "season_pages_checked": 33,
+  "season_pages_checked": 22,
   "profile_failures": [
     {
-      "name": "E. Mamo",
-      "url": "https://soccer.et/player/e-mamo/",
+      "name": "A. Legesse",
+      "url": "https://soccer.et/player/a-legesse/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Girma",
-      "url": "https://soccer.et/player/b-girma/",
+      "name": "T. Nigussu",
+      "url": "https://soccer.et/player/t-nigussu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Ch. Ribbanu",
-      "url": "https://soccer.et/player/ch-ribbanu/",
+      "name": "B. Delil",
+      "url": "https://soccer.et/player/b-delil/",
       "reason": "page not retrievable"
     },
     {
-      "name": "G. Ahmed",
-      "url": "https://soccer.et/player/g-ahmed/",
+      "name": "M. Doji",
+      "url": "https://soccer.et/player/m-doji/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Gabriel Shuaib",
-      "url": "https://soccer.et/player/gabriel-shuaib/",
+      "name": "K. Wondimu",
+      "url": "https://soccer.et/player/k-wondimu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "F. Tilahun",
-      "url": "https://soccer.et/player/f-tilahun/",
+      "name": "K. Zenebe",
+      "url": "https://soccer.et/player/k-zenebe/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Abera",
-      "url": "https://soccer.et/player/m-abera/",
+      "name": "A. Ayele",
+      "url": "https://soccer.et/player/a-ayele/",
       "reason": "page not retrievable"
     },
     {
-      "name": "F. Gebremichael",
-      "url": "https://soccer.et/player/f-gebremichael/",
+      "name": "B. Tessema",
+      "url": "https://soccer.et/player/b-tessema/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Zekarias",
-      "url": "https://soccer.et/player/m-zekarias/",
+      "name": "M. Tola",
+      "url": "https://soccer.et/player/m-tola/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Mierab",
-      "url": "https://soccer.et/player/m-mierab/",
+      "name": "T. Ayele",
+      "url": "https://soccer.et/player/t-ayele/",
       "reason": "page not retrievable"
     },
     {
-      "name": "E. Kebede",
-      "url": "https://soccer.et/player/e-kebede/",
+      "name": "Y. Fereja",
+      "url": "https://soccer.et/player/y-fereja/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Getachew",
-      "url": "https://soccer.et/player/b-getachew/",
+      "name": "A. Tamirat",
+      "url": "https://soccer.et/player/a-tamirat/",
       "reason": "page not retrievable"
     },
     {
-      "name": "S. Temam",
-      "url": "https://soccer.et/player/s-temam/",
+      "name": "T. Robe",
+      "url": "https://soccer.et/player/t-robe/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. John",
-      "url": "https://soccer.et/player/b-john/",
+      "name": "F. Alemayehu",
+      "url": "https://soccer.et/player/f-alemayehu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "I. Ogodjo",
-      "url": "https://soccer.et/player/i-ogodjo/",
+      "name": "M. Woldegiorgis",
+      "url": "https://soccer.et/player/m-woldegiorgis/",
       "reason": "page not retrievable"
     },
     {
-      "name": "T. Meried",
-      "url": "https://soccer.et/player/t-meried/",
+      "name": "T. Aniley",
+      "url": "https://soccer.et/player/t-aniley/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Serawit Feya",
-      "url": "https://soccer.et/player/serawit-feya/",
+      "name": "D. Kelemework",
+      "url": "https://soccer.et/player/d-kelemework/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Akalu",
-      "url": "https://soccer.et/player/a-akalu/",
+      "name": "Y. Berta",
+      "url": "https://soccer.et/player/y-berta/",
       "reason": "page not retrievable"
     },
     {
-      "name": "T. Abera",
-      "url": "https://soccer.et/player/t-abera/",
+      "name": "A. Nadew",
+      "url": "https://soccer.et/player/a-nadew/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Fida",
-      "url": "https://soccer.et/player/a-fida/",
+      "name": "A. Abduljebar",
+      "url": "https://soccer.et/player/a-abduljebar/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Shamena",
-      "url": "https://soccer.et/player/b-shamena/",
+      "name": "Carlose Damtew",
+      "url": "https://soccer.et/player/carlose-damtew/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Ashalew Sime",
-      "url": "https://soccer.et/player/ashalew-sime/",
+      "name": "I. Befkadu",
+      "url": "https://soccer.et/player/i-befkadu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Bekele",
-      "url": "https://soccer.et/player/a-bekele/",
+      "name": "A. Arbo",
+      "url": "https://soccer.et/player/a-arbo/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Oginga",
-      "url": "https://soccer.et/player/b-oginga/",
+      "name": "B. Birhanu",
+      "url": "https://soccer.et/player/b-birhanu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Y. Endeshaw",
-      "url": "https://soccer.et/player/y-endeshaw/",
+      "name": "N. Alionzi",
+      "url": "https://soccer.et/player/n-alionzi/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Baysa",
-      "url": "https://soccer.et/player/b-baysa/",
+      "name": "W. Chilio",
+      "url": "https://soccer.et/player/w-chilio/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Tegegn",
-      "url": "https://soccer.et/player/a-tegegn/",
+      "name": "Dagim Tefere",
+      "url": "https://soccer.et/player/dagim-tefere/",
       "reason": "page not retrievable"
     },
     {
-      "name": "E. Mesfin",
-      "url": "https://soccer.et/player/e-mesfin/",
+      "name": "F. Jemal",
+      "url": "https://soccer.et/player/f-jemal/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Gobena",
-      "url": "https://soccer.et/player/a-gobena/",
+      "name": "Y. Dawiti",
+      "url": "https://soccer.et/player/y-dawiti/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Meskele",
-      "url": "https://soccer.et/player/m-meskele/",
+      "name": "T. Oura",
+      "url": "https://soccer.et/player/t-oura/",
       "reason": "page not retrievable"
     },
     {
-      "name": "T. Eyasu",
-      "url": "https://soccer.et/player/t-eyasu/",
+      "name": "Mikiyas Kasahun",
+      "url": "https://soccer.et/player/mikiyas-kasahun/",
       "reason": "page not retrievable"
     },
     {
-      "name": "T. Ephrem",
-      "url": "https://soccer.et/player/t-ephrem/",
+      "name": "B. Godana",
+      "url": "https://soccer.et/player/b-godana/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Mohammed Abdul Rahaman",
-      "url": "https://soccer.et/player/mohammed-abdul-rahaman/",
+      "name": "Abdulkarim Worku",
+      "url": "https://soccer.et/player/abdulkarim-worku/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Y. Bogale",
-      "url": "https://soccer.et/player/y-bogale/",
+      "name": "G. Hagos",
+      "url": "https://soccer.et/player/g-hagos/",
       "reason": "page not retrievable"
     },
     {
-      "name": "J. Philip",
-      "url": "https://soccer.et/player/j-philip/",
+      "name": "D. Mamo",
+      "url": "https://soccer.et/player/d-mamo/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Tewdros Benti",
-      "url": "https://soccer.et/player/tewdros-benti/",
+      "name": "Markos Biruk",
+      "url": "https://soccer.et/player/markos-biruk/",
       "reason": "page not retrievable"
     },
     {
-      "name": "F. Alemu",
-      "url": "https://soccer.et/player/f-alemu/",
+      "name": "Y. Tesfaye",
+      "url": "https://soccer.et/player/y-tesfaye/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Abayneh",
-      "url": "https://soccer.et/player/a-abayneh/",
+      "name": "Y. Menigisitu",
+      "url": "https://soccer.et/player/y-menigisitu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "G. Kebede",
-      "url": "https://soccer.et/player/g-kebede/",
+      "name": "S. Tilahun",
+      "url": "https://soccer.et/player/s-tilahun/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Beyene",
-      "url": "https://soccer.et/player/a-beyene/",
+      "name": "Anwar Hasen",
+      "url": "https://soccer.et/player/anwar-hasen/",
       "reason": "page not retrievable"
     },
     {
-      "name": "B. Semu",
-      "url": "https://soccer.et/player/b-semu/",
+      "name": "C. Gugsa",
+      "url": "https://soccer.et/player/c-gugsa/",
       "reason": "page not retrievable"
     },
     {
-      "name": "D. Fikadu",
-      "url": "https://soccer.et/player/d-fikadu/",
+      "name": "B. Desta",
+      "url": "https://soccer.et/player/b-desta/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Kassaye",
-      "url": "https://soccer.et/player/a-kassaye/",
+      "name": "C. Musiige",
+      "url": "https://soccer.et/player/c-musiige/",
       "reason": "page not retrievable"
     },
     {
-      "name": "F. Getahun",
-      "url": "https://soccer.et/player/f-getahun/",
+      "name": "C. Kudjoe",
+      "url": "https://soccer.et/player/c-kudjoe/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Tonjo",
-      "url": "https://soccer.et/player/a-tonjo/",
+      "name": "D. Ketema",
+      "url": "https://soccer.et/player/d-ketema/",
       "reason": "page not retrievable"
     },
     {
-      "name": "J. Yakob",
-      "url": "https://soccer.et/player/j-yakob/",
+      "name": "Biniyam Teklu",
+      "url": "https://soccer.et/player/biniyam-teklu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Tamene",
-      "url": "https://soccer.et/player/a-tamene/",
+      "name": "Teman Habib",
+      "url": "https://soccer.et/player/teman-habib/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Rashid",
-      "url": "https://soccer.et/player/a-rashid/",
+      "name": "T. Belachew",
+      "url": "https://soccer.et/player/t-belachew/",
       "reason": "page not retrievable"
     },
     {
-      "name": "S. Sultan",
-      "url": "https://soccer.et/player/s-sultan/",
+      "name": "M. Traore",
+      "url": "https://soccer.et/player/m-traore/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Hamze Hassen",
-      "url": "https://soccer.et/player/hamze-hassen/",
+      "name": "Sofonyas Seyfe",
+      "url": "https://soccer.et/player/sofonyas-seyfe/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Kulmiye Ali Buh",
-      "url": "https://soccer.et/player/kulmiye-ali-buh/",
+      "name": "Hadush Berha",
+      "url": "https://soccer.et/player/hadush-berha/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Reshid",
-      "url": "https://soccer.et/player/a-reshid/",
+      "name": "Bisrat Gebresilassie",
+      "url": "https://soccer.et/player/bisrat-gebresilassie/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Shamil",
-      "url": "https://soccer.et/player/a-shamil/",
+      "name": "F. Kassa",
+      "url": "https://soccer.et/player/f-kassa/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Asebe",
-      "url": "https://soccer.et/player/a-asebe/",
+      "name": "B. Ali",
+      "url": "https://soccer.et/player/b-ali/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Y. Mulugeta",
-      "url": "https://soccer.et/player/y-mulugeta/",
+      "name": "G. Gatkoch",
+      "url": "https://soccer.et/player/g-gatkoch/",
       "reason": "page not retrievable"
     },
     {
-      "name": "H. Hassen",
-      "url": "https://soccer.et/player/h-hassen/",
+      "name": "S. Hamid",
+      "url": "https://soccer.et/player/s-hamid/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Mesud Mohammed",
-      "url": "https://soccer.et/player/mesud-mohammed/",
+      "name": "A. Wabela",
+      "url": "https://soccer.et/player/a-wabela/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Meki",
-      "url": "https://soccer.et/player/a-meki/",
+      "name": "Zeresenay Leul",
+      "url": "https://soccer.et/player/zeresenay-leul/",
       "reason": "page not retrievable"
     },
     {
-      "name": "Y. Tadesse",
-      "url": "https://soccer.et/player/y-tadesse/",
+      "name": "Mikiyas Eshetu",
+      "url": "https://soccer.et/player/mikiyas-eshetu/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Nassir",
-      "url": "https://soccer.et/player/m-nassir/",
+      "name": "P. Eboussi",
+      "url": "https://soccer.et/player/p-eboussi/",
       "reason": "page not retrievable"
     },
     {
-      "name": "A. Negash",
-      "url": "https://soccer.et/player/a-negash/",
+      "name": "D. Tefera",
+      "url": "https://soccer.et/player/d-tefera/",
       "reason": "page not retrievable"
     },
     {
-      "name": "M. Nasir",
-      "url": "https://soccer.et/player/m-nasir/",
+      "name": "H. Kemal",
+      "url": "https://soccer.et/player/h-kemal/",
       "reason": "page not retrievable"
     },
     {
-      "name": "J. Abdisa",
-      "url": "https://soccer.et/player/j-abdisa/",
+      "name": "G. Dubale",
+      "url": "https://soccer.et/player/g-dubale/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "A. Taddese",
+      "url": "https://soccer.et/player/a-taddese/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "Y. Hassan",
+      "url": "https://soccer.et/player/y-hassan/",
+      "reason": "page not retrievable"
+    },
+    {
+      "name": "D. Stephen",
+      "url": "https://soccer.et/player/d-stephen/",
       "reason": "page not retrievable"
     }
   ],
