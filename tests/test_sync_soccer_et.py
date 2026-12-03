@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scripts.sync_soccer_et import parse_profile_page,parse_roster_page
+from scripts.sync_soccer_et import parse_profile_page,parse_roster_page,build_profile_candidates,get
 html='''<html><head><meta property="og:image" content="https://soccer.et/photo.png"></head><body><h1>Sample Player</h1><div>Position</div><div>Goalkeeper</div><div>Current Club</div><div>Kidus Giorgis</div><div>Nationality</div><div>All Seasons 2026 2025/26 2024/25</div><div>Games Played</div><div>10</div><div>-</div><div>Per Game</div><div>Games Started</div><div>8</div><div>0.8</div><div>Per Game</div><div>Minutes</div><div>700</div><div>70</div><div>Per Game</div></body></html>'''
 p=parse_profile_page(html,'https://soccer.et/player/sample-player/','Sample Player')
 assert p['position_label']=='Goalkeeper'
@@ -108,3 +108,36 @@ career_total_html = """<html><body><h1>Career Total Player</h1>
 ct=parse_profile_page(career_total_html,'https://soccer.et/player/career-total-player/','Career Total Player')
 assert ct['summary']=={'appearances':154,'starts':152,'minutes':13517,'goals':79,'assists':16}, ct
 print('explicit career total parsing test passed')
+
+
+# Candidate discovery must use the exact player links published by Soccer.et.
+# An old unverified/generated profile URL must never be retried.
+candidate_players=[
+    {'name':'T. Nigussu','profile_source_url':'https://soccer.et/player/t-nigussu/'},
+    {'name':'Verified Player','profile_source_url':'https://soccer.et/player/verified-player/','profile_status':'verified_soccer_et_profile'},
+]
+candidate_rosters=[
+    {'name':'T. Nigussu','profile_url':'https://soccer.et/player/real-soccer-slug/','club':'Test Club'},
+    {'name':'Another Player','profile_url':'https://soccer.et/player/another-real-slug/','club':'Test Club'},
+]
+candidate_list,ambiguous=build_profile_candidates(candidate_players,candidate_rosters,[])
+assert ('T. Nigussu','https://soccer.et/player/real-soccer-slug/') in candidate_list, candidate_list
+assert ('T. Nigussu','https://soccer.et/player/t-nigussu/') not in candidate_list, candidate_list
+assert ('Verified Player','https://soccer.et/player/verified-player/') in candidate_list, candidate_list
+assert not ambiguous, ambiguous
+print('Soccer.et source-link candidate test passed')
+
+
+# HTTP failures now retain their actual cause rather than collapsing to "not retrievable".
+class FakeResponse:
+    status_code=404
+    headers={'content-type':'text/html; charset=UTF-8'}
+    text='<html>not found</html>'
+    content=b'<html>not found</html>'
+    url='https://soccer.et/player/not-a-real-slug/'
+class FakeSession:
+    def get(self,*args,**kwargs): return FakeResponse()
+diagnostics=[]
+assert get(FakeSession(),'https://soccer.et/player/not-a-real-slug/',diagnostics=diagnostics) is None
+assert diagnostics[0]['reason']=='http_404' and diagnostics[0]['http_status']==404, diagnostics
+print('HTTP diagnostic test passed')
