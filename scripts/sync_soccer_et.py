@@ -208,6 +208,50 @@ def parse_competition_player_stats(html:str, season:str, source_url:str):
         if key not in unique or len(row)>len(unique[key]): unique[key]=row
     return list(unique.values())
 
+
+
+def build_profile_candidates(players, roster_rows, competition_rows):
+    """Build profile work only from Soccer.et's published player links.
+
+    Old unverified guessed URLs are intentionally ignored. A previously verified
+    profile URL is retained as a trusted source link.
+    """
+    urls_by_name=defaultdict(set)
+    display_names={}
+    for row in list(roster_rows)+list(competition_rows):
+        name=row.get('name',''); url=row.get('profile_url','')
+        if name and url and urlparse(url).netloc in {'soccer.et','www.soccer.et'}:
+            key=norm(name); display_names[key]=name; urls_by_name[key].add(url)
+    for player in players:
+        name=player.get('name',''); url=player.get('profile_source_url','')
+        if name and url and player.get('profile_status')=='verified_soccer_et_profile':
+            key=norm(name); display_names[key]=name; urls_by_name[key].add(url)
+    ambiguous=sorted(display_names[k] for k,urls in urls_by_name.items() if len(urls)>1)
+    candidates=[(display_names[k],next(iter(urls))) for k,urls in urls_by_name.items() if len(urls)==1]
+    candidates.sort(key=lambda item:(norm(item[0]),item[1]))
+    return candidates, ambiguous
+
+
+
+
+def build_profile_candidates(players, roster_rows, competition_rows):
+    """Use actual Soccer.et player links; ignore guessed/unverified profile URLs."""
+    urls_by_name=defaultdict(set)
+    display_names={}
+    for row in list(roster_rows)+list(competition_rows):
+        name=row.get('name',''); url=row.get('profile_url','')
+        if name and url and urlparse(url).netloc in {'soccer.et','www.soccer.et'}:
+            key=norm(name); display_names[key]=name; urls_by_name[key].add(url)
+    for player in players:
+        name=player.get('name',''); url=player.get('profile_source_url','')
+        if name and url and player.get('profile_status')=='verified_soccer_et_profile':
+            key=norm(name); display_names[key]=name; urls_by_name[key].add(url)
+    ambiguous=sorted(display_names[k] for k,urls in urls_by_name.items() if len(urls)>1)
+    candidates=[(display_names[k],next(iter(urls))) for k,urls in urls_by_name.items() if len(urls)==1]
+    candidates.sort(key=lambda item:(norm(item[0]),item[1]))
+    return candidates, ambiguous
+
+
 def line_value(lines, label, start=0, end=None):
     target=label.casefold(); end=len(lines) if end is None else min(end,len(lines))
     for i in range(start,end):
@@ -446,12 +490,32 @@ def parse_profile_page(html:str, url:str, expected_name:str):
     if game_log: data['game_log']=game_log
     return data
 
-def get(session,url,timeout=(5,10)):
+def get(session,url,timeout=(5,10),diagnostics=None,source_kind='page'):
+    """Fetch an HTML page and retain an actionable reason when it cannot be read."""
     try:
         r=session.get(url,timeout=timeout)
-        if r.status_code==200 and 'text/html' in r.headers.get('content-type','text/html'): return r.text
+        content_type=r.headers.get('content-type','')
+        if r.status_code==200 and 'text/html' in content_type.casefold() and r.text.strip():
+            return r.text
+        if r.status_code != 200:
+            reason=f'http_{r.status_code}'
+        elif 'text/html' not in content_type.casefold():
+            reason='unexpected_content_type'
+        else:
+            reason='empty_html_body'
+        detail={'url':url,'source_kind':source_kind,'reason':reason,
+                'http_status':r.status_code,'content_type':content_type,
+                'final_url':r.url,'response_bytes':len(r.content or b'')}
+        if diagnostics is not None: diagnostics.append(detail)
+        print(f'[WARN] {source_kind} {url}: {reason} status={r.status_code} content_type={content_type}',file=sys.stderr)
+    except requests.Timeout as e:
+        detail={'url':url,'source_kind':source_kind,'reason':'timeout','error_type':type(e).__name__,'error':str(e)[:240]}
+        if diagnostics is not None: diagnostics.append(detail)
+        print(f'[WARN] {source_kind} {url}: timeout ({type(e).__name__})',file=sys.stderr)
     except requests.RequestException as e:
-        print(f'[WARN] {url}: {e}',file=sys.stderr)
+        detail={'url':url,'source_kind':source_kind,'reason':'request_exception','error_type':type(e).__name__,'error':str(e)[:240]}
+        if diagnostics is not None: diagnostics.append(detail)
+        print(f'[WARN] {source_kind} {url}: {type(e).__name__}: {e}',file=sys.stderr)
     return None
 
 def with_season(url:str, season_value:str)->str:
@@ -464,7 +528,7 @@ def main():
     ap.add_argument('--seasons',default=','.join(SEASONS),help='comma-separated season query values, e.g. 2026-27,2025-26')
     ap.add_argument('--profile-limit',type=int,default=75, help='maximum individual player profiles per run')
     ap.add_argument('--profile-offset',type=int,default=0, help='start position in the stable profile candidate list')
-    ap.add_argument('--profile-season-limit',type=int,default=5, help='maximum season-filtered pages fetched per player')
+    ap.add_argument('--profile-season-limit',type=int,default=30, help='maximum season-filtered pages fetched per player (30 covers all seasons exposed by Soccer.et)')
     ap.add_argument('--request-timeout',type=int,default=10, help='per-request read timeout in seconds')
     ap.add_argument('--delay',type=float,default=0.15)
     args=ap.parse_args()
@@ -475,14 +539,14 @@ def main():
     retry=Retry(total=1,connect=1,read=1,status=1,backoff_factor=0.5,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']))
     adapter=HTTPAdapter(max_retries=retry,pool_connections=20,pool_maxsize=20)
     session.mount('https://',adapter);session.mount('http://',adapter)
-    session.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETHScoutDataSync/1.1; +https://github.com/selah18/meda)','Accept-Language':'en-US,en;q=0.9'})
+    session.headers.update({'User-Agent':'Mozilla/5.0 (compatible; ETHScoutDataSync/1.2; +https://github.com/selah18/meda)','Accept-Language':'en-US,en;q=0.9'})
     season_list=[x.strip() for x in args.seasons.split(',') if x.strip()]
-    roster_rows=[]; roster_fail=[]; duplicate_roster_seasons=[]
+    roster_rows=[]; roster_fail=[]; duplicate_roster_seasons=[]; fetch_diagnostics=[]
     # Discover all sourceable club/season rosters, not only the current set.
     for slug_value,club in CLUB_SLUGS.items():
         for season_value in season_list:
             url=f'{BASE}/club/{slug_value}/?season={season_value}'
-            html=get(session,url,timeout=(5,args.request_timeout))
+            html=get(session,url,timeout=(5,args.request_timeout),diagnostics=fetch_diagnostics,source_kind='club_roster')
             if html:
                 rows=parse_roster_page(html,club,season_value.replace('-','/'),url)
                 roster_rows.extend(rows)
@@ -512,7 +576,7 @@ def main():
     competition_rows=[]; competition_fail=[]
     for season_value,comp_url in COMPETITION_PAGES.items():
         if season_value not in season_list: continue
-        comp_html=get(session,comp_url,timeout=(5,args.request_timeout))
+        comp_html=get(session,comp_url,timeout=(5,args.request_timeout),diagnostics=fetch_diagnostics,source_kind='competition')
         if comp_html:
             rows=parse_competition_player_stats(comp_html,season_value,comp_url)
             competition_rows.extend(rows)
@@ -521,30 +585,20 @@ def main():
         time.sleep(args.delay)
     # Preserve multiple URLs for same-name players instead of silently choosing one.
     # An ambiguous name is left unlinked until a club/profile identity can be reconciled.
-    profile_urls_by_name=defaultdict(set); names_by_key={}
-    for row in roster_rows+competition_rows:
-        if row.get('profile_url'):
-            key=norm(row['name']); names_by_key[key]=row['name']; profile_urls_by_name[key].add(row['profile_url'])
-    for p in players:
-        name=p.get('name',''); key=norm(name)
-        if not key: continue
-        if p.get('profile_source_url'):
-            names_by_key[key]=name;profile_urls_by_name[key].add(p['profile_source_url'])
-    for p in players:
-        name=p.get('name','');key=norm(name)
-        if NAME_RE.match(name) and not profile_urls_by_name.get(key):
-            names_by_key[key]=name;profile_urls_by_name[key].add(f'{BASE}/player/{slug(name)}/')
-    ambiguous_profile_names=sorted(names_by_key[k] for k,urls in profile_urls_by_name.items() if len(urls)>1)
-    profile_urls={k:(names_by_key[k],next(iter(urls))) for k,urls in profile_urls_by_name.items() if len(urls)==1}
-    # Limit requests after sorting by current-season player links, then records with the newest seasons.
-    candidates=[(name,url) for name,url in profile_urls.values() if url]
-    candidates=list(dict.fromkeys(candidates))[max(0,args.profile_offset):max(0,args.profile_offset)+max(0,args.profile_limit)]
+    # Soccer.et's own club roster and competition lists are the player directory.
+    # Never manufacture /player/<display-name>/ URLs: use published player anchors
+    # plus profile URLs that were already verified in a previous run.
+    all_candidates,ambiguous_profile_names=build_profile_candidates(players,roster_rows,competition_rows)
+    candidates=all_candidates[max(0,args.profile_offset):max(0,args.profile_offset)+max(0,args.profile_limit)]
     print(f'[PROFILE] Candidate batch offset={args.profile_offset}, limit={args.profile_limit}, selected={len(candidates)}', flush=True)
     found={}; profile_fail=[]; season_pages_checked=0
     for name,url in candidates:
-        html=get(session,url,timeout=(5,args.request_timeout))
+        html=get(session,url,timeout=(5,args.request_timeout),diagnostics=fetch_diagnostics,source_kind='player_profile')
         if not html:
-            profile_fail.append({'name':name,'url':url,'reason':'page not retrievable'})
+            detail=next((d for d in reversed(fetch_diagnostics) if d.get('url')==url),{})
+            profile_fail.append({'name':name,'url':url,'reason':detail.get('reason','request_failed'),
+                                 'http_status':detail.get('http_status'),'content_type':detail.get('content_type'),
+                                 'error_type':detail.get('error_type')})
             time.sleep(args.delay); continue
         parsed=parse_profile_page(html,url,name)
         if not parsed:
@@ -560,7 +614,7 @@ def main():
         seasons_to_fetch=seasons_to_fetch[:max(0,args.profile_season_limit)]
         for sv in seasons_to_fetch:
             season_url=with_season(url,sv)
-            season_html=get(session,season_url,timeout=(5,args.request_timeout))
+            season_html=get(session,season_url,timeout=(5,args.request_timeout),diagnostics=fetch_diagnostics,source_kind='player_season_profile')
             season_pages_checked+=1
             if season_html:
                 season_parsed=parse_profile_page(season_html,season_url,name)
@@ -830,9 +884,12 @@ def main():
     report={'as_of':TODAY,'player_records':len(players),'unique_players':len(index),'verified_profiles':verified,
       'roster_rows_discovered':len(roster_rows),'roster_rows_added':roster_added,'roster_rows_updated':roster_updated,
       'competition_stat_rows_discovered':len(competition_rows),'competition_rows_added':competition_added,'competition_rows_updated':competition_updated,'competition_page_failures':competition_fail,
-      'profile_pages_checked':len(candidates),'profile_pages_verified':len(found),'ambiguous_profile_names_not_auto_linked':ambiguous_profile_names,'profile_season_rows_added':profile_season_rows_added,'season_pages_checked':season_pages_checked,'profile_failures':profile_fail,
+      'profile_pages_checked':len(candidates),'profile_pages_verified':len(found),
+      'profile_candidate_source':'actual /player/ links found on Soccer.et club roster and competition pages; previously verified profile URLs only',
+      'synthetic_profile_urls_created':0,'profile_fetch_diagnostics':fetch_diagnostics,
+      'ambiguous_profile_names_not_auto_linked':ambiguous_profile_names,'profile_season_rows_added':profile_season_rows_added,'season_pages_checked':season_pages_checked,'profile_failures':profile_fail,
       'club_page_failures':roster_fail,'duplicate_roster_seasons_rejected':duplicate_roster_seasons,'records_by_season':dict(season_counts),'records_by_type':dict(rec_types),
-      'coverage_note':'Profiles without an exact verified Soccer.et heading remain unverified; unknown fields are not inferred.'}
+      'coverage_note':'Profile URLs come from Soccer.et published player links or previously verified profiles. Display-name URL guesses are disabled. Profiles without an exact page heading and unknown fields are not inferred.'}
     (ROOT/'player_profile_sync_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     summary={'as_of':TODAY,'players_total':len(players),'unique_players':len(index),'players_by_season':dict(season_counts),
       'records_by_type':dict(rec_types),'verified_soccer_et_profiles':verified,'records_linked_to_verified_profiles':sum(bool(p.get('profile_enrichment')) for p in players),
