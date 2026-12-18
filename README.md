@@ -162,3 +162,14 @@ The workflow is configured to run weekly as well. The first full crawl can take 
 - Competition sources are configured for 2026/27 through the available 2018/19 archive seasons, and club roster sync also attempts the older season filters published by Soccer.et.
 - Publish to `main`, then run GitHub → Actions → Sync player data from Soccer.et. The workflow also runs weekly.
 - The current ZIP preserves 1,054 records and 31 previously verified individual profile snapshots; the full live crawl must complete in Actions before broader profile coverage can be claimed.
+
+## 2019 E.C. (2026/27) player source update
+
+The current-season player records are now sourced from the supplied 18-club workbook/Google Sheet, not the previous mixed 2026/27 roster snapshot. `season_players_2019_ec.json` is the source-specific export and the `2026/27` rows in `players.json` and the embedded app dataset are synchronized from it. Recruitment and scouting default to this season and display only recorded player fields (shirt number, position, appearances, minutes, goals, penalty goals and cards); missing age, nationality, valuation and ratings remain blank.
+
+The GitHub Actions workflow `Sync 2019 E.C. player data from Google Sheets` polls every 30 minutes. The sheet must be accessible to anyone with the link as Viewer. The source workbook currently contains no fixtures/results tab, so existing match and fixture data are retained but are not claimed as refreshed from the 2019 E.C. player sheet.
+
+
+## 2019 E.C. fixtures and match analysis
+
+The current 2019 E.C. package includes the 51-match fixture schedule and 89-row match-performance tracker supplied by the project owner. See `DATA_SOURCE_2019_EC.md`, `fixtures_2019_ec.json`, and `match_results_2019_ec.json` for source coverage and data handling. The Fixtures & Results page keeps the schedule and tracker separate because their matchweek coverage differs.

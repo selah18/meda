@@ -34,3 +34,11 @@
 
 ## Sync execution status
 The expanded GitHub Actions workflow is included but has not been run from this local build. The 31 existing profile snapshots and 46 existing 2026/27 competition observations are the verified local snapshot; the full 875-player crawl is not claimed complete. After publishing, run **Actions → Sync player data from Soccer.et → Run workflow**. The job will then refresh available player profiles, season records, competition stats, club rosters and newly discovered players and commit the results.
+
+
+## Fixture / match tracker import
+
+- 51 fixture schedule rows and 89 match tracker rows are imported into the 2019 E.C. section.
+- 75 tracker rows include scores; 14 have no score entered and remain blank.
+- Fixture schedule and performance tracker are separate in the UI because their matchweek coverage differs.
+- Browser JavaScript syntax check: passed with Node.js `--check`.

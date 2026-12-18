@@ -37,3 +37,11 @@ The analyst exports (`player_profiles.json`, `player_profile_coverage.csv`, `pla
 - Header-driven statistics are assigned only from explicit labels; for icon-only tables the parser uses only the documented position-adjacent appearances/starts/minutes layout.
 - Missing values remain blank in JSON and render as **—** in the app.
 - The full automated crawl must run in GitHub Actions before all available Soccer.et records can be claimed as synchronized.
+
+## Current-season authority: 2019 E.C. workbook (2026/27)
+
+For the 2019 E.C. season, the supplied 18-club Google Sheet is the authoritative player source. The corresponding export is stored in `season_players_2019_ec.json`; these records replace any prior 2026/27 player rows in the app. Older season records remain available as historical records. Do not merge external ratings, ages, valuations or player stats into this season unless the source sheet is updated to include them.
+
+The scheduled workflow `Sync 2019 E.C. player data from Google Sheets` polls the sheet's CSV exports every 30 minutes. It requires the spreadsheet to be viewable by anyone with the link. The workflow preserves the last successful app data if Google denies access or parsing/coverage checks fail.
+
+The player workbook has 18 club tabs and no fixture/results tab. The match archive and fixture data are therefore not refreshed by this player-only import.
