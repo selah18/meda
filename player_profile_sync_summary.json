@@ -1,10 +1,9 @@
 {
-  "as_of": "2026-12-14",
-  "players_total": 4542,
-  "unique_players": 1440,
+  "as_of": "2026-12-21",
+  "players_total": 5010,
+  "unique_players": 1461,
   "players_by_season": {
     "season_unassigned": 462,
-    "2026/27": 596,
     "2025/26": 673,
     "2024/25": 610,
     "2023/24": 536,
@@ -12,17 +11,18 @@
     "2021/22": 458,
     "2020/21": 465,
     "2018/19": 130,
-    "2017/18": 78
+    "2017/18": 78,
+    "2026/27": 1064
   },
   "records_by_type": {
-    "legacy_unverified": 460,
-    "season_roster": 4075,
+    "legacy_unverified": 1072,
+    "season_roster": 3934,
     "active_squad_season_unverified": 1,
-    "competition_player_stats": 5,
+    "competition_player_stats": 2,
     "profile_only": 1
   },
-  "verified_soccer_et_profiles": 521,
-  "records_linked_to_verified_profiles": 3114,
+  "verified_soccer_et_profiles": 512,
+  "records_linked_to_verified_profiles": 2737,
   "clubs_in_current_competition": 18,
   "historical_standings_seasons": 17
 }
